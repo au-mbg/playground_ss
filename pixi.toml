@@ -72,6 +72,9 @@ course-utils = { path = "course-utils/", editable = true }
 [feature.dev.dependencies]
 uv = "*"
 
+[feature.dev.pypi-dependencies]
+uv = ">=0.13.7, <0.14"
+
 [environments]
 default = { features = [] }
 dev = { features = ["dev"], solve-group = "default" }

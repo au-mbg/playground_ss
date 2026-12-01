@@ -1,0 +1,61 @@
+---
+title: TE4
+subtitle: Extra for exercise  12 and 15
+jupyter: python3
+jupyterlite: true
+execute:
+  enabled: false
+---
+
+
+```{python}
+#| eval: false
+#| code-fold: true
+
+try:
+    import playground
+    print("Already installed")
+except ImportError:
+    %pip install -q "course-utils[pyodide] @ https://au-mbg.github.io/playground_ss/wheels/course_utils-0.1.0-py3-none-any.whl"
+```
+
+## Another flowergarden
+
+```{python}
+import pandas as pd
+import yaml
+from IPython.display import display, HTML
+from playground.utils import flowers_2
+from playground.utils import cytoplasmic_inh
+```
+
+The widget below illustrates a flowergarden of the offspring of a cross between two flowers that are hetrozygous in each of the loci affecting flowercolor. Try the widget below and answer the question below.
+
+```{python}
+flowers_2.polygenic_inheritance_widget()
+```
+
+1. Compare one, two and three loci. Explain why intermediate flowers are more common.
+
+2. For AaBbCc × AaBbCc, derive the probability of exactly four contributing alleles.
+
+3. Predict the probability of the darkest flower for six loci. Why might it be absent from your garden?
+
+4. Repeat the same cross by pressing the "Repeat cross" button. Compare observed counts with expected counts. How does population size affect relative sampling variation?
+
+## A special looking leave
+
+The next widget illustrates a leave from a plant with chloroplastal DNA mutation that affects the color of the leaves. Try out the widget and answer the questions. 
+
+```{python}
+cytoplasmic_inh.chloroplast_inheritance_widget()
+
+```
+
+1. Start with 50% functional chloroplasts and eight choroplasts per cell. Explain the first three divisions using the lineage diagram
+
+2. Compare four and 24 chloroplasts per cell. Repeat each condition at least five times. How does chloroplast number influence the proportion of homoplasmic cells?
+
+3. Increase the number of divisions. Explain why neighboring tissue regions are more likely to have similar colors.
+
+4. Explain how transmission of plastid genomes during fertilisation differs from transmission of nuclear genes. Assume maternal chloroplast inheritance.

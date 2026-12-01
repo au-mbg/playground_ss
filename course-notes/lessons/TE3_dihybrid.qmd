@@ -1,0 +1,88 @@
+---
+title: TE3
+subtitle: Extra for exercise  12 and 15
+jupyter: python3
+jupyterlite: true
+execute:
+  enabled: false
+---
+```{python}
+from playground.utils import dihybrid_common
+```
+
+# Interactive Dihybrid Cross: Understanding Probability Rules in Genetics
+
+This interactive notebook helps you visualize and understand how probability rules work in genetics, specifically for a **dihybrid cross** (AaBb × AaBb). You'll explore how to calculate the probability of different genotypes and phenotypes using the **product rule** and **sum rule**.
+
+## Learning objectives
+
+By working through this tool, you will:
+
+1. **Understand the product rule**: Learn how to multiply independent probabilities across different loci
+2. **Understand the sum rule**: Learn how to add probabilities of mutually exclusive outcomes
+3. **Connect theory to visualization**: See how Punnett squares and branch diagrams represent the same genetic cross in different ways
+4. **Practice probability calculations**: Work through increasingly complex genetics problems
+
+## How to use this notebook
+
+The notebook is divided into 3 sections, each with interactive controls:
+
+### Part 1: Single Genotype Probability (Product Rule)
+- **What to do**: Select one genotype at locus A (AA, Aa, or aa) and one at locus B (BB, Bb, or bb)
+- **What you'll learn**: How to calculate the probability of a specific genotype by multiplying probabilities at each locus
+- **Key concept**: P(AaBb) = P(Aa) × P(Bb) = 1/2 × 1/2 = 1/4
+- **Try this**: Select AaBb and verify that exactly 4 cells (4/16) are highlighted in yellow in the Punnett square
+
+
+In the figure displayed when you choose a genoype highlights the amount of squares in the punnet square that equals the the possibilities to inherit the exact genotypes. When you look at the second figure is a forked branch figure that shows a second methode of visualizing the probablity of having the specific genotype.
+
+First, pick a genotype you want to investigate in the visualizations. Then BEFORE you try the widget try to predict how many squares will be highlighted. for example, what is the probability of the genotype AaBb? what about AABb? aabb??
+
+Can you explain why some genotypes appear more often than others?
+
+```{python}
+from playground.utils import dihybrid_part1
+```
+
+
+```{python}
+
+display(dihybrid_part1.single_genotype_widget())
+```
+
+### Part 2: Multiple Genotypes (Sum Rule)
+- **What to do**: Select multiple genotypes from the list (hold Ctrl/Cmd to select more than one)
+- **What you'll learn**: How to calculate the probability of getting ANY of several genotypes by adding their individual probabilities
+- **Key concept**: P(AaBb OR AABb) = P(AaBb) + P(AABb) = 4/16 + 2/16 = 6/16
+- **Try this**: Select AaBb and AABb together and see how the probabilities add up
+
+The widget below allows you to choose several genotypes at once. 
+Before you try the widget,predict the probability of:
+- Exactly one dominant trait?
+- At least one dominant trait?
+- Both recessive traits?
+- Hetrozygotes in exactly one loci
+- Hetrozygotes in exactly both loci
+
+
+```{python}
+from playground.utils import dihybrid_part2
+
+display(dihybrid_part2.multiple_genotypes_widget())
+```
+
+### Part 3
+The widget below hightligthes the the described phenotypes in the dropdown menu. 
+Before you try the widget, try to predict the following:
+- The probability of both A and B being dominant.
+- The probability of A being dominat and B recessive
+- The probability of A being recessive and B being dominant
+- The probability of both a and b being recessive
+
+Now confirm it by using the widget
+
+```{python}
+from playground.utils import dihybrid_part3
+
+display(dihybrid_part3.phenotype_probability_widget())
+```
