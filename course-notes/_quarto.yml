@@ -17,6 +17,7 @@ website:
           - lessons/TE2.qmd
           - lessons/TE3_dihybrid.qmd
           - lessons/TE4.qmd
+          - lessons/TE16.qmd
 
 brand: _brand.yml
 

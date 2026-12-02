@@ -1,5 +1,5 @@
 ---
-title: TOE1
+title: TE1
 subtitle: Extra for exercise  12 and 15
 jupyter: python3
 jupyterlite: true
