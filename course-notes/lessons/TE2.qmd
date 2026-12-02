@@ -1,6 +1,5 @@
 ---
 title: TE2
-subtitle: Extra for exercise  TE 2
 jupyter: python3
 jupyterlite: true
 ---

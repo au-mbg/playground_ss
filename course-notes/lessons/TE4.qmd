@@ -1,6 +1,5 @@
 ---
 title: TE4
-subtitle: Extra for exercise  12 and 15
 jupyter: python3
 jupyterlite: true
 execute:
