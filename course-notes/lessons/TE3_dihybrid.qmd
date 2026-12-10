@@ -16,6 +16,434 @@ except ImportError:
     %pip install -q "course-utils[pyodide] @ https://au-mbg.github.io/playground_ss/wheels/course_utils-0.1.0-py3-none-any.whl"
 ```
 
+
+```{python}
+import pandas as pd
+import matplotlib as plt
+import numpy as np
+```
+# Assignments
+
+## Exercise 24
+Assume independent assortment and start with a plant that is dihybrid A/a ; B/b:
+a. What phenotypic ratio is produced from selfing it?
+b. What genotypic ratio is produced from selfing it?
+c. What phenotypic ratio is produced from testcrossing it?
+d. What genotypic ratio is produced from testcrossing it
+
+::: {.content-visible when-profile="site-instructor"}
+Answer:
+a. The expected phenotypic ratio from the self cross of A/a ; B/b is:
+9 A– ; B–
+3 A– ; b/b
+3 a/a ; B–
+1 a/a ; b/b
+
+b. The expected genotypic ratio from the self cross of A/a ; B/b is:
+1 A/A ; B/B
+2 A/A ; B/b
+1 A/A ; b/b
+2 A/a ; B/B
+4 A/a ; B/b
+2 A/a ; b/b
+1 a/a ; B/B
+2 a/a ; B/b
+1 a/a ; b/b
+
+c. and d. The expected phenotypic and genotypic ratios from the testcross of A/a ; B/b is:
+1 A/a ; B/b
+1 A/a ; b/b
+1 a/a ; B/b
+1 a/a ; b/b
+:::
+
+## Exercise 25 
+Normal mitosis takes place in a diploid cell of genotype A/a ; B/b. Which of the following
+genotypes might represent possible daughter cells?
+a. A ; B
+b. a ; b
+c. A ; b
+d. a ; B
+e. A/A ; B/B
+f. A/a ; B/b
+g. a/a ; b/b
+
+::: {.content-visible when-profile="site-instructor"}
+Answer:
+The resulting cells will have the identical genotype as the original cell: A/a ; B/b (f)
+:::
+
+## Exercise 26
+
+In a diploid organism of 2n = 10, assume that you can label all the centromeres derived
+from its female parent and all the centromeres derived from its male parent. When this
+organism produces gametes, how many male- and female-labeled centromere
+combinations are possible in the gametes
+
+::: {.content-visible when-profile="site-instructor"}
+Answer:
+Remember that n defines the number of haploid chromosomes in an organism. If only one
+chromosome were being considered, there would be two possible outcomes. If two
+chromosomes were being considered, there would be four possible outcomes. The
+relationship of outcomes to n is the key to this problem (when n = 1, answer 2; when n = 2,
+answer 4). The general formula for the number of different male/female centromeric
+combinations possible is 2 raised to the power of n, or 2n. In this organism, n = 5, and thus
+the solution is 2^5, or 32 possible centromere combinations.
+:::
+
+
+## Exercise 29
+In moss, the genes A and B are expressed only in the gametophyte. A sporophyte of genotype
+A/a ; B/b is allowed to produce gametophytes.
+a. What proportion of the gametophytes will be A ; B?
+b. If fertilization is random, what proportion of sporophytes in the next generation will
+be A/a ; B/b?
+
+::: {.content-visible when-profile="site-instructor"}
+Answer:
+a. A sporophyte of A/a ; B/b genotype will produce gametophytes in the following
+proportions:
+    1/4 A ; B
+    1/4 A ; b
+    1/4 a ; B
+    1/4 a ; b
+
+b. Random fertilization of the spores from the above gametophytes can occur in 16
+possible ways (4  4 Punnett square). Four of the 16 combinations will have in the
+desired A/a ; B/b sporophyte genotype. Therefore, 1/4 of the next generation should
+be of this genotype
+:::
+
+## Exercise 30
+When a cell of genotype A/a ; B/b ; C/c having all the genes on separate chromosome
+pairs divides mitotically, what are the genotypes of the daughter cells?
+
+::: {.content-visible when-profile="site-instructor"}
+Answer:
+Mitosis produces cells with the same starting genotype: A/a ; B/b ; C/c
+:::
+
+
+## Exercise 32
+In mice, dwarfism is caused by an X-linked recessive allele, and pink coat is caused by an
+autosomal dominant allele (coats are normally brownish). If a dwarf female from a pure
+line is crossed with a pink male from a pure line, what will be the phenotypic ratios in the
+F1 and F2 in each sex? (Invent and define your own gene symbols.)
+
+::: {.content-visible when-profile="site-instructor"}
+Answer:
+The cross is female Xd/Xd ; p/p X male XD/Y ; P/P, where P = dominant allele for pink (p =
+wild-type allele) and d = recessive allele for dwarf (D = wild-type allele).
+F1 1/2 XD/Xd ; P/p (pink female)
+1/2 Xd/Y ; P/p (dwarf, pink male)
+F2 1/16 XD/Xd ; P/P (pink female)
+1/8 XD/Xd ; P/p (pink female)
+1/16 XD/Xd ; p/p (wild-type female)
+1/16 Xd/Xd ; P/P (dwarf, pink female)
+1/8 Xd/Xd ; P/p (dwarf, pink female)
+1/16 Xd/Xd ; p/p (dwarf female)
+1/16 XD/Y ; P/P (pink male)
+1/8 XD/Y ; P/p (pink male)
+1/16 XD/Y ; p/p (wild-type male)
+1/16 Xd/Y ; P/P (dwarf, pink male)
+1/8 Xd/Y ; P/p (dwarf, pink male)
+1/16 Xd/Y ; p/p (dwarf male)
+:::
+
+## Exercise 36
+
+From a presumed testcross A/a X a/a, in which 'A' represents red and 'a' represents white,
+use the χ2 test to find out which of the following possible results would fit the
+expectations:
+a. 120 red, 100 white
+b. 5000 red, 5400 white
+c. 500 red, 540 white
+d. 50 red, 54 white
+
+You can either write the calculation in normal markdown or use definitions in python to help your do the calculations. If you want the obervations in a dataframe that can be done as shown below. 
+
+Remember that Python will not be available at the exam, so it is important that you understand each step of the calculations and are able to perform the calculations independently
+
+```{python}
+#| teaching: exercise
+#| eval: false
+cross_a = pd.DataFrame({
+    "Phenotype": ['Red','White'],
+    "Observed":[120,100],
+})
+cross_a
+```
+
+
+
+::: {.content-visible when-profile="site-instructor"}
+Answer:
+The hypothesis is that the organism being tested is a heterozygote and that the A/a and a/a
+progeny are of equal viability. The expected values would be that phenotypes occur with
+equal frequency. There are two genotypes in each case, so there is one degree of freedom.
+c2 = ∑ (observed − expected)2/expected
+a. c2 = [(120 − 110)2 + (100 − 110)2]/110
+= 1.818; p > 0.10, nonsignificant; hypothesis cannot be rejected
+b. c2 = [(5000 − 5200)2 + (5400 − 5200)2]/5200
+= 15.385; p < 0.005, significant; hypothesis must be rejected
+c. c2 = [(500 − 520)2 + (540 − 520)2]/520
+= 1.538; p > 0.10, nonsignificant; hypothesis cannot be rejected
+d. c2 = [(50 − 52)2 + (54 − 52)2]/52
+= 0.154; p > 0.50, nonsignificant; hypothesis cannot be rejected
+
+:::
+
+```{python}
+# python answer - for test cross b,c,d students have to change numbers in dataframe and name of dataframe should they chose to use it
+cross_a['Expected']= total*0.5
+cross_a['O-E']=cross_a['Observed']-cross_a['Expected']
+cross_a['(O-E)^2/E'] = cross_a['O-E']**2/cross_a['Expected']
+
+cross_a
+```
+
+```{python}
+chi_squared = cross_a['(O-E)^2/E'].sum()
+print(chi_squared)
+```
+
+
+## Chi squared  - forced to use programming
+
+You have now tried calculating chi_squared by hand. Now you will try to apply the same calculations to a very big dataset. Are you to this by hand, it will take you forever. 
+
+A research group studying trichome development in Arabidopsis thaliana has isolated 100 independent mutant lines lacking trichomes.
+
+Each mutant line was crossed with a wild-type plant. All F₁ offspring displayed normal trichomes. The F₁ plants were subsequently self-fertilized, and the phenotypes of the F₂ offspring were recorded. The researchers want to investigate which mutant lines show segregation patterns consistent with recessive inheritance.
+
+Upload the file 'trichome_mutants.csv' and read it into 
+
+```{python}
+#| teaching: exercise
+#| eval: false
+data_file = 
+mut_df = pd.read_csv('data_file')
+mut_df
+```
+a) What inheritance model is suggested by the F₁ generation?
+
+b) What phenotypic ratio would you expect in the F₂ generation under monogenic recessive inheritance?
+
+c) What is your null hypothesis?
+
+d) How many degrees of freedom should be used?
+
+Do the calculations below. Remember that if you want to se see the your dataset, you simply write the name of your dataset and then 
+```{python}
+#| teaching: exercise
+#| eval: false
+mut_df['total']= # Calculate the total number of individuals in the each row
+mut_df['Expected normal trichomes'] = # Calculate the Expected amount of plants with normal trichomes
+mut_df['Expected no trichomes'] =  # Calculate the Expected amount of plants with no trichomes
+mut_df
+```
+
+```{python}
+#| teaching: exercise
+#| eval: false
+mut_df['O-E trichomes'] = # Calculate expected- observed for plants with normal trichomes
+mut_df['O-E No trichomes'] = # Calculate expected- observed for plants with no trichomes
+mut_df['Normal trichomes (O-E)^2/E'] = #Calculate (E-O)^2/E for plant with normal trichomes
+mut_df['No trichomes (O-E)^2/E'] = #Calculate (E-O)^2/E for plant with no trichome
+mut_df['chi_squared'] = # calculate chi_squared
+mut_df
+```
+
+Answer:
+```{python}
+#| teaching: solution
+mut_df['total']= mut_df['Normal trichomes']+ mut_df['No trichomes']
+mut_df['Expected normal trichomes'] = mut_df['total']*0.75 
+mut_df['Expected no trichomes'] = mut_df['total']*0.25
+mut_df['O-E trichomes'] = mut_df['Normal trichomes']-mut_df['Expected normal trichomes']
+mut_df['O-E No trichomes'] = mut_df['No trichomes']-mut_df['Expected no trichomes']
+mut_df['Normal trichomes (O-E)^2/E'] = mut_df['O-E trichomes']**2/mut_df['Expected normal trichomes']
+mut_df['No trichomes (O-E)^2/E'] = mut_df['O-E No trichomes']**2/mut_df['Expected no trichomes']
+mut_df['chi_squared'] = mut_df['Normal trichomes (O-E)^2/E']+mut_df['No trichomes (O-E)^2/E']
+mut_df
+```
+
+The code below makes a nice plot to show which ones pass and which one are rejected because of a too high chi_squared value. 
+
+```{python}
+critical_value = 3.841 # this you can change - it determines the p-value where we want to reject our hypothesis. this is the critical value for 2 degrees of freedom with a p value of 0.05
+fig, ax = plt.subplots(figsize=(12, 4))
+
+ax.scatter(
+    range(1, len(mut_df) + 1),
+    mut_df["chi_squared"]
+)
+
+ax.axhline(
+    critical_value,
+    color="red",
+    linestyle="--",
+    label="Critical value"
+)
+
+ax.set_xlabel("Mutant line")
+ax.set_ylabel("Chi-square statistic")
+ax.legend()
+
+plt.show()
+```
+
+e) For which plants can you reject the hypothesis?
+
+## Exercise 40
+In dogs, dark coat color is dominant over albino, and short hair is dominant over long
+hair. Assume that these effects are caused by two independently assorting genes. Seven
+crosses were done as shown below, in which D and A stand for the dark and albino
+phenotypes, respectively, and S and L stand for the short-hair and long-hair phenotypes,
+respectively
+
+| Parental phenotypes | D, S | D, L | A, S | A, L |
+|:-------------------:|:----:|:----:|:----:|:----:|
+| a. D, S × D, S      | 88   |  31  |  29  |  12  |
+| b. D, S × D, L      | 19   |  18  |   0  |   0  |
+| c. D, S × A, S      | 21   |   0  |  20  |   0  |
+| d. A,S X A,S        |  0   |   0  |  29  |   9  |
+| e. D,L X D,L        |  0   |  31  |   0  |  11  |
+| f. D,S X D,S        | 45   |  16  |   0  |   0  |
+| g. D,S X D,L        | 31   |  30  |  10  |  10  |
+
+Write the genotypes of the parents in each cross. Use the symbols C and c for the dark and
+albino coat-color alleles and the symbols H and h for the short-hair and long-hair alleles,
+respectively. Assume parents are homozygous unless there is evidence otherwise.
+
+
+::: {.content-visible when-profile="site-instructor"}
+Answer:
+a. C/c ; S/s X C/c ; S/s There are 3 short:1 long, and 3 dark:1 albino. Therefore, each
+gene is heterozygous in the parents. (Overall 9:3:3:1 ratio.)
+b. C/C ; S/s X C/– ; s/s There are no albino, and there are 1 long:1 short, indicating a
+testcross for this trait.
+c.
+d.
+e.
+f.
+g.
+C/c ; S/S X c/c ; S/–
+c/c ; S/s X c/c ; S/s
+C/c ; s/s X C/c ; s/s
+C/C ; S/s X C/– ; S/s
+C/c ; S/s X C/c ; s/s
+There are no long, and there are 1 dark:1 albino.
+All are albino, and there are 3 short:1 long.
+All are long, and there are 3 dark:1 albino.
+There are no albino, and there are 3 short:1 long.
+There are 3 dark:1 albino, and there are 1 short:1 long
+:::
+
+## Exercise 42
+A mutant allele in mice causes a bent tail. Six pairs of mice were crossed. Their
+phenotypes and those of their progeny are given in the following table. N is normal
+phenotype; B is bent phenotype. Deduce the mode of inheritance of bent tail.
+
+| Cross | Female parent | Male parent | Female progeny | Male progeny |
+|:-----:|:-------------:|:-----------:|:--------------:|:------------:|
+| 1     | N             | B           | All B          | All N        |
+| 2     | B             | N           | 1/2B, 1/2N     | 1/2B, 1/2N   |
+| 3     | B             | N           | All B          | All B        |
+| 4     | N             | N           | All N          | All N        |
+| 5     | B             | B           | All B          | All B        |
+| 6     | B             | B           | All B          | 1/2B, 1/2N   |
+
+a. Is it recessive or dominant?
+
+b. Is it autosomal or sex-linked?
+
+c. What are the genotypes of all parents and progeny?
+
+
+::: {.content-visible when-profile="site-instructor"}
+Answer:
+a. Cross 6, bent × bent, has some normal progeny so bent is dominant to normal, and
+this relationship is consistent with all six crosses. There are no examples of normal
+parents having bent-tailed progeny as would be expected if bent were a recessive
+trait. Also, cross 2 shows that a bent-tailed female parent (heterozygous) generates 50
+percent bent-tailed progeny. This is clearly consistent with bent tail resulting from a
+dominant allele.
+b. In crosses 1 and 6, the male progeny differ from that of the female, suggesting sex-
+linked inheritance. From cross 1, sons always inherit the mother’s phenotype, caused
+by the gene being on her X chromosomes. In cross 6, 50 percent of the males are
+bent-tailed, revealing that the mother is heterozygous for alleles on her X
+chromosomes.
+c. In the following table, the Y chromosome is stated; the X is implied.
+
+| Cross | Female parent | Male parent | Female progeny | Male progeny |
+|:-----:|:-------------:|:-----------:|:--------------:|:------------:|
+| 1     | b/b           | B/Y         | B/b            | b/Y          |
+| 2     | B/b           | b/Y         | B/b, b/b       | B/Y, b/Y     |
+| 3     | B/B           | b/Y         | B/b            | B/Y          |
+| 4     | b/b           | b/Y         | b/b            | b/Y          |
+| 5     | B/B           | B/Y         | B/B            | B/Y          |
+| 6     | B/b           | B/Y         | B/B, B/b       | B/Y, b/Y     |
+
+:::
+
+
+
+# Extra Exercise 58
+You have three jars containing marbles, as follows:
+jar 1 600 red and 400 white
+jar 2 900 blue and 100 white
+jar 3 10 green and 990 white
+
+a. If you blindly select one marble from each jar, calculate the probability of obtaining
+    (1) a red, a blue, and a green.
+    (2) three whites.
+    (3) a red, a green, and a white.
+    (4) a red and two whites.
+    (5) a color and two whites.
+    (6) at least one white.
+
+b. In a certain plant, R = red and r = white. You self a red R/r heterozygote with the
+express purpose of obtaining a white plant for an experiment. What minimum number
+of seeds do you have to grow to be at least 95 percent certain of obtaining at least one
+white individual?
+
+c. When a woman is injected with an egg fertilized in vitro, the probability of its
+implanting successfully is 20 percent. If a woman is injected with five eggs
+simultaneously, what is the probability that she will become pregnant? (Part c is from
+Margaret Holm.
+
+::: {.content-visible when-profile="site-instructor"}
+Answer:
+a. Before beginning the specific problems, calculate the probabilities associated with
+each jar.
+jar 1 p(R) = 600/(600 + 400) = 0.6
+p(W) = 400/(600 + 400) = 0.4
+jar 2 p(B) = 900/(900 + 100) = 0.9
+p(W) =100/(900 + 100) = 0.1
+jar 3 p(G) =10/(10 + 990) = 0.01
+p(W) 990/(10 + 990) = 0.99
+
+    (1) p(R, B, G) = (0.6)(0.9)(0.01) = 0.0054
+    (2) p(W, W, W) = (0.4)(0.1)(0.99) = 0.0396
+    (3) Before plugging in the formula, you should realize that although white can come from any jar, red and green must come from specific jars (jar 1 and jar 3). Therefore, white must come from jar 2: p(R, W, G) = (0.6)(0.1)(0.01) = 0.0006
+    (4) p(R, W, W) = (0.6)(0.1)(0.99) = 0.0594
+    (5) There are three ways to satisfy this: R, W, W or W, B, W or W, W, G = (0.6)(0.1)(0.99) + (0.4)(0.9)(0.99) + (0.4)(0.1)(0.01) = 0.0594 + 0.3564 + 0.0004 = 0.4162
+    (6) At least one white is the same as 1 minus no whites: p(at least 1 W) = 1 − p(no W) = 1 − p(R, B, G) = 1 − (0.6)(0.9)(0.01) = 1 − 0.0054 = 0.9946
+
+b. The cross is R/r  R/r. The probability of red (R/–) is 3/4, and the probability of
+white (r/r) is 1/4.
+Because only one white is needed, the only unacceptable result is all red.
+In n trials, the probability of all red is (3/4)n. Because the probability of failure must
+be no greater than 5 percent:
+(3/4)n < 0.05
+n > 10.41, or 11 seeds
+
+c. The p(failure) = 0.8 for each egg. Since all eggs are implanted simultaneously, the
+p(5 failures) = (0.8)5. The p(at least one success) = 1 − (0.8)5 = 1 − 0.328 = 0.672.
+::: 
+
+# Notebook content
 ```{python}
 from playground.utils import dihybrid_common
 ```

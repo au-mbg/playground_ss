@@ -4,9 +4,6 @@ jupyter: python3
 jupyterlite: true
 ---
 
-Helper tool to remember the different phases in mitosis
-
-Try the widget and choose the correct phase for each cell phase. Describe what happens in each phase
 
 ```{python}
 try:
@@ -18,14 +15,35 @@ except ImportError:
 ```
 
 ```{python}
+import pandas as pd
+import numpy as np
+``` 
+
+
+## Exercise 26
+Make up a sentence including the words chromosome, genes, and genome.
+
+::: {.content-visible when-profile="site-instructor"}
+Example of a correct answer: The human genome contains an estimated 20,000–25,000 genes located on 23
+different chromosome
+:::
+
+## Exercise 29
+
+## Exercise 34
+
+Try the two widgets below to recall the different phases in mitosis and meiosis
+
+A. Choose the correct phase for each cell phase in mitosis. Describe what happens in each phase
+
+```{python}
 from playground.utils import mitosis_widget
 
 mitosis_widget()
 ```
 
-Helper tool to remember the different phases in meiosis
 
-Try the widget and choose the correct phase for each cell phase. Describe what happens in each phase
+B. Choose the correct phase for each cell phase. Describe what happens in each phase
 
 ```{python}
 
@@ -34,6 +52,163 @@ from playground.utils import meiosis_ordering_widget
 meiosis_ordering_widget()
 ```
 
+C. In what ways does the second division differ from mitosis
+
+D: Make up mneumonics for remembering the five stages of prophase I of meiosis and the four stages of mitosis
+
+## Exercise 42
+
+Four of the following event are part of both meiosis and mitosis, but only one is meiotic. Which one?
+- Chromatide formation
+- spindle formation
+- chromosome condensation
+- Chromosome movement to poles
+- Chromosome pairing
+
+::: {.content-visible when-profile="site-instructor"}
+Answer: Chromosome pairing
+:::
+
+## Exercise 43 
+In corn, the allele ƒ´ causes floury endosperm and the allele f ´´ causes flinty
+endosperm. In the cross ƒ´/ƒ´ ♀ × ƒ´´/ƒ´´ ♂, all the progeny endosperms are floury, but
+in the reciprocal cross, all the progeny endosperms are flinty. What is a possible
+explanation? (Hint: Check the legend for Figure 2-6. If you need another hint use the widget to illustrate the situation.)
+
+```{python}
+from playground.utils import endosperm_inheritance_widget 
+display(endosperm_inheritance_widget())
+```
+
+::: {.content-visible when-profile="site-instructor"}
+Answer: The endosperms would be f´´/f ´/f ´ (floury) and f ´/f ´´/f´´ (flinty). Clearly, an
+allelic dose effect.
+:::
+
+Vi tilføjer her en figur der visualisere endosperm - jeg tror vi sætter den på som hint eller efter opgaven hvis vi vil stille flere spørgsmål til den
+
+## Exercise 45
+
+If you had a fruit fly (Drosophila melanogaster) that was of phenotype A, what test
+would you make to determine if the fly’s genotype was A/A or A/a?
+
+::: {.content-visible when-profile="site-instructor"}
+Answer: Do a testcross (cross to a/a). If the fly was A/A, all the progeny will be
+phenotypically A; if the fly was A/a, half the progeny will be A and half will be a.
+:::
+
+## Exercise 49
+
+For a certain gene in a diploid organism, eight units of protein product are needed for
+normal function. Each wild-type allele produces five units.
+a. If a mutation creates a null allele, do you think this allele will be recessive or
+dominant?
+b. What assumptions need to be made to answer part a?
+
+::: {.content-visible when-profile="site-instructor"}
+Answer:
+a. This would be an example of a haploinsufficient gene, since one copy of the wild-
+type allele does not produce enough protein product for normal function. In the
+absence of knowledge about the biochemistry, we could predict a dominant
+inheritance pattern, as having one copy of the mutant allele is sufficient to
+generate the abnormal phenotype.
+b. An important assumption would be that the regulation of the single wild-type
+allele is not affected, for example, so that one wild-type allele could be
+upregulated to produce eight units.
+:::
 
 
+## Exercise 52
+In the plant Arabidopsis thaliana, a geneticist is interested in the development of
+trichomes (small projections). A large screen turns up two mutant plants (A and B) that
+have no trichomes, and these mutants seem to be potentially useful in studying trichome
+development. (If they were determined by single-gene mutations, then finding the
+normal and abnormal functions of these genes would be instructive.) Each plant is
+crossed with wild type; in both cases, the next generation (F1) had normal trichomes.
+When F1 plants were selfed, the resulting F2 progeny were as follows:
+F2 from mutant A: 602 normal; 198 no trichomes
+F2 from mutant B: 267 normal; 93 no trichomes
+a. What do these results show? Include proposed genotypes of all plants in your
+answer.
+b. Under your explanation to part a, is it possible to confidently predict the F1 from
+crossing the original mutant A with the original mutant B?
+c. check your proposed solution in A by plotting the expected frequency of no trichomes to the observed frequency of trichomes in each example. 
 
+```{python}
+# this codes creates a dataframe for you, containing the data from the F2 progeny
+
+f2_df = pd.DataFrame({
+    "Cross": ['Mutant A', 'Mutant B'],
+    "WT": [602,267],
+    "No tricomes": [198,93]
+})
+
+f2_df
+```
+
+
+Your task is now to calculate the frequency of wt and no tricomes in each mutant
+
+
+```{python}
+#| teaching: exercise
+#| eval: false
+f2_df["WT observed Frequency"] = # your calculations here
+f2_df["No tricomes observed Frequency"] = # your calculations here
+f2_df["WT expected Frequency"] = # your definitions here
+f2_df["No tricomes expected Frequency"] = # your definitions here
+
+f2_df
+
+```
+
+
+::: {.content-visible when-profile="site-instructor"}
+Answer:
+
+a. The data for both crosses suggest that both A and B mutant plants are
+homozygous for recessive alleles. Both F2 crosses give 3:1 ratios of normal to
+mutant progeny. For example, let A = normal and a = mutant; then
+P A/A × a/a
+F1 A/a
+F2 1 A/A phenotype: normal
+2 A/a phenotype: normal
+1 a a phenotype: mutant (no
+trichomes)
+
+b. No. You do not know if the a and b mutations are in the same or different genes.
+If they are in the same gene, then the F1 will all be mutant. If they are in different genes. If they are in the same gene, then the F1 will all be wild type
+::: 
+
+```{python}
+#| teaching: solution
+f2_df["WT observed Frequency"] = f2_df['WT']/(f2_df['WT']+f2_df['No tricomes'])
+f2_df["No tricomes observed Frequency"] = f2_df['No tricomes']/(f2_df['WT']+f2_df['No tricomes'])
+f2_df["WT expected Frequency"] = 0.75
+f2_df["No tricomes expected Frequency"] = 0.25
+
+f2_df
+```
+
+Compare your expected and observed frequencies for plant A and B. Do they match?
+
+
+# Extra exercises
+
+## Exercise 83
+
+A geneticist working on peas has a single plant monohybrid Y/y (yellow) and, from a
+self of this plant, wants to produce a plant of genotype y/y to use as a tester. How many
+progeny plants need to be grown to be 95 percent sure of obtaining at least one in the
+sample?
+
+::: {.content-visible when-profile="site-instructor"}
+Answer: The probability of obtaining y/y from this cross is 1/4, and the probability of
+not obtaining it is 3/4. Since only one plant is needed, the probability of not getting this
+genotype in n trials is (3/4)n. Because the probability of failure must be no greater than
+5 percent:
+(3/4)^n = 0.05; need to solve for n.
+log(3/4)^n = log 0.05
+n = log 0.05/log(3/4)
+n = 10.4 plants; 11 or more plants need to be sample
+::: 

@@ -1,0 +1,508 @@
+---
+title: TE6
+jupyter: python3
+jupyterlite: true
+execute:
+  enabled: false
+---
+
+# TØ 7
+```{python}
+from playground.utils import mutant_growth_widget
+from playground.utils import biochemical_pathway_widget
+```
+
+## Exercise 23
+You have isolated several mutants, all of which require compound G for growth. The compounds (A to
+E) in the biosynthetic pathway to G are known, but their order in the pathway is not known.
+Use the widget below to test if the cells can grow in media added compound X.
+In the table with the reesults, a plus sign indicates growth and a minus sign indicates no growth. 
+
+```{python}
+mutant_growth_widget()
+```
+
+: Growth of mutants on media containing the tested compounds.
+a. What is the order of compounds A to E in the pathway? If you need a hint try the widget below
+
+```{python}
+biochemical_pathway_widget()
+```
+
+b. At which point in the pathway is each mutant blocked?
+c. Would a heterokaryon composed of double mutants 1,3 and 2,4 grow on a minimal medium? Would 1,3 and 3,4? Would 1,2 and 2,4 and 1,4
+
+::: {.content-visible when-profile="instructor"}
+Answer:
+Growth will be supported by a particular compound if it is later in the pathway than the
+enzymatic step blocked in the mutant. Restated, the more mutants a compound supports,
+the later in the pathway growth must be. In this example, compound G supports growth of
+all mutants and can be considered the end product of the pathway. Alternatively, compound
+E does not support the growth of any mutant and can be considered the starting substrate
+for the pathway. D supports all except 3, and so on. The data indicate the following:
+a. and b
+!()['course-notes/Skærmbillede 2026-12-10 kl. 11.33.53.png']
+
+Vertical lines indicate the step where each mutant is blocked.
+
+c. A heterokaryon of double mutants 1,3 and 2,4 would grow, as the first would supply
+functional 2 and 4 and the second would supply functional 1 and 3.
+A heterokaryon of the double mutants 1,3 and 3,4 would not grow, as both are mutant
+for 3.
+A heterokaryon of the double mutants 1,2 and 2,4 and 1,4 would grow, as each of the
+five necessary enzymes is present in the cell
+
+:::
+
+
+## Exercise 24
+
+In a certain plant, the flower petals are normally purple. Two recessive mutations arise in
+separate plants and are found to be on different chromosomes. Mutation 1 (m1) gives blue
+petals when homozygous (m1/m1). Mutation 2 (m2) gives red petals when homozygous
+(m2/m2). Biochemists working on the synthesis of flower pigments in this species have
+already described the following pathway:
+!()['course-notes/Skærmbillede 2026-12-10 kl. 11.35.18.png']
+
+Which mutant would you expect to be deficient in enzyme A activity?
+b. A plant has the genotype M1/m1 ; M2/m2. What would you expect its phenotype to be?
+c. If the plant in part b is selfed, what colors of progeny would you expect and in what proportions?
+d. Why are these mutants recessive
+
+::: {.content-visible when-profile="instructor"}
+Answer:
+a. If enzyme A was defective or missing (m2/m2), red pigment would still be made, and the petals would be red.
+b. Purple, because it has a wild-type allele for each gene, and you are told that the mutations are recessive.
+
+c.
+
+| Ratio | Genotype | Phenotype |
+|:-----:|:---------|:----------|
+| 9 | M1/– ; M2/– | Purple |
+| 3 | m1/m1 ; M2/– | Blue |
+| 3 | M1/– ; m2/m2 | Red |
+| 1 | m1/m1 ; m2/m2 | White |
+
+d. The mutant alleles do not produce functional enzyme. However, enough functional
+enzyme must be produced by the single wild-type allele of each gene to synthesize
+normal levels of pigment.
+
+:::
+
+## Exercise 25
+In sweet peas, the synthesis of purple anthocyanin pigment in the petals is controlled by
+two genes, B and D. The pathway is
+$$
+\text{White intermediate}
+\xrightarrow{\substack{\text{gene } B\\\text{enzyme}}}
+\text{Blue intermediate}
+\xrightarrow{\substack{\text{gene } D\\\text{enzyme}}}
+\text{Anthocyanin (purple)}
+$$
+
+What color petals would you expect in a pure-breeding plant unable to catalyze the first
+reaction?
+b. What color petals would you expect in a pure-breeding plant unable to catalyze the
+second reaction?
+c. If the plants in parts a and b are crossed, what color petals will the F1 plants have?
+d. What ratio of purple:blue:white plants would you expect in the F2?
+
+::: {.content-visible when-profile="instructor"}
+Answer:
+a. If enzyme B is missing, a white intermediate will accumulate and the petals will be
+white.
+b. If enzyme D is missing, a blue intermediate will accumulate and the petals will be blue.
+c.  P b/b ; D/D X B/B ; d/d
+F1 B/b ; D/d purple
+
+d. P b/b ; D/D X B/B ; d/d
+F1 B/b ; D/d X B/b ; D/d
+F2 9 B/– ; D/– purple
+3 b/b ; D/– white
+3 B/– ; d/d blue
+1b/b ; d/d white
+The ratio of purple:blue:white would be 9:3:4
+
+:::
+
+
+## Exercise 27
+Most of the feathers of erminette fowl are light colored, with an occasional black one,
+giving a flecked appearance. A cross of two erminettes produced a total of 48 progeny,
+consisting of 22 erminettes, 14 blacks, and 12 pure whites. What genetic basis of the
+erminette pattern is suggested? How would you test your hypotheses?
+
+
+::: {.content-visible when-profile="instructor"}
+Answer:
+The progeny appear in an approximate ratio of 1:2:1. This suggests that you are dealing
+with a heterozygous x heterozygous cross involving one gene and that the erminette
+phenotype must be the heterozygous phenotype. Let C be a color gene.
+
+Erminette   *CB/CW*
+Black       *CB/CB*
+White       *CW/CW*
+
+When the heterozygote shows a different phenotype from either of the two homozygotes,
+the heterozygous phenotype results from incomplete dominance or codominance. Because
+two of the three phenotypes contain black, either fully or in an occasional feather, you
+might classify erminette as an instance of incomplete dominance because it is intermediate
+between fully black and fully white. Alternatively, because erminette has both black and
+white feathers, you might classify the phenotype as codominant. Your decision will rest on
+whether you look at the whole animal (incomplete dominance) or at individual feathers
+(codominance). This is yet another instance where what you conclude is determined by
+how you observe.
+To test the hypothesis that the erminette phenotype is a heterozygous phenotype, you could
+cross an erminette with either, or both, of the homozygotes. You should observe a 1:1 ratio
+in the progeny of both crosses
+
+:::
+
+
+## Exercise 33
+On a fox ranch in Wisconsin, a mutation arose that gave a “platinum” coat color. The
+platinum color proved very popular with buyers of fox coats, but the breeders could not
+develop a pure-breeding platinum strain. Every time two platinums were crossed, some
+normal foxes appeared in the progeny. For example, the repeated matings of the same pair
+of platinums produced 82 platinum and 38 normal progeny. All other such matings gave
+similar progeny ratios. State a concise genetic hypothesis that accounts for these result.
+
+::: {.content-visible when-profile="instructor"}
+Answer:
+The key to solving this problem is in the statement that breeders cannot develop a pure-
+breeding stock and that a cross of two platinum foxes results in some normal progeny.
+Platinum must be dominant to normal color and heterozygous (A/a). An 82:38 ratio is very
+close to 2:1. Because a 1:2:1 ratio is expected in a heterozygous cross, one genotype is
+nonviable. It must be the A/A, homozygous platinum genotype that is nonviable, because
+the homozygous recessive genotype is normal color (a/a). Therefore, the platinum allele is
+a pleiotropic allele that governs coat color in the heterozygous state and is lethal when
+homozygous
+
+:::
+
+## Exercise 47
+
+Two albinos marry and have four normal children. How is this possible?
+
+
+::: {.content-visible when-profile="instructor"}
+Answer: It is possible to produce normally pigmented offspring from albino parents if
+albinism results from mutations in either of two different genes. If the cross is designated
+*A/A · b/b x a/a · B/B*
+then all the offspring would be
+*A/a · B/b*
+and they would have a pigmented phenotype because of complementation.
+
+:::
+
+## Exercise 87
+In the nematode *C. elegans*, some worms have blistered cuticles due to a recessive
+mutation in one of the *bli* genes. Someone studying a suppressor mutation that suppressed
+bli-3 mutations wanted to know if it would also suppress mutations in bli-4. They had a
+strain that was homozygous for this recessive suppressor mutation, and its phenotype was
+wild type.
+
+a. How would they determine whether this recessive suppressor mutation would suppress mutations in *bli-4*? In other words, what is the genotype of the worms required to answer the question?
+b. What cross(es) would they carry out to make these worms?
+c. What results would they expect in the F2 if
+(1) it did act as a suppressor of *bli-4*?
+(2) it did not act as a suppressor of *bli-4*?
+
+::: {.content-visible when-profile="instructor"}
+Answer:
+a. To assess the impact of the suppressor upon bli-4, a double mutant worm strain with the
+genotype *bli-4/bli-4 ; su/su* would have to be generated through controlled matings.
+
+b. An *su/su* strain could be crossed with a *bli-4/bli-4* strain to generate an F1 that is
+heterozygous for both genes +/bli-4 ; +/su. A testcross is not possible because it would
+involve the double mutant sought.
+
+c. If selfed, and the suppressor works one expects a 13:3 ratio with the *bli-4/bli-4 ; +/su*
+and *bli-4/bli-4 ; +/+* the two blistered classes at frequency 3/16. If the suppressor
+doesn’t work, then its heterozygosity is irrelevant and a 3:1 ratio of wild to blister is
+expected.
+
+:::
+
+
+## Extra exercise 43
+
+The petals of the plant Collinsia parviflora are normally blue, giving the species its common
+name, blue-eyed Mary. Two pure-breeding lines were obtained from color variants found in nature; the
+first line had pink petals, and the second line had white petals. The following crosses were made between
+pure lines, with the results shown.
+
+| Parents | F₁ | F₂ |
+|:--------|:---|:---|
+| Blue × white | Blue | 101 blue, 33 white |
+| Blue × pink | Blue | 192 blue, 63 pink |
+| Pink × white | Blue | 272 blue, 121 white, 89 pink |
+
+a. Explain these results genetically. Define the allele symbols that you use, and show the
+genetic constitution of the parents, the F1, and the F2 in each cross.
+
+b. A cross between a certain blue F2 plant and a certain white F2 plant gave progeny of
+which 3/8 were blue, 1/8 were pink, and 1/2 were white. What must the genotypes of
+these two F2 plants have been
+
+
+
+### Unpacking Problem 43
+1. What is the character being studied?
+
+   ::: {.content-visible when-profile="instructor"}
+   Answer: The character being studied is petal color.
+
+   :::
+
+2. What is the wild-type phenotype?
+
+   ::: {.content-visible when-profile="instructor"}
+   Answer: The wild-type phenotype is blue.
+
+   :::
+
+3. What is a variant?
+
+   ::: {.content-visible when-profile="instructor"}
+   Answer: A variant is a phenotypic difference from wild type that is observed.
+
+   :::
+
+4. What are the variants in this problem?
+
+   ::: {.content-visible when-profile="instructor"}
+   Answer: There are two variants: pink and white.
+
+   :::
+
+5. What does “in nature” mean?
+
+   ::: {.content-visible when-profile="instructor"}
+   Answer: In nature means that the variants did not appear in laboratory stock and, instead,
+   were found growing in wild populations (e.g., fields).
+
+   :::
+
+6. In what way would the variants have been found in nature? (Describe the scene.)
+
+   ::: {.content-visible when-profile="instructor"}
+   Answer: Possibly, the variants were noticed as a small patch or even a single plant within a
+   larger patch of wild type.
+
+   :::
+
+7. At which stages in the experiments would seeds be used?
+
+   ::: {.content-visible when-profile="instructor"}
+   Answer: Seeds would be grown to generate progeny from each cross.
+
+   :::
+
+8. Would the way of writing a cross “blue  white,” for example, mean the same as “white 
+   blue”? Would you expect similar results? Why or why not?
+
+   ::: {.content-visible when-profile="instructor"}
+   Answer: Given that no sex linkage appears to exist (sex is not specified in parents or
+   offspring), blue  white means the same as white  blue. Sometimes geneticists use the
+   convention of writing the female parent first. Similar results would be expected because the
+   trait being studied appears to be autosomal.
+
+   :::
+
+9. In what way do the first two rows in the table differ from the third row?
+
+   ::: {.content-visible when-profile="instructor"}
+   Answer: The first two crosses show a 3:1 ratio in the F2, suggesting the segregation of one
+   gene. The third cross has a 9:4:3 ratio for the F2, suggesting that two genes are segregating
+   independently.
+
+   :::
+
+10. Which phenotypes are dominant?
+
+    ::: {.content-visible when-profile="instructor"}
+    Answer: Blue is dominant to both white and pink.
+
+    :::
+
+11. What is complementation?
+
+    ::: {.content-visible when-profile="instructor"}
+    Answer: Complementation refers to generation of wild-type progeny from the union of two
+    genotypes that are mutant in different genes.
+
+    :::
+
+12. Where does the blueness come from in the progeny of the pink x white cross?
+
+    ::: {.content-visible when-profile="instructor"}
+    Answer: The ability to make blue pigment requires two enzymes that are individually
+    defective in the pink or white strains. The F1 progeny of this cross is blue, since each has
+    inherited one nonmutant allele for both genes and can therefore produce both functional
+    enzymes.
+
+    :::
+
+13. What genetic phenomenon does the production of a blue F1 from pink and white parents
+    represent?
+
+    ::: {.content-visible when-profile="instructor"}
+    Answer: Blueness from a pink x white cross arises through complementation.
+
+    :::
+
+14. List any ratios that you can see.
+
+    ::: {.content-visible when-profile="instructor"}
+    Answer: The following ratios are observed: 3:1, 9:4:3.
+
+    :::
+
+15. Are there any monohybrid ratios?
+
+    ::: {.content-visible when-profile="instructor"}
+    Answer: There are monohybrid ratios observed in the first two crosses.
+
+    :::
+
+16. Are there any dihybrid ratios?
+
+    ::: {.content-visible when-profile="instructor"}
+    Answer: There is a modified 9:3:3:1 ratio in the third cross.
+
+    :::
+
+17. What does observing monohybrid and dihybrid ratios tell you?
+
+    ::: {.content-visible when-profile="instructor"}
+    Answer: A monohybrid ratio indicates that one gene is segregating, while a dihybrid ratio
+    indicates that two genes are segregating independently.
+
+    :::
+
+18. List four modified Mendelian ratios that you can think of.
+
+    ::: {.content-visible when-profile="instructor"}
+    Answer: Possible answers are 15:1, 12:3:1, 9:6:1, 9:4:3, 9:7, 1:2:1, and 2:1.
+
+    :::
+
+19. Are there any modified Mendelian ratios in the problem?
+
+    ::: {.content-visible when-profile="instructor"}
+    Answer: There is a modified dihybrid ratio in the third cross.
+
+    :::
+
+20. What do modified Mendelian ratios indicate generally?
+
+    ::: {.content-visible when-profile="instructor"}
+    Answer: A modified dihybrid ratio most frequently indicates the interaction of two or more
+    genes.
+
+    :::
+
+21. What is indicated by the specific modified ratio or ratios in this problem?
+
+    ::: {.content-visible when-profile="instructor"}
+    Answer: Recessive epistasis is indicated by the modified dihybrid ratio.
+
+    :::
+
+22. Draw chromosomes representing the meioses in the parents in the cross blue  white and
+    representing meiosis in the F1.
+
+    ::: {.content-visible when-profile="instructor"}
+    Answer:
+    If A and B represent the chromatids carrying the relevant genes and if a represents the
+    white allele:
+
+    | Meiotic products | | |
+    |:-----------------|:---:|:---:|
+    | Blue | A B | A B |
+    | | A B | A B |
+    | | A B | A B |
+    | | A B | A B |
+    | White | a B | a B |
+    | | a B | a B |
+    | | a B | a B |
+    | | a B | a B |
+    | **F₁ segregation** | | |
+    | | A B | A B |
+    | | A B | A B |
+    | | a B | a B |
+    | | a B | a B |
+
+    :::
+
+23. Repeat step 22 for the cross blue x pink
+
+    ::: {.content-visible when-profile="instructor"}
+    Abbreviated answer:
+    **Abbreviated answer:**
+
+    | | | | | |
+    |:------|:---:|:---:|:---:|:---:|
+    | White | $a$ | $B$ | | |
+    | Pink | $A$ | $b$ | | |
+    | F₁ | $a$ | $B$ | $a$ | $B$ |
+    | | $A$ | $b$ | $a$ | $b$ |
+    | | | | $A$ | $b$ |
+    | | | | $A$ | $b$ |
+
+    :::
+
+
+::: {.content-visible when-profile="instructor"}
+## solution to the problem
+
+a. Let $A$ = wild type, $a$ = white, $B$ = wild type, and $b$ = pink.
+
+**Cross 1: Blue × white**
+
+| Generation | Phenotype | Genotype |
+|:-----------|:----------|:---------|
+| P | Blue × white | $A/A \ ; \ B/B \times a/a \ ; \ B/B$ |
+| F₁ | All blue | $A/a \ ; \ B/B$ |
+| F₂ | 3 blue | $3 \ A/- \ ; \ B/B$ |
+| | 1 white | $1 \ a/a \ ; \ B/B$ |
+
+**Cross 2: Blue × pink**
+
+| Generation | Phenotype | Genotype |
+|:-----------|:----------|:---------|
+| P | Blue × pink | $A/A \ ; \ B/B \times A/A \ ; \ b/b$ |
+| F₁ | All blue | $A/A \ ; \ B/b$ |
+| F₂ | 3 blue | $3 \ A/A \ ; \ B/-$ |
+| | 1 pink | $1 \ A/A \ ; \ b/b$ |
+
+**Cross 3: Pink × white**
+
+| Generation | Phenotype | Genotype |
+|:-----------|:----------|:---------|
+| P | Pink × white | $A/A \ ; \ b/b \times a/a \ ; \ B/B$ |
+| F₁ | All blue | $A/a \ ; \ B/b$ |
+| F₂ | 9 blue | $9 \ A/- \ ; \ B/-$ |
+| | 4 white | $3 \ a/a \ ; \ B/- \ : \ 1 \ a/a \ ; \ b/b$ |
+| | 3 pink | $3 \ A/- \ ; \ b/b$ |
+
+When the allele a is homozygous, the condition of B or b is irrelevant. The white
+phenotype is epistatic to the pigmented phenotypes. A chemical pathway
+White-------A----------Pink---------B---------Blue
+is suggested.
+
+b. The cross is
+Parents blue x white
+Progeny 3/8 blue
+1/8 pink
+4/8 white
+Progeny that are ½ white and ½ nonwhite suggests a cross A/a × a/a
+Within the colored class there is a 3:1 ratio of blue to pink suggesting parents B/b × B/b.
+Hence, the genotypes are:
+Parents A/a ; B/b × a/a ; B/b
+Progeny 3/8 A/a ; B/–
+1/8 A/a ; b/b
+4/8 a/a ; –/–
+
+:::

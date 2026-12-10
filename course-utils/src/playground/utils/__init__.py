@@ -7,4 +7,14 @@ from .cytoplasmic_inh import chloroplast_inheritance_widget
 from .dihybrid_part1 import single_genotype_widget
 from .dihybrid_part2 import multiple_genotypes_widget
 from .dihybrid_part3 import phenotype_probability_widget
-
+from .trait_sim import quantitative_trait_widget
+from .endosperm_inh import endosperm_inheritance_widget
+from .recombination import mouse_recombination_widget
+from .recombination1 import crossing_over_widget
+from .interactive_gen_recom import (
+    visualize_rf_vs_map_distance,
+    visualize_crossovers_vs_recombinants,
+    analyze_three_point_cross_correct,
+)
+from .biochemical_pathway import biochemical_pathway_widget
+from .mutant_cha import mutant_growth_widget
