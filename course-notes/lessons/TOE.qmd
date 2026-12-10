@@ -19,22 +19,81 @@ except ImportError:
 
 ```{python}
 import pandas as pd
+import numpy as np
 import yaml
 from playground.files import load_dataset
 from IPython.display import display, HTML
 from playground.utils import flowers
+import matplotlib.pyplot as plt
 ```
 
-## Extra for exercise 12
+
+## Exercise 9
+State four questions about inheritance that arose after Mendel’s rules of inheritance
+were rediscovered.
+Answer: From Chapter 1, pages 4–8; any four of these questions are acceptable:
+
+::: {.content-visible when-profile="site-instructor"}
+- Where in the cell are Mendel’s genes?
+- Can Mendelian genes explain the inheritance of continuously variable traits (such as human height)?
+- How do genes function inside cells in a way that enables them to control different states for a trait (such as flower color)?
+- What is the physical nature of the gene?
+- How can DNA molecules store information?
+- How are genes regulated?
+- How is the information stored in DNA decoded to synthesize proteins?
+:::
+
+## Exercise 10
+Name four tools or enzymes that molecular geneticists can use to manipulate DNA or
+RNA molecules.
+
+::: {.content-visible when-profile="site-instructor"}
+Answer: From Chapter 1, pages 10–11, any combination of the following tools and/or
+enzymes are acceptable answers (note that “tools” to a molecular geneticist is loosely
+synonymous with “techniques”):
+- Tools
+ -  DNA hybridization (via labeling/tagging DNA with fluorescent dyes or radioactive elements; allows detection of specific DNA, either inside or outside of a living system)
+    -  DNA cloning (to isolate, replicate, and study a gene)
+    - DNA transformation (e.g., CRISPR/Cas9) (used to study effects of genes by changing them or introducing them into a living organism)
+    - DNA sequencing
+    - Computational tools (used to understand organisms at the genomic level)
+- Enzymes
+    - DNA polymerases (synthesize DNA)
+    - Nucleases (degrade and cut DNA)
+    - Ligases (join DNA molecules end-to-end)
+:::
+
+
+## Exercise 12
+Mendel studied a tall variety of pea plants with stems that are 20 cm long and a dwarf
+variety with stems that are only 12 cm long.
+
+a.  Under blending theory, how long would you expect the stems of first and second hybrids to be?
+
+b. Under Mendelian rules, and assuming stem length is controlled by a single gene, what would you expect to observe in the second-generation hybrids if all the first- generation hybrids were tall?
+
+::: {.content-visible when-profile="site-instructor"}
+a. First-generation hybrids would have stems 16 cm long because that is the average between 20 cm and 12 cm. The second generation would be a product of two 16- cm stemmed plants mating, so they would also have stems 16 cm long.
+
+b. If the first-generation hybrids are all tall, then tall must be dominant, and you would expect a 3:1 ratio of tall to dwarf in the second generation
+:::
+
+## exercise 12 - another example of blending theory
 
 ### The flower garden
 
-In exercise 12 you were asked how tall a plant would be according to blending theory. Play around with the widget below. Why does a cross between a white and a red flower only result in pink flowers? What happens if you cross a pink and a red flower? a pink and a white flower? Are the fractions of each color as you expected?
+In exercise 12 you were asked how tall a plant would be according to blending theory. Play around with the widget below. Why does a cross between a white and a red flower only result in pink flowers? What happens if you cross a pink and a red flower? a pink and a white flower? what fraction of each color combination would you expect for each cross? Are the fractions of each color as you expected?
 
 ```{python}
 #| eval: false
 flowers.flower_garden_widget()
 ```
+
+## Exercise 15
+The figure below shows the DNA sequence of a portion of one of the chromosomes from
+a trio (mother, father, and child). Can you spot any new point mutations in the child
+that are not in either parent? In which parent did the mutation arise?
+![](../Skærmbillede%202026-12-02%20kl.%2010.27.18.png)
 
 
 ## Extra for exercise 15
@@ -94,3 +153,179 @@ print("Analyzing Child allele 2:")
 mutations_found_2 =de_novo_mut(seq['Sequence'][0], seq['Sequence'][1], seq['Sequence'][2], seq['Sequence'][3], seq['Sequence'][5])
 print(f"Found {len(mutations_found_2)} de novo mutations at positions: {mutations_found_2}")
 ```
+
+## Exercise 16
+
+Fathers contribute more new point mutations to their children than mothers. You may
+know from general biology that people have sex chromosomes—two X chromosomes
+in females and an X plus a Y chromosome in males. Both sexes have the autosomes
+(A’s).
+
+a. On which type of chromosome (A, X, or Y) would you expect the genes to have the greatest number of new mutations per base pair over many generations in a population? Why?
+
+b. On which type of chromosome would you expect the least number of new mutations per base pair? Why?
+
+c. Can you calculate the expected number of new mutations per base pair for a gene on the X and Y chromosome for every one new mutation in a gene on an autosome if the mutation rate in males is twice that in females
+
+::: {.content-visible when-profile="site-instructor"}
+a. Y chromosome. All, or 100 percent of, Y chromosomes are passed through the
+male lineage via sperm. The production of sperm (spermatogenesis) continues
+throughout a man’s life, undergoing many rounds of cell division. Each round of
+cell division includes DNA replication, which provides opportunity for new
+mutations, so the male lineage has a higher mutation rate than the female
+lineage, as explained in the text.
+
+b. X chromosome. Two out of every three X chromosomes (66.7 percent) are
+transmitted through the female lineage, which has a lower mutation rate than the
+male lineage. By comparison, 50 percent of autosomes are inherited through
+females with the lower mutation rate and 50 percent through males with the higher
+mutation rate.
+
+c. Set the male mutation rate (mM) as 2.0 per unit time and the female mutation rate
+(mF) as 1.0 per unit time. Since autosomes are transmitted equally through males
+and females, then the autosomal rate is the average of the male and female rates:
+(mA) = (2 + 1)/2 = 1.5
+Since genes on the Y are transmitted only through males, the Y rate equals the male
+rate:
+mY = mM = 2
+Since 1/3 of X chromosomes are inherited through males and 2/3 through females:
+mX = (1/3 mM) + (2/3 mF) = (1/3 × 2) + (2/3 × 1) = 1.33
+The expected number of new mutations on the Y for every one on an autosome is
+2/1.5 = 1.33. The expected number of new mutations on the X for every one on an
+autosome is 1.33/1.5 = 0.889.
+:::
+
+
+## Exercise - understanding genetic traits: From simple to complex
+
+This assignment helps visualize how different numbers of genes contribute to a trait, and how the environment can influence it. We’re simulating traits in a population of 𝑁=500 individuals.
+
+Key Concepts:
+
+**Mendelian Traits (1 gene)**: These are traits determined by a single gene. Think of simple inheritance patterns like Mendel’s pea plants. In our simulation, n_loci=1 represents this.
+
+**Polygenic Traits (Multiple genes)**: These traits are influenced by many genes, each contributing a small effect. Most complex human traits, like height or intelligence, are polygenic. Our simulations with n_loci=2 and n_loci=3 model increasingly polygenic traits.
+
+**Alleles and Genetic Score**: Each gene has different versions called alleles. We’re tracking a ‘plus’ (+) allele which contributes to the trait. Your ‘genetic score’ is simply the total number of these ‘+’ alleles you have across all the genes we’re considering.
+
+**Environmental Noise (env_sd)**: In real life, traits aren’t just about genes; the environment also plays a role. env_sd represents how much random environmental variation is added to the genetic effect. A low env_sd means the environment has little impact, while a high env_sd means it has a significant impact.
+
+### Mendelian traits
+
+In the first part of this notebook we will via plot visualize inheritence of a single trait in a population.
+
+First, run the two code below to create a dataset of genotypes and phenotypes and take a look at your data. The first codeblock contains definitions of the parameters used in creating the data. 
+
+```{python}
+ #Numbers and inputs 
+# Core parameters
+N = 500
+p = 0.5
+
+# Environmental SD per gene category
+env_sd1 = 0.2
+env_sd2 = 0.2
+env_sd3 = 0.2
+n_loci = (1, 2, 3)
+
+rng = np.random.default_rng(42)
+```
+
+```{python}
+def simulate_mendelian_trait(N, p, rng):
+    geno_mendelian = rng.binomial(2, p, size=N)
+    
+    geno_labels = np.where(
+        geno_mendelian == 2, "AA",
+        np.where(geno_mendelian == 1, "Aa", "aa")
+    )
+    
+    pheno_mendelian = np.where(geno_mendelian >= 1, "Dominant", "Recessive")
+    
+    df_mendelian = pd.DataFrame({
+        "Genotype": geno_labels,
+        "Phenotype": pheno_mendelian
+    })
+    return df_mendelian
+```
+
+Now take a look at your dataset - ** What data is in your dataframe?**
+
+```{python}
+stim_men_traits = simulate_mendelian_trait(N,p,rng)
+stim_men_traits
+```
+
+Next we want to make a histogram to visulize how many individuals have of each of the genotypes. 
+
+This code line does the counting for us. 
+```{python}
+counts = stim_men_traits["Genotype"].value_counts()
+counts
+```
+
+```{python}
+fig,ax = plt.subplots()
+ax.bar(counts.index, counts.values, color = ("hotpink","skyblue","forestgreen")) # .index pulls out the names of the counted values. # .values pulls out the counts. 
+ax.set_xlabel("Genotype")
+ax.set_ylabel("Count")
+ax.set_title("Genotype")
+
+plt.show()
+```
+
+**Now your task is** to make a barplot of the phenotype counts. Use the scaffold provided and make the indicated changes to create your barplot
+
+```{python}
+#| teaching: exercise
+#| eval: false
+counts_phenotypes =  # your code here
+counts_phenotypes
+```
+
+```{python}
+#| teaching: exercise
+#| eval: false
+fig,ax = plt.subplots()
+ax.bar(counts_phenotypes.index, ..., color = ("hotpink","skyblue")) # your code here
+... # add a title to your plot 
+... # add a y-label to your plot
+... # add a xx-label to your plot
+
+plt.show()
+```
+
+```{python}
+#| teaching: solution
+counts_phenotypes =  stim_men_traits["Phenotype"].value_counts()
+counts_phenotypes
+
+```
+
+
+```{python}
+#| teaching: solution
+fig,ax = plt.subplots()
+ax.bar(counts_phenotypes.index, counts_phenotypes.values, color = ("hotpink","skyblue")) # .index pulls out the names of the counted values. # .values pulls out the counts. 
+ax.set_xlabel("Phenotype")
+ax.set_ylabel("Count")
+ax.set_title("Phenotype")
+
+```
+** Some question for the two plots **
+
+### Quantative traits
+
+We are now going to look at a trait that is affected by 1, 2 or 3 different loci. The widget below allows you to simulate a trait in a population affected by 1,2 or 3 loci.
+
+```{python}
+from playground.utils import quantitative_trait_widget
+
+display(quantitative_trait_widget())
+```
+
+Looking at the 1-gene trait (Mendelian) and the summary table of its phenotypic classes, how do you think changing the sample size ( 𝑁 ) from 500 to, say, 50 or 5000 would affect the sampling error in the observed ratios of these phenotypic classes? What might you expect to see if you ran the simulation with a much smaller or much larger number of individuals?
+
+
+
+

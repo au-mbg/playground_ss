@@ -6,7 +6,6 @@ execute:
   enabled: false
 ---
 
-# TØ 7
 ```{python}
 from playground.utils import mutant_growth_widget
 from playground.utils import biochemical_pathway_widget

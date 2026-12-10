@@ -6,7 +6,6 @@ execute:
   enabled: false
 ---
 
-# TE 6
 
 ## Recombination -interactive exercise
 

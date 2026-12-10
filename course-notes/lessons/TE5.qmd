@@ -10,7 +10,6 @@ from playground.utils import mouse_recombination_widget
 from playground.utils import crossing_over_widget
 ```
 
-# TE 5
 
 The following interactive illustrations are intended as supplementary
 learning resources to help you understand the relationship between
