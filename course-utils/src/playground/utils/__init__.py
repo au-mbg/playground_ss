@@ -17,4 +17,11 @@ from .interactive_gen_recom import (
     analyze_three_point_cross_correct,
 )
 from .biochemical_pathway import biochemical_pathway_widget
-from .mutant_cha import mutant_growth_widget
+
+
+def __getattr__(name):
+    if name == "mutant_growth_widget":
+        from .mutant_cha import mutant_growth_widget
+
+        return mutant_growth_widget
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")

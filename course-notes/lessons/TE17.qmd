@@ -36,110 +36,111 @@ p(both normal) + p(both albino)
 John and Martha are contemplating having children, but John’s brother has galactosemia (an autosomal recessive disease) and Martha’s great-grandmother also had galactosemia. Martha has a sister who has three children, none of whom have galactosemia. What is the probability that John and Martha’s first child will have galactosemia?
 
 ### Unpacking the problem
-1.	Can the problem be restated as a pedigree? If so, write one
+1. Can the problem be restated as a pedigree? If so, write one
 
-::: {.content-visible when-profile="instructor"}
-!()['course-notes/Skærmbillede 2026-12-10 kl. 16.13.25.png']
-:::
+   ::: {.content-visible when-profile="instructor"}
+   !()['course-notes/Skærmbillede 2026-12-10 kl. 16.13.25.png']
+   :::
 
-2.	Can parts of the problem be restated by using Punnett squares?
+2. Can parts of the problem be restated by using Punnett squares?
 
-::: {.content-visible when-profile="instructor"}
-Answer: In order to state this problem as a Punnett square, you must first know the genotypes of John and Martha. The genotypes can be determined only through considering the pedigree. Even with the pedigree, however, the required genotypes to have a galactosemic child can be stated only as G/– for both John and Martha.
-¢The probability that John is heterozygous is 2/3. John’s parents were both G/g. A Punnett square for their mating would be:
-!()['course-notes/Skærmbillede 2026-12-10 kl. 16.14.41.png']
+   ::: {.content-visible when-profile="instructor"}
+   Answer: In order to state this problem as a Punnett square, you must first know the genotypes of John and Martha. The genotypes can be determined only through considering the pedigree. Even with the pedigree, however, the required genotypes to have a galactosemic child can be stated only as G/– for both John and Martha.
+   ¢The probability that John is heterozygous is 2/3. John’s parents were both G/g. A Punnett square for their mating would be:
+   !()['course-notes/Skærmbillede 2026-12-10 kl. 16.14.41.png']
 
-The cross is:
-P	G/g ´ G/g
-F1	g/g	        John’s brother
-	G/–	        John (either G/G or G/g)
+   The cross is:
+   P	G/g ´ G/g
+   F1	g/g	        John’s brother
+       G/–	        John (either G/G or G/g)
 
-The expected ratio of the F1 is 1 G/G:2 G/g:1 g/g. Because John does not have galactosemia (an assumption based on the information given in the problem), he can be either G/G or G/g, which occurs at a ratio of 1:2. Therefore, his probability of carrying the g allele is 2/3.
+   The expected ratio of the F1 is 1 G/G:2 G/g:1 g/g. Because John does not have galactosemia (an assumption based on the information given in the problem), he can be either G/G or G/g, which occurs at a ratio of 1:2. Therefore, his probability of carrying the g allele is 2/3.
 
-The probability that Martha is carrying the g allele is based on the following chain of logic. Her great-grandmother had galactosemia, which means that she had to pass the allele to Martha’s grandparent. Because the problem states nothing with regard to the grandparent’s phenotype, it must be assumed that the grandparent was normal, or G/g. The probability that the grandparent passed it to Martha’s parent (as a heterozygote) is 1/2. Next, the probability that Martha’s parent passed the allele to Martha is also 1/2, assuming that the parent actually has it. Therefore, the probability that Martha’s parent has the allele and passed it to Martha is 1/2 × 1/2, or 1/4.
+   The probability that Martha is carrying the g allele is based on the following chain of logic. Her great-grandmother had galactosemia, which means that she had to pass the allele to Martha’s grandparent. Because the problem states nothing with regard to the grandparent’s phenotype, it must be assumed that the grandparent was normal, or G/g. The probability that the grandparent passed it to Martha’s parent (as a heterozygote) is 1/2. Next, the probability that Martha’s parent passed the allele to Martha is also 1/2, assuming that the parent actually has it. Therefore, the probability that Martha’s parent has the allele and passed it to Martha is 1/2 × 1/2, or 1/4.
 
-In summary: Both John and Martha must be heterozygous to have an affected child, and the one quarter of their children would be affected. Overall, the probability is 2/3 (John), × 1/4 (Martha) × 1/4 (affected child) = 2/3 × 1/4 × 1/4 = 2/48 = 1/24 
-This information does not fit easily into a Punnett square.
-:::
+   In summary: Both John and Martha must be heterozygous to have an affected child, and the one quarter of their children would be affected. Overall, the probability is 2/3 (John), × 1/4 (Martha) × 1/4 (affected child) = 2/3 × 1/4 × 1/4 = 2/48 = 1/24 
+   This information does not fit easily into a Punnett square.
+   :::
 
 ## Exercise 65
-3.	Can parts of the problem be restated by using branch diagrams?
+3. Can parts of the problem be restated by using branch diagrams?
 
-::: {.content-visible when-profile="instructor"}
-Answer: While the above information could be put into a branch diagram, it does not easily fit into one and overcomplicates the problem, just as a Punnett square would
-:::
+   ::: {.content-visible when-profile="instructor"}
+   Answer: While the above information could be put into a branch diagram, it does not easily fit into one and overcomplicates the problem, just as a Punnett square would
+   :::
 
-4.	In the pedigree, identify a mating that illustrates Mendel’s first law.
-	
-    ::: {.content-visible when-profile="instructor"}
-    Answer: The marriage between John’s parents illustrates Mendel’s first law, a simple monohybrid cross showing equal segregation in both parents.
-    :::
+4. In the pedigree, identify a mating that illustrates Mendel’s first law.
 
-5.	Define all the scientific terms in the problem, and look up any other terms about which you are uncertain.
-	
-    ::: {.content-visible when-profile="instructor"}
-    Answer: The scientific words in this problem are galactosemia, autosomal, and recessive.
-	Galactosemia is a metabolic disorder characterized by the absence of the enzyme galactose-1-phosphate uridyltransferase, which results in an accumulation of galactose. In the vast majority of cases, galactosemia results in an enlarged liver, jaundice, vomiting, anorexia, lethargy, and very early death if galactose is not omitted from the diet (initially, the child obtains galactose from milk). Autosomal refers to genes that are on the autosomes.
-	Recessive means that it is not expressed in the presence of a specific alternative allele, called dominant. In order for an allele to be expressed, it must be homozygous.
-    :::
+   ::: {.content-visible when-profile="instructor"}
+   Answer: The marriage between John’s parents illustrates Mendel’s first law, a simple monohybrid cross showing equal segregation in both parents.
+   :::
+
+5. Define all the scientific terms in the problem, and look up any other terms about which you are uncertain.
+
+   ::: {.content-visible when-profile="instructor"}
+   Answer: The scientific words in this problem are galactosemia, autosomal, and recessive.
+   Galactosemia is a metabolic disorder characterized by the absence of the enzyme galactose-1-phosphate uridyltransferase, which results in an accumulation of galactose. In the vast majority of cases, galactosemia results in an enlarged liver, jaundice, vomiting, anorexia, lethargy, and very early death if galactose is not omitted from the diet (initially, the child obtains galactose from milk). Autosomal refers to genes that are on the autosomes.
+   Recessive means that it is not expressed in the presence of a specific alternative allele, called dominant. In order for an allele to be expressed, it must be homozygous.
+   :::
 
 
-6.	What assumptions need to be made in answering this problem?
-	
-    ::: {.content-visible when-profile="instructor"}
-    Answer: The major assumption is that, if nothing is stated about a person’s phenotype, the person is of normal phenotype. Another assumption that may be of value, but is not actually needed, is that all people marrying into these two families are normal and do not carry the allele for galactosemia.
-    :::
+6. What assumptions need to be made in answering this problem?
 
-7.	Which unmentioned family members must be considered? Why?
-	::: {.content-visible when-profile="instructor"}
-    Answer: The people not mentioned in the problem but who must be considered are John’s parents and Martha’s grandparent and parent descended from her affected great-grandmother.
-    :::
+   ::: {.content-visible when-profile="instructor"}
+   Answer: The major assumption is that, if nothing is stated about a person’s phenotype, the person is of normal phenotype. Another assumption that may be of value, but is not actually needed, is that all people marrying into these two families are normal and do not carry the allele for galactosemia.
+   :::
 
-8.	What statistical rules might be relevant, and in what situations can they be applied? Do such situations exist in this problem?
-	
-    ::: {.content-visible when-profile="instructor"}
-    Answer: The major statistical rule needed to solve the problem is the product rule. It is used to calculate the cumulative probabilities described in part 2 of this unpacked solution (e.g., What is the probability that Martha’s parent inherited the galactosemia allele and 
-    that the parent passed that allele on to Martha and that Martha will pass that allele on to her child?).
-    :::
+7. Which unmentioned family members must be considered? Why?
 
-9.	What are two generalities about autosomal recessive diseases in human populations?
+   ::: {.content-visible when-profile="instructor"}
+   Answer: The people not mentioned in the problem but who must be considered are John’s parents and Martha’s grandparent and parent descended from her affected great-grandmother.
+   :::
 
-	::: {.content-visible when-profile="instructor"}
-    Answer: Autosomal recessive disorders are assumed to be rare and to occur equally frequently in males and females. They are mostly seen in progeny of crosses of unaffected parents.
-    :::
+8. What statistical rules might be relevant, and in what situations can they be applied? Do such situations exist in this problem?
 
-10.	What is the relevance of the rareness of the phenotype under study in pedigree analysis generally, and what can be inferred in this problem?
-	
+   ::: {.content-visible when-profile="instructor"}
+   Answer: The major statistical rule needed to solve the problem is the product rule. It is used to calculate the cumulative probabilities described in part 2 of this unpacked solution (e.g., What is the probability that Martha’s parent inherited the galactosemia allele and 
+   that the parent passed that allele on to Martha and that Martha will pass that allele on to her child?).
+   :::
+
+9. What are two generalities about autosomal recessive diseases in human populations?
+
+   ::: {.content-visible when-profile="instructor"}
+   Answer: Autosomal recessive disorders are assumed to be rare and to occur equally frequently in males and females. They are mostly seen in progeny of crosses of unaffected parents.
+   :::
+
+10. What is the relevance of the rareness of the phenotype under study in pedigree analysis generally, and what can be inferred in this problem?
+
     ::: {.content-visible when-profile="instructor"}
     Answer: Rareness leads to the assumption that people who marry into a family that is being studied do not carry the allele, which was assumed in entry 6.
     :::
 
-11.	In this family, whose genotypes are certain and whose are uncertain?
+11. In this family, whose genotypes are certain and whose are uncertain?
 
-	::: {.content-visible when-profile="instructor"}
+    ::: {.content-visible when-profile="instructor"}
     Answer: The only certain genotypes in the pedigree are John’s parents, John’s brother, and Martha’s great-grandmother and grandmother. All other individuals have uncertain genotypes.
     :::
 
-12.	In what way is John’s side of the pedigree different from Martha’s side? How does this difference affect your calculations?
-	
+12. In what way is John’s side of the pedigree different from Martha’s side? How does this difference affect your calculations?
+
     ::: {.content-visible when-profile="instructor"}
     Answer: John’s family can be treated simply as a monohybrid cross, with John having a 2/3 probability of being a carrier, while it is unknown whether either of Martha’s parents carry the allele. Therefore, Martha’s chance of being a carrier must be calculated as a series of probabilities.
     :::
 
-13.	Is there any irrelevant information in the problem as stated?
-	
+13. Is there any irrelevant information in the problem as stated?
+
     ::: {.content-visible when-profile="instructor"}
     Answer: The information regarding Martha’s sister and her children turns out to be irrelevant to the problem.
     :::
 
-14.	In what way is solving this kind of problem similar to solving problems that you have already successfully solved? In what way is it different?
-	
+14. In what way is solving this kind of problem similar to solving problems that you have already successfully solved? In what way is it different?
+
     ::: {.content-visible when-profile="instructor"}
     Answer: The problem contains a number of assumptions that have not been necessary in problem solving until now.
-    ::: 
+    :::
 
-15.	Can you make up a short story based on the human dilemma in this problem? 
-	
+15. Can you make up a short story based on the human dilemma in this problem? 
+
     ::: {.content-visible when-profile="instructor"}
     Answer: Many scenarios are possible in response to this question
     :::
@@ -149,7 +150,7 @@ Now try to solve the problem. If you are unable to do so, try to identify the ob
 ::: {.content-visible when-profile="instructor"}
 Solution to the Problem
 
-	Answer: p(child has galactosemia) = p(John is G/g) × p(Martha is G/g) × p(both parents passed g to the child) = (2/3)(1/4)(1/4) = 2/48 = 1/24
+Answer: p(child has galactosemia) = p(John is G/g) × p(Martha is G/g) × p(both parents passed g to the child) = (2/3)(1/4)(1/4) = 2/48 = 1/24
 :::
 
 
@@ -183,6 +184,7 @@ b.	The man has a 100 percent probability of having the c allele. His wife, who i
     1.0	 × 1/50 × 1/4 = 1/200 = 0.005
 c.	If the first child does have cystic fibrosis, then the woman is a carrier of the c allele. Because both parents are C/c, the chance that the second child will be normal is the probability of a normal child in a heterozygous × heterozygous mating, or 3/4.
 
+:::
 
 ## Exercise 62
 
@@ -256,6 +258,8 @@ Also, the probability of having a boy equals the probability of having a girl eq
     2.	p(taster girl) = p(taster) × p(girl) = 3/4 × 1/2 = 3/8
     3.	p(taster boy) = p(taster) × p(boy) = 3/4 × 1/2 = 3/8
 b.	p(taster for first two children) = p(taster for first child) × p(taster for second child) = 3/4 × 3/4 = 9/16
+
+:::
 
 ## 1 Exploring variation from mother to oocytes.
 
@@ -356,7 +360,6 @@ Pedigree 4: The best answer is autosomal recessive. Two unaffected individuals h
 ## Exercise 64
 Consider the accompanying pedigree for a rare human muscle disease.
 
-::: {.content-visible when-profile="instructor"}
 a.	What unusual feature distinguishes this pedigree from those studied earlier in this chapter?
 b.	Where do you think the mutant DNA responsible for this phenotype resides in the cell?
 
@@ -473,16 +476,16 @@ The cells of the ovarian tissue of the original mother must have contained a mix
 
 ## Exstra Exercise
 
-::: {.content-visible when-profile="instructor"}
 When twin pairs are examined to determine how frequently a disease that occurs in one twin also occurs in the other twin, the concordance rate of the disease can be determined. By comparing the concordance rate in several monozygotic (identical) twin pairs with that in several dizygotic (fraternal) twin pairs, it is possible to estimate the relative contributions of genetic and environmental factors to the disease. In the table below, the concordance rates for monozygotic (MZ) and dizygotic (DZ) twin pairs are given as percentages.
 
-Disease	MZ (%)	DZ (%)
-Disease A	95	87
-Disease B	100	100
-Disease C	100	1
-Disease D	100	50
-Disease E	100	25
-Disease F	47	12
+| Disease | MZ (%) | DZ (%) |
+|---|---:|---:|
+| Disease A | 95 | 87 |
+| Disease B | 100 | 100 |
+| Disease C | 100 | 1 |
+| Disease D | 100 | 50 |
+| Disease E | 100 | 25 |
+| Disease F | 47 | 12 |
 
 a. Which of the diseases A–F has a concordance rate that suggests:
 1) a multifactorial disease.
