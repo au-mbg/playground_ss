@@ -38,7 +38,7 @@ format:
     code-overflow: wrap
 
   ipynb:
-    number-sections: true
+    number-sections: false
     number-depth: 2
 
 format-links:

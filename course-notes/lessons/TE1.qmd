@@ -31,9 +31,9 @@ import matplotlib.pyplot as plt
 ## Exercise 9
 State four questions about inheritance that arose after Mendel’s rules of inheritance
 were rediscovered.
-Answer: From Chapter 1, pages 4–8; any four of these questions are acceptable:
 
 ::: {.content-visible when-profile="site-instructor"}
+Answer: From Chapter 1, pages 4–8; any four of these questions are acceptable:
 - Where in the cell are Mendel’s genes?
 - Can Mendelian genes explain the inheritance of continuously variable traits (such as human height)?
 - How do genes function inside cells in a way that enables them to control different states for a trait (such as flower color)?
@@ -42,6 +42,8 @@ Answer: From Chapter 1, pages 4–8; any four of these questions are acceptable:
 - How are genes regulated?
 - How is the information stored in DNA decoded to synthesize proteins?
 :::
+
+<!-- #cell -->
 
 ## Exercise 10
 Name four tools or enzymes that molecular geneticists can use to manipulate DNA or
@@ -63,6 +65,7 @@ synonymous with “techniques”):
     - Ligases (join DNA molecules end-to-end)
 :::
 
+<!-- #cell -->
 
 ## Exercise 12
 Mendel studied a tall variety of pea plants with stems that are 20 cm long and a dwarf
@@ -78,7 +81,9 @@ a. First-generation hybrids would have stems 16 cm long because that is the aver
 b. If the first-generation hybrids are all tall, then tall must be dominant, and you would expect a 3:1 ratio of tall to dwarf in the second generation
 :::
 
-## exercise 12 - another example of blending theory
+<!-- #cell -->
+
+## Exercise 12 - another example of blending theory
 
 ### The flower garden
 
@@ -89,6 +94,8 @@ In exercise 12 you were asked how tall a plant would be according to blending th
 flowers.flower_garden_widget()
 ```
 
+<!-- #cell -->
+
 ## Exercise 15
 The figure below shows the DNA sequence of a portion of one of the chromosomes from
 a trio (mother, father, and child). Can you spot any new point mutations in the child
@@ -97,7 +104,6 @@ that are not in either parent? In which parent did the mutation arise?
 
 
 ## Extra for exercise 15
-Ektra for exercise 15 from the book
 In exercise 15 you compared three alleles and found denovo mutations. 
 Spotting a de novo mutation would not be that easy in a real life, as it was in the small sequences you just compared, as the genome is much much longer than that. Imagine having to comapare thousands ands thousands of basepairs in the same way as you did in exercise 15 - that would be tiresome really fast!
 
@@ -154,6 +160,8 @@ mutations_found_2 =de_novo_mut(seq['Sequence'][0], seq['Sequence'][1], seq['Sequ
 print(f"Found {len(mutations_found_2)} de novo mutations at positions: {mutations_found_2}")
 ```
 
+<!-- #cell -->
+
 ## Exercise 16
 
 Fathers contribute more new point mutations to their children than mothers. You may
@@ -195,6 +203,7 @@ The expected number of new mutations on the Y for every one on an autosome is
 autosome is 1.33/1.5 = 0.889.
 :::
 
+<!-- #cell -->
 
 ## Exercise - understanding genetic traits: From simple to complex
 
@@ -209,6 +218,7 @@ Key Concepts:
 **Alleles and Genetic Score**: Each gene has different versions called alleles. We’re tracking a ‘plus’ (+) allele which contributes to the trait. Your ‘genetic score’ is simply the total number of these ‘+’ alleles you have across all the genes we’re considering.
 
 **Environmental Noise (env_sd)**: In real life, traits aren’t just about genes; the environment also plays a role. env_sd represents how much random environmental variation is added to the genetic effect. A low env_sd means the environment has little impact, while a high env_sd means it has a significant impact.
+
 
 ### Mendelian traits
 

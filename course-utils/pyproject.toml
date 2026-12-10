@@ -26,8 +26,8 @@ standard = [
     "plotly>=6.3.0",
     "scipy",
     "biopython",
-    "jupyter"
-
+    "jupyter",
+    "seaborn>=0.13.2,<0.14"
 ]
 
 pyodide = [
@@ -40,4 +40,5 @@ pyodide = [
     "plotly",
     "scipy",
     "biopython",
+    "seaborn"
 ]

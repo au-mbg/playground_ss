@@ -764,6 +764,3 @@ def crossing_over_widget():
         ]),
         output
     ])
-
-
-display(crossing_over_widget())

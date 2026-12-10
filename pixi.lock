@@ -10578,6 +10578,7 @@ packages:
   - scipy ; extra == 'standard'
   - biopython ; extra == 'standard'
   - jupyter ; extra == 'standard'
+  - seaborn>=0.13.2,<0.14 ; extra == 'standard'
   - matplotlib ; extra == 'pyodide'
   - numpy ; extra == 'pyodide'
   - openpyxl ; extra == 'pyodide'
@@ -10587,6 +10588,7 @@ packages:
   - plotly ; extra == 'pyodide'
   - scipy ; extra == 'pyodide'
   - biopython ; extra == 'pyodide'
+  - seaborn ; extra == 'pyodide'
   requires_python: '>=3.12'
 - pypi: https://files.pythonhosted.org/packages/02/8b/b83f7780dad22e0878e4c7bd9158ebd24ed12bc3d5e3a471cd0576f77ded/pyzmq-27.2.0-cp312-abi3-win_amd64.whl
   name: pyzmq

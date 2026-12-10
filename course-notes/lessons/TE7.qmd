@@ -1,5 +1,5 @@
 ---
-title: TE6
+title: TE7
 jupyter: python3
 jupyterlite: true
 execute:

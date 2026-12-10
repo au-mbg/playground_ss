@@ -426,5 +426,3 @@ def biochemical_pathway_widget():
 
     ])
 
-
-display(biochemical_pathway_widget())
