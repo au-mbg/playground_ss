@@ -13,14 +13,14 @@ website:
         text: Home
       - section: Lessons
         contents:
-          - lessons/TOE.qmd
+          - lessons/TE1.qmd
           - lessons/TE2.qmd
           - lessons/TE3_dihybrid.qmd
           - lessons/TE4.qmd
           - lessons/TE5.qmd
           - lessons/TE6.qmd
           - lessons/TE7.qmd
-          - lessons/TE16.qmd
+          - lessons/TE17.qmd
 
 brand: _brand.yml
 

@@ -32,6 +32,7 @@ jobs:
 
 
       - name: Render and assemble both course sites
+        timeout-minutes: 15
         run: pixi run publish
 
       - name: Stage notebooks
