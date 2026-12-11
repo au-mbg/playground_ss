@@ -4,3 +4,5 @@ project:
 teaching:
   show-solutions: true
   default-solution-title: "Solution"
+  jupyterlite:
+    notebook-profile: instructor
