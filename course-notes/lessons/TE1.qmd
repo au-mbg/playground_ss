@@ -32,7 +32,7 @@ import matplotlib.pyplot as plt
 State four questions about inheritance that arose after Mendel’s rules of inheritance
 were rediscovered.
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: From Chapter 1, pages 4–8; any four of these questions are acceptable:
 - Where in the cell are Mendel’s genes?
 - Can Mendelian genes explain the inheritance of continuously variable traits (such as human height)?
@@ -49,7 +49,7 @@ Answer: From Chapter 1, pages 4–8; any four of these questions are acceptable:
 Name four tools or enzymes that molecular geneticists can use to manipulate DNA or
 RNA molecules.
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: From Chapter 1, pages 10–11, any combination of the following tools and/or
 enzymes are acceptable answers (note that “tools” to a molecular geneticist is loosely
 synonymous with “techniques”):
@@ -75,7 +75,7 @@ a.  Under blending theory, how long would you expect the stems of first and seco
 
 b. Under Mendelian rules, and assuming stem length is controlled by a single gene, what would you expect to observe in the second-generation hybrids if all the first- generation hybrids were tall?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 a. First-generation hybrids would have stems 16 cm long because that is the average between 20 cm and 12 cm. The second generation would be a product of two 16- cm stemmed plants mating, so they would also have stems 16 cm long.
 
 b. If the first-generation hybrids are all tall, then tall must be dominant, and you would expect a 3:1 ratio of tall to dwarf in the second generation
@@ -175,7 +175,7 @@ b. On which type of chromosome would you expect the least number of new mutation
 
 c. Can you calculate the expected number of new mutations per base pair for a gene on the X and Y chromosome for every one new mutation in a gene on an autosome if the mutation rate in males is twice that in females
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 a. Y chromosome. All, or 100 percent of, Y chromosomes are passed through the
 male lineage via sperm. The production of sperm (spermatogenesis) continues
 throughout a man’s life, undergoing many rounds of cell division. Each round of

@@ -15,6 +15,17 @@ local function has_class(div, class)
   return false
 end
 
+local function notebook_solution(title, content)
+  local escaped_title = title:gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;")
+  -- Keep the wrapper in Markdown cells. The notebook writer splits raw blocks into raw cells.
+  local blocks = pandoc.Blocks({
+    pandoc.Para({pandoc.RawInline("html", "<details><summary>" .. escaped_title .. "</summary>")}),
+  })
+  blocks:extend(content)
+  blocks:insert(pandoc.Para({pandoc.RawInline("html", "</details>")}))
+  return blocks
+end
+
 return {
   Div = function(div)
     if not has_class(div, "callout-solution") then
@@ -27,9 +38,12 @@ return {
     end
 
     local value = quarto.metadata.get("teaching.default-solution-title")
-    local title = div.attributes["title"] or value or "Solution"
+    local title = div.attributes["title"] or (value and pandoc.utils.stringify(value)) or "Solution"
 
-    -- Render as a proper Quarto callout for the instructor
+    if quarto.doc.is_format("ipynb") then
+      return notebook_solution(title, div.content)
+    end
+
     return quarto.Callout({
       type = "important",
       title = title,

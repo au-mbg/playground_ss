@@ -31,7 +31,7 @@ biochemical_pathway_widget()
 b. At which point in the pathway is each mutant blocked?
 c. Would a heterokaryon composed of double mutants 1,3 and 2,4 grow on a minimal medium? Would 1,3 and 3,4? Would 1,2 and 2,4 and 1,4
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 Growth will be supported by a particular compound if it is later in the pathway than the
 enzymatic step blocked in the mutant. Restated, the more mutants a compound supports,
@@ -68,7 +68,7 @@ b. A plant has the genotype M1/m1 ; M2/m2. What would you expect its phenotype t
 c. If the plant in part b is selfed, what colors of progeny would you expect and in what proportions?
 d. Why are these mutants recessive
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a. If enzyme A was defective or missing (m2/m2), red pigment would still be made, and the petals would be red.
 b. Purple, because it has a wild-type allele for each gene, and you are told that the mutations are recessive.
@@ -106,7 +106,7 @@ second reaction?
 c. If the plants in parts a and b are crossed, what color petals will the F1 plants have?
 d. What ratio of purple:blue:white plants would you expect in the F2?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a. If enzyme B is missing, a white intermediate will accumulate and the petals will be
 white.
@@ -132,7 +132,7 @@ consisting of 22 erminettes, 14 blacks, and 12 pure whites. What genetic basis o
 erminette pattern is suggested? How would you test your hypotheses?
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 The progeny appear in an approximate ratio of 1:2:1. This suggests that you are dealing
 with a heterozygous x heterozygous cross involving one gene and that the erminette
@@ -166,7 +166,7 @@ normal foxes appeared in the progeny. For example, the repeated matings of the s
 of platinums produced 82 platinum and 38 normal progeny. All other such matings gave
 similar progeny ratios. State a concise genetic hypothesis that accounts for these result.
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 The key to solving this problem is in the statement that breeders cannot develop a pure-
 breeding stock and that a cross of two platinum foxes results in some normal progeny.
@@ -184,7 +184,7 @@ homozygous
 Two albinos marry and have four normal children. How is this possible?
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: It is possible to produce normally pigmented offspring from albino parents if
 albinism results from mutations in either of two different genes. If the cross is designated
 *A/A · b/b x a/a · B/B*
@@ -207,7 +207,7 @@ c. What results would they expect in the F2 if
 (1) it did act as a suppressor of *bli-4*?
 (2) it did not act as a suppressor of *bli-4*?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a. To assess the impact of the suppressor upon bli-4, a double mutant worm strain with the
 genotype *bli-4/bli-4 ; su/su* would have to be generated through controlled matings.
@@ -249,35 +249,35 @@ these two F2 plants have been
 ### Unpacking Problem 43
 1. What is the character being studied?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The character being studied is petal color.
 
    :::
 
 2. What is the wild-type phenotype?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The wild-type phenotype is blue.
 
    :::
 
 3. What is a variant?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: A variant is a phenotypic difference from wild type that is observed.
 
    :::
 
 4. What are the variants in this problem?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: There are two variants: pink and white.
 
    :::
 
 5. What does “in nature” mean?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: In nature means that the variants did not appear in laboratory stock and, instead,
    were found growing in wild populations (e.g., fields).
 
@@ -285,7 +285,7 @@ these two F2 plants have been
 
 6. In what way would the variants have been found in nature? (Describe the scene.)
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: Possibly, the variants were noticed as a small patch or even a single plant within a
    larger patch of wild type.
 
@@ -293,7 +293,7 @@ these two F2 plants have been
 
 7. At which stages in the experiments would seeds be used?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: Seeds would be grown to generate progeny from each cross.
 
    :::
@@ -301,7 +301,7 @@ these two F2 plants have been
 8. Would the way of writing a cross “blue  white,” for example, mean the same as “white 
    blue”? Would you expect similar results? Why or why not?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: Given that no sex linkage appears to exist (sex is not specified in parents or
    offspring), blue  white means the same as white  blue. Sometimes geneticists use the
    convention of writing the female parent first. Similar results would be expected because the
@@ -311,7 +311,7 @@ these two F2 plants have been
 
 9. In what way do the first two rows in the table differ from the third row?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The first two crosses show a 3:1 ratio in the F2, suggesting the segregation of one
    gene. The third cross has a 9:4:3 ratio for the F2, suggesting that two genes are segregating
    independently.
@@ -320,14 +320,14 @@ these two F2 plants have been
 
 10. Which phenotypes are dominant?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Blue is dominant to both white and pink.
 
     :::
 
 11. What is complementation?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Complementation refers to generation of wild-type progeny from the union of two
     genotypes that are mutant in different genes.
 
@@ -335,7 +335,7 @@ these two F2 plants have been
 
 12. Where does the blueness come from in the progeny of the pink x white cross?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: The ability to make blue pigment requires two enzymes that are individually
     defective in the pink or white strains. The F1 progeny of this cross is blue, since each has
     inherited one nonmutant allele for both genes and can therefore produce both functional
@@ -346,35 +346,35 @@ these two F2 plants have been
 13. What genetic phenomenon does the production of a blue F1 from pink and white parents
     represent?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Blueness from a pink x white cross arises through complementation.
 
     :::
 
 14. List any ratios that you can see.
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: The following ratios are observed: 3:1, 9:4:3.
 
     :::
 
 15. Are there any monohybrid ratios?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: There are monohybrid ratios observed in the first two crosses.
 
     :::
 
 16. Are there any dihybrid ratios?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: There is a modified 9:3:3:1 ratio in the third cross.
 
     :::
 
 17. What does observing monohybrid and dihybrid ratios tell you?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: A monohybrid ratio indicates that one gene is segregating, while a dihybrid ratio
     indicates that two genes are segregating independently.
 
@@ -382,21 +382,21 @@ these two F2 plants have been
 
 18. List four modified Mendelian ratios that you can think of.
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Possible answers are 15:1, 12:3:1, 9:6:1, 9:4:3, 9:7, 1:2:1, and 2:1.
 
     :::
 
 19. Are there any modified Mendelian ratios in the problem?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: There is a modified dihybrid ratio in the third cross.
 
     :::
 
 20. What do modified Mendelian ratios indicate generally?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: A modified dihybrid ratio most frequently indicates the interaction of two or more
     genes.
 
@@ -404,7 +404,7 @@ these two F2 plants have been
 
 21. What is indicated by the specific modified ratio or ratios in this problem?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Recessive epistasis is indicated by the modified dihybrid ratio.
 
     :::
@@ -412,7 +412,7 @@ these two F2 plants have been
 22. Draw chromosomes representing the meioses in the parents in the cross blue  white and
     representing meiosis in the F1.
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer:
     If A and B represent the chromatids carrying the relevant genes and if a represents the
     white allele:
@@ -437,7 +437,7 @@ these two F2 plants have been
 
 23. Repeat step 22 for the cross blue x pink
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Abbreviated answer:
     **Abbreviated answer:**
 
@@ -453,7 +453,7 @@ these two F2 plants have been
     :::
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 ## solution to the problem
 
 a. Let $A$ = wild type, $a$ = white, $B$ = wild type, and $b$ = pink.

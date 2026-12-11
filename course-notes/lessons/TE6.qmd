@@ -41,7 +41,7 @@ a. At what RF does the Haldane correction start to become substantial?
 b. Why can RF never exceed 50%, even for genes very far apart?
 c. Why does the right-hand curve approach infinity rather than levelling off?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 a. The Haldane correction starts to become noticeable at an RF of approximately 10% and becomes substantial at around 20%
 b. When two genes are sufficiently far apart on the same chromosome, they behave as if they assort independently. Independent assortment produces four equally frequent gamete types: two parental and two recombinant, each with a frequency of 25%. Consequently, the maximum expected recombination fraction is 50%. An RF of 50% therefore indicates that no genetic linkage can be detected between the two genes, regardless of whether they are located on the same chromosome or on different chromosomes
 c. According to Haldane's mapping function,
@@ -80,7 +80,7 @@ a. At 20 cM map distance, what proportion of meioses have a double crossover? Wh
 b. Why do recombinants plateau near 50% and not continue increasing?
 c. How does this simulation explain the shape of the Haldane curve you saw in Part 1?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 
 a. 1.6%. These crossovers restore the parental allele combination. Consequently, the offspring are classified as parental, and the crossover events remain undetected.
 b. WAs map distance increases, parental and recombinant allele combinations become increasingly equally likely. The genes eventually behave as if they assort independently, producing 50% parental and 50% recombinant offspring. Therefore, the expected recombination fraction cannot exceed 50%, even when the genetic distance continues to increase.
@@ -140,7 +140,7 @@ b. Why is the DCO class always the least frequent, regardless of the distances i
 c. If you were given only the offspring counts (without being told the gene order), how would you work out which gene is in the middle?
 d. How would you calculate the map distance between genes 1 and 2 from the progeny class counts?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 a. In a dobbelt crossover both the first and the last gene has crossed over leaving the middle gene as the only changed gene compared to the parental.
 The parental classes are \(ABC\) and \(abc\), whereas the double crossover classes are \(ABc\) and \(abC\).
 
@@ -181,7 +181,7 @@ B/b* were testcrossed with *a/a · b/b*. The results are as follows:
 
 For each set of progeny, use the chi^2 test to decide if there is evidence of linkage
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: Assume the loci are unlinked or independent. (This is your null hypothesis. If it can
 be rejected, the genes may be linked.)
 H0 = Loci are unlinked
@@ -276,7 +276,7 @@ a. Determine if any of these three loci are linked and, if so, show map distance
 b. Show the allele arrangement on the chromosomes of the triple heterozygote used in the testcross.
 c. Calculate interference, if appropriate.
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 a and b: Begin by calculating the allele frequencies at each of the three loci:
 | Trait | WT allele (+ allele) | Mutant allele |
 |:------|:--------------------:|:-------------:|
@@ -347,7 +347,7 @@ division segregation frequency is 8 percent.
 a. Draw two examples of second-division segregation patterns in this cross.
 b. What can be calculated by using the 8 percent value
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 a.
 !()['course-notes/Skærmbillede 2026-12-10 kl. 09.27.55.png']
 b. The 8 percent value can be used to calculate the distance between the gene and the
@@ -378,7 +378,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
 1. Are fungi generally haploid or diploid?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: Fungi are generally haploid.
 
    :::
@@ -386,7 +386,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 2. How many ascospores are in the ascus of Neurospora? Does your answer match the number
    presented in this problem? Explain any discrepancy.
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: There are four pairs, or eight ascospores, in each ascus. One member of each pair is
    presented in the data.
 
@@ -394,7 +394,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
 3. What is mating type in fungi? How do you think it is determined experimentally?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: A mating type in fungi is analogous to sex in humans, in that the mating types of two
    organisms must differ in order to have a mating that produces progeny. Mating type is
    determined experimentally simply by seeing if progeny result from specific crosses.
@@ -403,7 +403,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
 4. Do the symbols A and a have anything to do with dominance and recessiveness?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The mating types A and a do not indicate dominance and recessiveness. They simply
    symbolize the mating-type difference.
 
@@ -411,7 +411,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
 5. What does the symbol arg-1 mean? How would you test for this genotype?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The symbol arg-1 indicates that the organism requires arginine for growth. Testing
    for the genotype involves isolating nutritional mutants and then seeing if arginine
    supplementation will allow for growth.
@@ -420,7 +420,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
 6. How does the arg-1 symbol relate to the symbol +?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: arg-1+ indicates that the organism is wild type and does not require supplemental
    arginine for growth.
 
@@ -428,14 +428,14 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
 7. What does the expression wild type mean?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: Wild type refers to the common form of an organism in its natural population.
 
    :::
 
 8. What does the word mutant mean?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: Mutant means that, for the trait being studied, an organism differs from the wild
    type.
 
@@ -444,7 +444,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 9. Does the biological function of the alleles shown have anything to do with the solution of this
    problem?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The actual function of the alleles in this problem does not matter in solving the
    problem.
 
@@ -452,7 +452,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
 10. What does the expression linear octad analysis mean?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Linear octad analysis refers to the fact that the ascospores in each ascus are in a
     linear arrangement that reflects the order in which the two meiotic divisions and a subsequent
     mitotic division occurred to produce them.
@@ -468,7 +468,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 11. In general, what more can be learned from linear tetrad analysis that cannot be learned from
     unordered tetrad analysis?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Linear tetrad analysis allows for the mapping of centromeres in relation to genes,
     which cannot be done with unordered tetrad analysis.
 
@@ -477,7 +477,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 12. How is a cross made in a fungus such as Neurospora? Explain how to isolate asci and
     individual ascospores. How does the term tetrad relate to the terms ascus and octad?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: A cross is made in Neurospora by placing the two organisms in the same test tube or
     petri dish and allowing them to grow.
     Gametes develop and fertilization occurs, followed by meiosis, mitosis, and ascus formation.
@@ -490,7 +490,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 13. Where does meiosis take place in the Neurospora life cycle? (Show it on a diagram of the life
     cycle.)
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Meiosis occurs immediately following fertilization in Neurospora.
     !()['course-notes/Skærmbillede 2026-12-10 kl. 09.31.11.png']
 
@@ -498,21 +498,21 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
 14. What does Problem 41 have to do with meiosis?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Meiosis produced the ascospores that were analyzed.
 
     :::
 
 15. Can you write out the genotypes of the two parental strains?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: The cross is A · arg-1 ´ a · arg-1+.
 
     :::
 
 16. Why are only four genotypes shown in each class?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: After meiosis, there are four haploid nuclei, each containing one chromatid of the
     originally paired chromosomes. These nuclei then undergo a single round of mitosis, two
     yield two genetically identical nuclei, resulting in four pairs of two spores each or eight total
@@ -526,7 +526,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
     many ways as possible.) Can you think of more possibilities in this cross? If so, why are they
     not shown?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: The seven classes represent the seven types of outcomes. The specific outcomes can
     be classified as follows:
 
@@ -559,7 +559,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 18. Do you think there are several different spore orders within each class? Why would these
     different spore orders not change the class?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: This is exemplified in the answer to part 17 above
 
     :::
@@ -570,7 +570,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
     A · arg
     A · arg
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: The class is identical with class 1 in the problem, but inverted. These are included in
     class 1 in the table.
 
@@ -578,7 +578,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
 20. What does the expression linkage arrangement mean?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Linkage arrangement refers to the relative positions of the two genes and the
     centromere along the length of the chromosome.
 
@@ -586,7 +586,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
 21. What is a genetic interval?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: A genetic interval refers to the region between two loci, whose size is measured in
     map units.
 
@@ -595,7 +595,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 22. Why does the problem state “centromere or centromeres” and not just “centromere”? What is
     the general method for mapping centromeres in tetrad analysis?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: The problem does not specify whether the two loci are on separate chromosomes or
     are on the same chromosome.
     The general formula for calculating the distance of a locus to its centromere is to measure the
@@ -610,7 +610,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
     formula or by inspection? Is this a recombinant genotype? If so, is it the only recombinant
     genotype?)
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Recall that there are eight ascospores per ascus so it the double of the table number!
     By inspection, the frequency of recombinant A arg-1+ ascospores is 4(125) + 2(100) + 2(36) +
     4(4) + 2(6) = 800.
@@ -621,14 +621,14 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 24. The first two classes are the most common and are approximately equal in frequency. What
     does this information tell you? What is their content of parental and recombinant genotypes?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Class 1 is parental; class 2 is nonparental ditype.
     Because they occur at equal frequencies, the two genes are not linked! They are independent!
 
     :::
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Solution to the Problem
 a. The cross is A · arg-1 ´ a · arg-1+. Use the classification of asci in part 17 above.
 First, decide if the two genes are linked by using the formula PD > NPD, when the genes are linked,
@@ -698,7 +698,7 @@ d. Infer the order of the loci for any group with three or more loci.
 | H | ns | ns | 5  | ns | ns | 25 | ns |    |
 | I | ns | ns | ns | 26 | 14 | ns | ns | ns |
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a. 3
 b. A G ; B C F H ; D E I
@@ -716,7 +716,7 @@ measured RF = 5%, 10%, 20%, 30%, and 40%.
 Sketch a graph of RF against cM, and use it to answer the question, when should one use a map
 function?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: The formula for the Haldane mapping function is
 $$
 \mathrm{cM}=-100\cdot\frac{\ln(1-2RF)}{2}
@@ -751,7 +751,7 @@ b. Earth phenotypes for all three characters?
 c. Vulcan ears and heart but Earth adrenals?
 d. Vulcan ears but Earth heart and adrenals?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: Part a of this problem is solved two ways: once in the standard way and once in a
 way that emphasizes a more mathematical approach.
 The cross is

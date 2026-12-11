@@ -27,7 +27,7 @@ between them. If Ad/Ad is crossed with aD/aD and the F1 is intercrossed, what ph
 will be seen in the F2, and in what proportions?
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 P A d/A d x a D/a D
 F1 A d/a D
@@ -59,7 +59,7 @@ d. Investigate how increasing the genetic distances affects the relative frequen
 e. Can genes located on the same chromosome produce an offspring distribution resembling that expected from independently assorting genes? Use the illustration to support your explanation.
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 P   R S/r s x R S/r s
 gametes RS 1/2 (1 − 0.35) = 0.325
@@ -97,7 +97,7 @@ e·F 2/6
 Explain these results
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: The cross is E/e · F/f x e/e · f/f. The observed proportions’ progeny suggest that
 the two loci are not independent. Rather, a gamete with E is twice as likely to carry F as to
 carry f. This pattern suggests the E and F loci are linked. If there is linkage, then E f and e
@@ -112,7 +112,7 @@ Their progeny include 442 A/a · B/b, 458 a/a · b/b, 46 A/a · b/b, and 54 a/a 
 these results.
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: The problem states that a female that is A/a · B/b is testcrossed. If the genes are
 unlinked, they should assort independently, and the four progeny classes should be present
 in roughly equal proportions. This is clearly not the case. The A/a · B/b and a/a · b/b classes
@@ -131,7 +131,7 @@ testcross progeny will be a/a · B/b if the two genes are (a) unlinked; (b) comp
 (no crossing over at all); (c) 10 m.u. apart; (d) 24 m.u. apart?
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: The cross is A/A · B/B x a/a · a/a. The F1 would be A/a · B/b.
 a. If the genes are unlinked, all four progeny classes from the testcross (including a/a ;
 B/b) would equal 25 percent.
@@ -147,7 +147,7 @@ d. 12 percent (see logic of part c).
 In a haploid organism, the C and D loci are 8 m.u. apart. From a cross C d  c D, give the
 proportion of each of the following progeny classes: **(a)** *C D;* **(b)** *c d;* **(c)** *C d;* **(d)** all recombinants.
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: Meiosis is occurring in an organism that is *C d/c D*, ultimately producing haploid
 spores. The parental genotypes are C d and c D, in equal frequency. The recombinant types
 are*C D* and *c d*, in equal frequency. Eight map units means 8 percent recombinants. Thus,
@@ -181,7 +181,7 @@ c. Calculate interference, if appropriate
 1. Sketch cartoon drawings of the P, F1, and tester corn plants, and use arrows to show exactly
    how you would perform this experiment. Show where seeds are obtained.
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The drawing should show the pollen transfer needed to make F1 and testcross
    progeny. The progeny should be shown as corn seeds, which are grown into plants for
    phenotypic classification.
@@ -191,7 +191,7 @@ c. Calculate interference, if appropriate
 2. Why do all the +’s look the same, even for different genes? Why does this not cause
    confusion?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The +’s all look the same because they signify wild type for each gene. The
    information is given in a specific order, which prevents confusion, at least initially.
    However, as you work the problem, which may require you to reorder the genes, errors can
@@ -203,7 +203,7 @@ c. Calculate interference, if appropriate
 
 3. How can a phenotype be purple and brown, for example, at the same time?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The phenotype is purple leaves and brown midrib to seeds. In other words, the
    two colors refer to different parts of the organism.
 
@@ -211,14 +211,14 @@ c. Calculate interference, if appropriate
 
 4. Is it significant that the genes are written in the order p-v-b in the problem?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: There is no significance associated with the original sequence of the data.
 
    :::
 
 5. What is a tester, and why is it used in this analysis?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: A tester is a homozygous recessive for all genes being studied. It is used so that
    the meiotic products of the F1 can be seen directly in the phenotype of the testcross
    progeny.
@@ -228,7 +228,7 @@ c. Calculate interference, if appropriate
 6. What does the column marked “Progeny phenotypes” represent? In class 1, for example,
    state exactly what “gre sen pla” means.
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The progeny phenotypes allow you to infer the genotypes of the plants. gre sen pla
    is the number of progeny that have green leaves, are virus sensitive, and have no midribs
    on the seeds. These must be of genotype +/p · +/v · +/b and must have arisen from F1
@@ -240,7 +240,7 @@ c. Calculate interference, if appropriate
    marked “F1 gametes”? In what way is comparison of these two types of gametes relevant to
    recombination?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: Gametes refers to the gametes of the two pure-breeding parents. F1 gametes refers
    to the gametes produced by the completely heterozygous F1 progeny. They represent the
    genetic INPUT and OUTPUT of the F1, and allow assessment of recombination.
@@ -249,14 +249,14 @@ c. Calculate interference, if appropriate
 
 8. Which meiosis is the main focus of study? Label it on your drawing.
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The main focus is meiosis occurring in the F1 plant.
 
    :::
 
 9. Why are the gametes from the tester not shown?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The gametes from the tester are not shown because as testers, their genotype is
    obvious; they contribute nothing to the phenotypic differences seen in the progeny.
 
@@ -264,7 +264,7 @@ c. Calculate interference, if appropriate
 
 10. Why are there only eight phenotypic classes? Are there any classes missing?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Eight phenotypic classes are expected for three autosomal genes, whether or not
     they are linked, when all three genes have simple dominant-recessive relationships among
     their alleles. The general formula for the number of expected phenotypes is 2n, where n is
@@ -275,7 +275,7 @@ c. Calculate interference, if appropriate
 11. What classes (and in what proportions) would be expected if all the genes were on separate
     chromosomes?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: If the three genes were on separate chromosomes, the expectation would be a
     1:1:1:1:1:1:1:1 ratio (all classes at 1/8).
 
@@ -284,7 +284,7 @@ c. Calculate interference, if appropriate
 12. To what do the four pairs of class sizes (very big, two intermediates, very small)
     correspond?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: The four classes of data correspond to the parentals (largest), two groups of single
     crossovers (intermediate), and double crossovers (smallest).
 
@@ -293,7 +293,7 @@ c. Calculate interference, if appropriate
 13. What can you tell about gene order simply by inspecting the phenotypic classes and their
     frequencies?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: By comparing the parentals with the double crossovers, gene order can be
     determined. The gene in the middle has “flipped” when compared to the parental
     chromosomes + + + and p v b. In this case, one double is + v b and one is p + +. This
@@ -303,7 +303,7 @@ c. Calculate interference, if appropriate
 
 14. What will be the expected phenotypic class distribution if only two genes are linked?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Let the cross be A B C × a b c, Two linked genes (let’s say A and B will show the
     parental A B and a b classes exceeding the recombinants a B and A b. Each of these four
     classes will have equal numbers of C and c.
@@ -313,7 +313,7 @@ c. Calculate interference, if appropriate
 15. What does the word point refer to in a three-point testcross? Does this word usage imply
     linkage? What would a four-point testcross be like?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Point refers to locus. The usage does not imply linkage but rather a testing for
     possible linkage. A four-point testcross would look like the following: a/+ · b/+ · c/+ · d/+
     x a/a · b/b · c/c · d/d.
@@ -322,7 +322,7 @@ c. Calculate interference, if appropriate
 
 16. What is the definition of recombinant, and how is it applied here?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: A recombinant refers to an individual that has an allelic combination different
     from the gametes that formed its parent. In the system being used in this question, testcross
     progeny (”output”) are compared with the gametes that formed the F1 heterozygote
@@ -332,7 +332,7 @@ c. Calculate interference, if appropriate
 
 17. What do the “Recombinant for” columns mean?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: The “recombinant for” columns refer to specific gene pairs and progeny that
     exhibit recombination between those gene pairs.
 
@@ -340,7 +340,7 @@ c. Calculate interference, if appropriate
 
 18. Why are there only three “Recombinant for” columns?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: There are three “recombinant for” columns because three genes can be grouped in
     only three different gene combinations (e.g. 1-2, 1-3, 2-3).
 
@@ -348,7 +348,7 @@ c. Calculate interference, if appropriate
 
 19. What do the R’s mean, and how are they determined?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: R refers to recombinant progeny, and they contain different configurations of
     alleles from those that formed their heterozygous parent.
 
@@ -358,7 +358,7 @@ c. Calculate interference, if appropriate
 
 21. What is the diagnostic test for linkage?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: The diagnostic test for linkage is a recombinant frequency of significantly less
     than 50 percent.
 
@@ -366,7 +366,7 @@ c. Calculate interference, if appropriate
 
 22. What is a map unit? Is it the same as a centimorgan?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: A map unit represents a recombinant frequency of 1% and is more or less the
     same as a centimorgan.
 
@@ -375,7 +375,7 @@ c. Calculate interference, if appropriate
 23. In a three-point testcross such as this one, why are the F1 and the tester not considered to be
     parental in calculating recombination? (They are parents in one sense.)
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: In the tester, recombination cannot be detected in the gamete contribution to the
     progeny because the tester is homozygous. Although the F1 individual is parent, the
     relevant parents for this analysis are the parents that produced the F1.
@@ -385,7 +385,7 @@ c. Calculate interference, if appropriate
 24. What is the formula for interference? How are the “expected” frequencies calculated in the
     coefficient-of-coincidence formula?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Interference I = 1 − coefficient of coincidence = 1 − (observed double
     recombinants/expected double recombinants). The expected doubles are equal to the
     frequency of recombinants in the first region  frequency of recombinants in the second
@@ -395,7 +395,7 @@ c. Calculate interference, if appropriate
 
 25. Why does part c of the problem say “if appropriate”?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: If the three genes are not all linked, then interference cannot be calculated.
 
     :::
@@ -404,7 +404,7 @@ c. Calculate interference, if appropriate
     would take the most work to score? Approximately how many progeny are represented by
     one corncob?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: A great deal of work is required to obtain 10,000 progeny in corn because each
     seed on a cob represents one progeny. Each cob may contain as many as 200 seeds. While
     seed characteristics can be assessed at the cob stage, for other characteristics such as leaf
@@ -413,7 +413,7 @@ c. Calculate interference, if appropriate
 
     :::
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a. The three genes are linked.
 b. Comparing the parentals (most frequent) with the double recombinants (least frequent), the gene order is v p b. There were 2200 recombinants between v and p, and 1500 between p and b. The general formula for map units is m.u. = 100% (number of recombinants)/total number of progeny. Therefore, the map units between v and p = 100% (2200)/10,000 = 22 m.u., and the map units between p and b = 100% (1500)/10,000 = 15 m.u. The map is
@@ -438,7 +438,7 @@ alleles. This triple heterozygote was testcrossed. The progeny phenotypes were
 a. Are any of the genes linked? If so, draw a map labeled with map distances. (Do not bother with a correction for multiple crossovers.)
 b. The triple heterozygote was originally made by crossing two pure lines. What were their genotypes?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 a. Yes, the data indicate that the three genes are linked. The most common classes of
 progeny, albino *(al b+ fu+)* and brown, fuzzy *(al+ b fu)*, represent the “parental”
 chromosomes. (Gene order is not specified.) The least common classes of progeny,
@@ -486,7 +486,7 @@ The results were
 a. From these results, calculate a simple recombinant frequency.
 b. Use the Haldane mapping function to convert the RF value into a “corrected” map distance.
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 
 Answer: Since the cross is + +  c m, the first class of tetrad is PD, the second class is T,
 and the third class is NPD. That PD > NPD tells you the genes are linked.
@@ -526,7 +526,7 @@ b. Draw the chromosomes of the parents.
 c. If you deduced linkage, state the map unit value or values and show how they were
 obtained
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 
 Answer: There are three patterns of possible outcomes from a testcross of a triply
 heterozygous parent. If all genes are linked, you expect pairs of roughly equal numbers of

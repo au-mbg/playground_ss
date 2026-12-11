@@ -25,7 +25,7 @@ import matplotlib.pyplot as plt
 ## Exercise 58
 Suppose that a husband and wife are both heterozygous for a recessive allele for albinism. If they have dizygotic (two-egg) twins, what is the probability that both the twins will have the same phenotype for pigmentation?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: Because the parents are heterozygous, both are A/a. Both twins could be albino, or both twins could be normal. The probability of being normal (A/–) is 3/4, and the probability of being albino (a/a) is 1/4.
 p(both normal) + p(both albino)
 	p(first normal) × p(second normal) + p(first albino) × p(second albino) 
@@ -38,13 +38,13 @@ John and Martha are contemplating having children, but John’s brother has gala
 ### Unpacking the problem
 1. Can the problem be restated as a pedigree? If so, write one
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    !()['course-notes/Skærmbillede 2026-12-10 kl. 16.13.25.png']
    :::
 
 2. Can parts of the problem be restated by using Punnett squares?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: In order to state this problem as a Punnett square, you must first know the genotypes of John and Martha. The genotypes can be determined only through considering the pedigree. Even with the pedigree, however, the required genotypes to have a galactosemic child can be stated only as G/– for both John and Martha.
    ¢The probability that John is heterozygous is 2/3. John’s parents were both G/g. A Punnett square for their mating would be:
    !()['course-notes/Skærmbillede 2026-12-10 kl. 16.14.41.png']
@@ -65,19 +65,19 @@ John and Martha are contemplating having children, but John’s brother has gala
 ## Exercise 65
 3. Can parts of the problem be restated by using branch diagrams?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: While the above information could be put into a branch diagram, it does not easily fit into one and overcomplicates the problem, just as a Punnett square would
    :::
 
 4. In the pedigree, identify a mating that illustrates Mendel’s first law.
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The marriage between John’s parents illustrates Mendel’s first law, a simple monohybrid cross showing equal segregation in both parents.
    :::
 
 5. Define all the scientific terms in the problem, and look up any other terms about which you are uncertain.
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The scientific words in this problem are galactosemia, autosomal, and recessive.
    Galactosemia is a metabolic disorder characterized by the absence of the enzyme galactose-1-phosphate uridyltransferase, which results in an accumulation of galactose. In the vast majority of cases, galactosemia results in an enlarged liver, jaundice, vomiting, anorexia, lethargy, and very early death if galactose is not omitted from the diet (initially, the child obtains galactose from milk). Autosomal refers to genes that are on the autosomes.
    Recessive means that it is not expressed in the presence of a specific alternative allele, called dominant. In order for an allele to be expressed, it must be homozygous.
@@ -86,68 +86,68 @@ John and Martha are contemplating having children, but John’s brother has gala
 
 6. What assumptions need to be made in answering this problem?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The major assumption is that, if nothing is stated about a person’s phenotype, the person is of normal phenotype. Another assumption that may be of value, but is not actually needed, is that all people marrying into these two families are normal and do not carry the allele for galactosemia.
    :::
 
 7. Which unmentioned family members must be considered? Why?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The people not mentioned in the problem but who must be considered are John’s parents and Martha’s grandparent and parent descended from her affected great-grandmother.
    :::
 
 8. What statistical rules might be relevant, and in what situations can they be applied? Do such situations exist in this problem?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: The major statistical rule needed to solve the problem is the product rule. It is used to calculate the cumulative probabilities described in part 2 of this unpacked solution (e.g., What is the probability that Martha’s parent inherited the galactosemia allele and 
    that the parent passed that allele on to Martha and that Martha will pass that allele on to her child?).
    :::
 
 9. What are two generalities about autosomal recessive diseases in human populations?
 
-   ::: {.content-visible when-profile="instructor"}
+   ::: {.callout-solution}
    Answer: Autosomal recessive disorders are assumed to be rare and to occur equally frequently in males and females. They are mostly seen in progeny of crosses of unaffected parents.
    :::
 
 10. What is the relevance of the rareness of the phenotype under study in pedigree analysis generally, and what can be inferred in this problem?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Rareness leads to the assumption that people who marry into a family that is being studied do not carry the allele, which was assumed in entry 6.
     :::
 
 11. In this family, whose genotypes are certain and whose are uncertain?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: The only certain genotypes in the pedigree are John’s parents, John’s brother, and Martha’s great-grandmother and grandmother. All other individuals have uncertain genotypes.
     :::
 
 12. In what way is John’s side of the pedigree different from Martha’s side? How does this difference affect your calculations?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: John’s family can be treated simply as a monohybrid cross, with John having a 2/3 probability of being a carrier, while it is unknown whether either of Martha’s parents carry the allele. Therefore, Martha’s chance of being a carrier must be calculated as a series of probabilities.
     :::
 
 13. Is there any irrelevant information in the problem as stated?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: The information regarding Martha’s sister and her children turns out to be irrelevant to the problem.
     :::
 
 14. In what way is solving this kind of problem similar to solving problems that you have already successfully solved? In what way is it different?
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: The problem contains a number of assumptions that have not been necessary in problem solving until now.
     :::
 
 15. Can you make up a short story based on the human dilemma in this problem? 
 
-    ::: {.content-visible when-profile="instructor"}
+    ::: {.callout-solution}
     Answer: Many scenarios are possible in response to this question
     :::
 
 Now try to solve the problem. If you are unable to do so, try to identify the obstacle and write a sentence or two describing your difficulty. Then go back to the expansion questions and see if any of them relate to your difficulty.
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Solution to the Problem
 
 Answer: p(child has galactosemia) = p(John is G/g) × p(Martha is G/g) × p(both parents passed g to the child) = (2/3)(1/4)(1/4) = 2/48 = 1/24
@@ -162,7 +162,7 @@ a.	Deduce the inheritance of this condition, stating your reasons.
 b.	If persons 1 and 2 marry, what is the probability that their first child will have the kidney disease?
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a.	Autosomal recessive: affected individuals inherited the trait from unaffected parents and a daughter inherited the trait from an unaffected father.
 b.	Both parents must be heterozygous to have a 1/4 chance of having an affected child. Parent 2 is heterozygous, since her father is homozygous for the recessive allele, and parent 1 has a 1/2 chance of being heterozygous, since his father is heterozygous because parent 1’s paternal grandmother was affected. Overall, 1 × 1/2 × 1/4 = 1/8.
@@ -174,7 +174,7 @@ a.	Draw the pedigree as far as described.
 b.	If the frequency in the population of heterozygotes for cystic fibrosis is 1 in 50, what is the chance that the couple’s first child will have cystic fibrosis?
 c.	If the first child does have cystic fibrosis, what is the probability that the second child will be normal?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a.	Let C stand for the normal allele and c stand for the allele that causes cystic fibrosis.
 !()['course-notes/Skærmbillede 2026-12-10 kl. 16.23.50.png']
@@ -204,7 +204,7 @@ c.	Consider the four unaffected children of parents III-4 and III-5. In all four
 
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a.	The disorder appears to be autosomal dominant because all affected individuals have an affected parent. If the trait was recessive, then I-1, II-2, III-1, and III-8 would all have to be carriers (heterozygous for the rare allele). Equal numbers of both sexes are shown making X linkage initially seem unlikely. This is supported by male-to-male transmission in the cross of generation II parents, which is impossible for X linkage.
 b.	Assuming dominance, the genotypes are:
@@ -222,7 +222,7 @@ a.	Determine the most likely mode of inheritance of this disease.
 b.	Write the genotype of each family member according to your proposed mode of inheritance.
 c.	If you were this family’s doctor, how would you advise the three couples in the third generation about the likelihood of having an affected child?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a.	Recessive (unaffected parents have affected progeny) and X-linked (only assumption is that the grandmother, I-2, is a carrier). If autosomal, then I-1, I-2, and II-6 would all have to be carriers.
 b.	Generation I:	XA/Y, XA/Xa
@@ -235,7 +235,7 @@ c.	Because it is stated that the trait is rare, the assumption is that no one ma
 ## Exercise 72
 An X-linked dominant allele causes hypophosphatemia in humans. A man with hypophosphatemia marries a normal woman. What proportion of their sons will have hypophosphatemia?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: Let H = hypophosphatemia and h = normal. The cross is H/Y × h/h, yielding H/h (females) and h/Y (males). The answer is 0 percent because sons always inherit an X chromosome from their mothers and a Y chromosome from their fathers.
 :::
 
@@ -247,7 +247,7 @@ a. The ability to taste the chemical phenylthiocarbamide is an autosomal dominan
     3.	a taster boy?
 b.	What is the probability that their first two children will be tasters of either sex?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a.	By considering the pedigree (below), you will discover that the cross in question is T/t × T/t. Therefore, the probability of being a taster is 3/4, and the probability of being a nontaster is 1/4.
 
@@ -346,7 +346,7 @@ Four human pedigrees are shown in the accompanying illustration. The black symbo
 !()['course-notes/Skærmbillede 2026-12-10 kl. 16.30.32.png']
 a.	For each pedigree, state whether the abnormal condition is dominant or recessive. Try to state the logic behind your answer.
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a.	Pedigree 1: The best answer is autosomal recessive because two unaffected individuals had affected progeny. For it to be X-linked, the father in the last cross would have to be affected. Also, the disorder skips generations and appears in a mating between two related individuals.
 
@@ -467,7 +467,7 @@ diseased.
 
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: 
 Recall that each cell has many mitochondria, each with numerous genomes. Also, recall that cytoplasmic segregation is routinely found in mitochondrial mixtures within the same cell.
 
@@ -506,7 +506,7 @@ b. Which of the following inheritance patterns are likely for endometriosis?
 4) Multifactorial
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a. 	Disease A = 2) a highly contagious disease of childhood.
 Disease B = 3) a mitochondrial disease.

@@ -40,7 +40,7 @@ a. Propose a genetic explanation for the inheritance pattern.
 b. Suggest a simple test for your model.
 c. Account for the reduced photosynthesis, sickliness, and yellowish appearance
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a. Because photosynthesis is affected and the plants are yellow rather than green, it is
 likely that the chloroplasts are defective. If the defect maps to the DNA of the
@@ -74,7 +74,7 @@ d) If the following cross is made,
 variegated female x green male
 what progeny types can be predicted? What about the reciprocal cross?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a) The plant has sectors that are normally photosynthesizing green, and others that are lethal
 white due to lack of chlorophyll. The white areas are essentially parasitic on the green areas.
@@ -107,7 +107,7 @@ A dark female moth is crossed with a dark male. All the male progeny are dark, b
 half the female progeny are light and the rest are dark. Propose an explanation for this
 pattern of inheritance
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: When results of a cross are sex-specific, sex linkage should be considered.
 In this case (and moths generally), the data can be explained best if the heterogametic sex is
 actually the female, while the male is the homogametic sex.
@@ -131,7 +131,7 @@ b. According to your model for part a, what progeny and proportions are predicte
 female *stp;nic3* x male wild type
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a. This inheritance pattern is diagnostic for cytoplasmic organelle inheritance. These
 crosses indicate the mutant gene resides in the mitochondria. (Neurospora is a fungus
@@ -163,7 +163,7 @@ e. Calculate the probability of obtaining the darkest possible flower when six l
 Explain why this phenotype might be absent from your garden
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a. There should be nine classes—0, 1, 2, 3, 4, 5, 6, 7, 8 “doses.”
 b. There should be 13 classes—0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 “doses
@@ -177,7 +177,7 @@ e. 1/64
 In the self of a polygenic trihybrid R1/r1 ; R2/r2 ; R3/r3, use the product and sum rules to
 calculate the proportion of progeny with just one polygene “dose
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 There are three ways for a self of this genotype to give rise to just one dose—one dose of R1,
 of R2, or of R3.
@@ -194,7 +194,7 @@ type considered in this chapter or (2) to a dominant nuclear mutation that inhib
 chlorophyll production and is present only in certain tissue layers of the plant as a
 mosaic. Outline the experimental approach that you would use to resolve this problem.
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 If the variegation is due to a chloroplast mutation, then the phenotype of the offspring will
 be controlled solely by the phenotype of the maternal parent. Look for flowers on white
@@ -215,7 +215,7 @@ second parent, (3) either parent, and (4) neither parent?
 b. What proportion of progeny will be genotypically the same as (1) the first parent, (2) the
 second parent, (3) either parent, and (4) neither parent?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 
 a. Because each gene assorts independently, each probability should be considered
 separately and then multiplied together for the answer.
@@ -248,7 +248,7 @@ If a diagram shows an impossible situation, say so.
 
 !()['course-notes/Skærmbillede 2026-12-08 kl. 14.25.15.png']
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 (1) Impossible: The alleles of the same genes are on nonhomologous chromosomes.
 (2) Meiosis II

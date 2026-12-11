@@ -23,7 +23,7 @@ import numpy as np
 ## Exercise 26
 Make up a sentence including the words chromosome, genes, and genome.
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Example of a correct answer: The human genome contains an estimated 20,000–25,000 genes located on 23
 different chromosome
 :::
@@ -65,7 +65,7 @@ Four of the following event are part of both meiosis and mitosis, but only one i
 - Chromosome movement to poles
 - Chromosome pairing
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: Chromosome pairing
 :::
 
@@ -80,7 +80,7 @@ from playground.utils import endosperm_inheritance_widget
 display(endosperm_inheritance_widget())
 ```
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: The endosperms would be f´´/f ´/f ´ (floury) and f ´/f ´´/f´´ (flinty). Clearly, an
 allelic dose effect.
 :::
@@ -92,7 +92,7 @@ Vi tilføjer her en figur der visualisere endosperm - jeg tror vi sætter den p�
 If you had a fruit fly (Drosophila melanogaster) that was of phenotype A, what test
 would you make to determine if the fly’s genotype was A/A or A/a?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: Do a testcross (cross to a/a). If the fly was A/A, all the progeny will be
 phenotypically A; if the fly was A/a, half the progeny will be A and half will be a.
 :::
@@ -105,7 +105,7 @@ a. If a mutation creates a null allele, do you think this allele will be recessi
 dominant?
 b. What assumptions need to be made to answer part a?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 a. This would be an example of a haploinsufficient gene, since one copy of the wild-
 type allele does not produce enough protein product for normal function. In the
@@ -163,7 +163,7 @@ f2_df
 ```
 
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer:
 
 a. The data for both crosses suggest that both A and B mutant plants are
@@ -202,7 +202,7 @@ self of this plant, wants to produce a plant of genotype y/y to use as a tester.
 progeny plants need to be grown to be 95 percent sure of obtaining at least one in the
 sample?
 
-::: {.content-visible when-profile="instructor"}
+::: {.callout-solution}
 Answer: The probability of obtaining y/y from this cross is 1/4, and the probability of
 not obtaining it is 3/4. Since only one plant is needed, the probability of not getting this
 genotype in n trials is (3/4)n. Because the probability of failure must be no greater than
