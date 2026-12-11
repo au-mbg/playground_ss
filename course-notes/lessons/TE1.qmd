@@ -219,6 +219,7 @@ Key Concepts:
 
 **Environmental Noise (env_sd)**: In real life, traits aren’t just about genes; the environment also plays a role. env_sd represents how much random environmental variation is added to the genetic effect. A low env_sd means the environment has little impact, while a high env_sd means it has a significant impact.
 
+<!-- #cell -->
 
 ### Mendelian traits
 
@@ -329,6 +330,7 @@ ax.set_title("Phenotype")
 We are now going to look at a trait that is affected by 1, 2 or 3 different loci. The widget below allows you to simulate a trait in a population affected by 1,2 or 3 loci.
 
 ```{python}
+#| eval: false
 from playground.utils import quantitative_trait_widget
 
 display(quantitative_trait_widget())
@@ -336,6 +338,7 @@ display(quantitative_trait_widget())
 
 Looking at the 1-gene trait (Mendelian) and the summary table of its phenotypic classes, how do you think changing the sample size ( 𝑁 ) from 500 to, say, 50 or 5000 would affect the sampling error in the observed ratios of these phenotypic classes? What might you expect to see if you ran the simulation with a much smaller or much larger number of individuals?
 
+<!-- #cell -->
 
 
 
