@@ -33,7 +33,21 @@ jobs:
 
       - name: Render and assemble both course sites
         timeout-minutes: 15
-        run: pixi run publish
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          pixi run --locked python -c "import ipykernel; print('ipykernel', ipykernel.__version__)"
+          # Retry one stalled render. The publish task cleans partial output before rendering.
+          if timeout --kill-after=15s 4m pixi run --locked publish; then
+            exit 0
+          else
+            status=$?
+          fi
+          if [[ "$status" != 124 && "$status" != 137 ]]; then
+            exit "$status"
+          fi
+          echo "::warning::Quarto render timed out or was killed (exit $status). Retrying from a clean build."
+          timeout --kill-after=15s 4m pixi run --locked publish
 
       - name: Stage notebooks
         run: pixi run stage-notebooks
