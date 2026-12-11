@@ -68,6 +68,8 @@ seaborn = ">=0.13.2,<0.14"
 
 [pypi-dependencies]
 jupyter = ">=1.1.1, <2"
+# 7.4 fixes intermittent hangs while waiting for kernel replies (ipykernel #1529).
+ipykernel = ">=7.4.0,<8"
 course-utils = { path = "course-utils/", editable = true }
 
 [feature.dev.dependencies]
