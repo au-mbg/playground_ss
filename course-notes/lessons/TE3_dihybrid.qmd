@@ -31,7 +31,7 @@ b. What genotypic ratio is produced from selfing it?
 c. What phenotypic ratio is produced from testcrossing it?
 d. What genotypic ratio is produced from testcrossing it
 
-::: {.content-visible when-profile="site-instructor"}
+::: {.content-visible when-profile="instructor"}
 Answer:
 a. The expected phenotypic ratio from the self cross of A/a ; B/b is:
 9 A– ; B–
@@ -68,7 +68,7 @@ e. A/A ; B/B
 f. A/a ; B/b
 g. a/a ; b/b
 
-::: {.content-visible when-profile="site-instructor"}
+::: {.content-visible when-profile="instructor"}
 Answer:
 The resulting cells will have the identical genotype as the original cell: A/a ; B/b (f)
 :::
@@ -80,7 +80,7 @@ from its female parent and all the centromeres derived from its male parent. Whe
 organism produces gametes, how many male- and female-labeled centromere
 combinations are possible in the gametes
 
-::: {.content-visible when-profile="site-instructor"}
+::: {.content-visible when-profile="instructor"}
 Answer:
 Remember that n defines the number of haploid chromosomes in an organism. If only one
 chromosome were being considered, there would be two possible outcomes. If two
@@ -99,7 +99,7 @@ a. What proportion of the gametophytes will be A ; B?
 b. If fertilization is random, what proportion of sporophytes in the next generation will
 be A/a ; B/b?
 
-::: {.content-visible when-profile="site-instructor"}
+::: {.content-visible when-profile="instructor"}
 Answer:
 a. A sporophyte of A/a ; B/b genotype will produce gametophytes in the following
 proportions:
@@ -118,7 +118,7 @@ be of this genotype
 When a cell of genotype A/a ; B/b ; C/c having all the genes on separate chromosome
 pairs divides mitotically, what are the genotypes of the daughter cells?
 
-::: {.content-visible when-profile="site-instructor"}
+::: {.content-visible when-profile="instructor"}
 Answer:
 Mitosis produces cells with the same starting genotype: A/a ; B/b ; C/c
 :::
@@ -130,7 +130,7 @@ autosomal dominant allele (coats are normally brownish). If a dwarf female from 
 line is crossed with a pink male from a pure line, what will be the phenotypic ratios in the
 F1 and F2 in each sex? (Invent and define your own gene symbols.)
 
-::: {.content-visible when-profile="site-instructor"}
+::: {.content-visible when-profile="instructor"}
 Answer:
 The cross is female Xd/Xd ; p/p X male XD/Y ; P/P, where P = dominant allele for pink (p =
 wild-type allele) and d = recessive allele for dwarf (D = wild-type allele).
@@ -176,7 +176,7 @@ cross_a
 
 
 
-::: {.content-visible when-profile="site-instructor"}
+::: {.content-visible when-profile="instructor"}
 Answer:
 The hypothesis is that the organism being tested is a heterozygote and that the A/a and a/a
 progeny are of equal viability. The expected values would be that phenotypes occur with
@@ -317,7 +317,7 @@ albino coat-color alleles and the symbols H and h for the short-hair and long-ha
 respectively. Assume parents are homozygous unless there is evidence otherwise.
 
 
-::: {.content-visible when-profile="site-instructor"}
+::: {.content-visible when-profile="instructor"}
 Answer:
 a. C/c ; S/s X C/c ; S/s There are 3 short:1 long, and 3 dark:1 albino. Therefore, each
 gene is heterozygous in the parents. (Overall 9:3:3:1 ratio.)
@@ -361,7 +361,7 @@ b. Is it autosomal or sex-linked?
 c. What are the genotypes of all parents and progeny?
 
 
-::: {.content-visible when-profile="site-instructor"}
+::: {.content-visible when-profile="instructor"}
 Answer:
 a. Cross 6, bent × bent, has some normal progeny so bent is dominant to normal, and
 this relationship is consistent with all six crosses. There are no examples of normal
@@ -413,7 +413,7 @@ implanting successfully is 20 percent. If a woman is injected with five eggs
 simultaneously, what is the probability that she will become pregnant? (Part c is from
 Margaret Holm.
 
-::: {.content-visible when-profile="site-instructor"}
+::: {.content-visible when-profile="instructor"}
 Answer:
 a. Before beginning the specific problems, calculate the probabilities associated with
 each jar.
