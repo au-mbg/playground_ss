@@ -56,6 +56,8 @@ photosynthesis. A defect in the production of chlorophyll would give rise to all
 defects
 :::
 
+<!-- #cell -->
+
 ## Exercise 45
 a) What is the basis for the green-and-white color variegation in the leaves of Mirabilis?
 
@@ -102,6 +104,8 @@ dying). If white is recessive, the progeny would be heterozygous green, which wh
 would give a 3:1 ratio
 :::
 
+<!-- #cell -->
+
 ## Exercise 51
 A dark female moth is crossed with a dark male. All the male progeny are dark, but
 half the female progeny are light and the rest are dark. Propose an explanation for this
@@ -117,6 +121,8 @@ progeny will inherit the D allele from their mother and therefore be dark, while
 females will inherit D from their father (and be dark) and half will inherit d (and be
 light)
 :::
+
+<!-- #cell -->
 
 ## Exercise 52
 In Neurospora, a mutant strain called stopper (stp) arose spontaneously. Stopper
@@ -140,6 +146,8 @@ b. All progeny from this cross will have the “maternal” trait stopper, but t
 allele should segregate 1:1 in the octad—four spores will be *stp ; nic3* and four spores
 will be *stp ; nic3+.*
 :::
+
+<!-- #cell -->
 
 ## Exercise 53
 In polygenic systems, how many phenotypic classes corresponding to number of
@@ -173,6 +181,8 @@ e. 1/64
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 54
 In the self of a polygenic trihybrid R1/r1 ; R2/r2 ; R3/r3, use the product and sum rules to
 calculate the proportion of progeny with just one polygene “dose
@@ -186,6 +196,8 @@ recessives), which, using the product rule, gives ½ × ¼ × ¼ = 1/32.
 The same calculation applies to the other two loci, so we can use the sum rule to calculate
 1/32 + 1/32 +1/32 = 3/32
 :::
+
+<!-- #cell -->
 
 ## Exercise 57
 You are studying a plant with tissue comprising both green and white sectors. You
@@ -204,6 +216,8 @@ If variegation is caused by a dominant nuclear allele, then if a variegated male
 to a normal female, about half the progeny would be variegated (assuming the likely
 situation that the mutant would be heterozygous)
 :::
+
+<!-- #cell -->
 
 ## Extra exercise 60
 We have dealt mainly with only two genes, but the same principles hold for more than
@@ -236,6 +250,8 @@ For (3), it is the sum of (1) and (2) = 1/16.
 For (4), it is 1 − (part 3) = 1 − 1/16 = 15/16
 :::
 
+<!-- #cell -->
+
 ## Extra exercise 67
 
 The plant Haplopappus gracilis is diploid and 2n = 4. There are one long pair and one
@@ -264,4 +280,5 @@ identical.
 (11) Impossible: It appears to be meiosis of homozygous a/a ; B/B.
 (12) Impossible: The alleles of the same genes are on nonhomologous chromosom
 :::
+
 

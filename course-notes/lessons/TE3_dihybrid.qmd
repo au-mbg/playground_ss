@@ -57,6 +57,8 @@ c. and d. The expected phenotypic and genotypic ratios from the testcross of A/a
 1 a/a ; b/b
 :::
 
+<!-- #cell -->
+
 ## Exercise 25 
 Normal mitosis takes place in a diploid cell of genotype A/a ; B/b. Which of the following
 genotypes might represent possible daughter cells?
@@ -72,6 +74,8 @@ g. a/a ; b/b
 Answer:
 The resulting cells will have the identical genotype as the original cell: A/a ; B/b (f)
 :::
+
+<!-- #cell -->
 
 ## Exercise 26
 
@@ -91,6 +95,7 @@ combinations possible is 2 raised to the power of n, or 2n. In this organism, n 
 the solution is 2^5, or 32 possible centromere combinations.
 :::
 
+<!-- #cell -->
 
 ## Exercise 29
 In moss, the genes A and B are expressed only in the gametophyte. A sporophyte of genotype
@@ -114,6 +119,8 @@ desired A/a ; B/b sporophyte genotype. Therefore, 1/4 of the next generation sho
 be of this genotype
 :::
 
+<!-- #cell -->
+
 ## Exercise 30
 When a cell of genotype A/a ; B/b ; C/c having all the genes on separate chromosome
 pairs divides mitotically, what are the genotypes of the daughter cells?
@@ -123,6 +130,7 @@ Answer:
 Mitosis produces cells with the same starting genotype: A/a ; B/b ; C/c
 :::
 
+<!-- #cell -->
 
 ## Exercise 32
 In mice, dwarfism is caused by an X-linked recessive allele, and pink coat is caused by an
@@ -149,6 +157,8 @@ F2 1/16 XD/Xd ; P/P (pink female)
 1/8 Xd/Y ; P/p (dwarf, pink male)
 1/16 Xd/Y ; p/p (dwarf male)
 :::
+
+<!-- #cell -->
 
 ## Exercise 36
 
@@ -206,6 +216,7 @@ cross_a
 chi_squared = cross_a['(O-E)^2/E'].sum()
 print(chi_squared)
 ```
+
 
 
 ## Chi squared  - forced to use programming
@@ -295,6 +306,8 @@ plt.show()
 
 e) For which plants can you reject the hypothesis?
 
+<!-- #cell -->
+
 ## Exercise 40
 In dogs, dark coat color is dominant over albino, and short hair is dominant over long
 hair. Assume that these effects are caused by two independently assorting genes. Seven
@@ -339,6 +352,8 @@ All are long, and there are 3 dark:1 albino.
 There are no albino, and there are 3 short:1 long.
 There are 3 dark:1 albino, and there are 1 short:1 long
 :::
+
+<!-- #cell -->
 
 ## Exercise 42
 A mutant allele in mice causes a bent tail. Six pairs of mice were crossed. Their
@@ -388,6 +403,7 @@ c. In the following table, the Y chromosome is stated; the X is implied.
 :::
 
 
+<!-- #cell -->
 
 # Extra Exercise 58
 You have three jars containing marbles, as follows:
@@ -443,6 +459,8 @@ c. The p(failure) = 0.8 for each egg. Since all eggs are implanted simultaneousl
 p(5 failures) = (0.8)5. The p(at least one success) = 1 − (0.8)5 = 1 − 0.328 = 0.672.
 ::: 
 
+<!-- #cell -->
+
 # Notebook content
 ```{python}
 from playground.utils import dihybrid_common
@@ -488,6 +506,9 @@ from playground.utils import dihybrid_part1
 display(dihybrid_part1.single_genotype_widget())
 ```
 
+
+<!-- #cell -->
+
 ### Part 2: Multiple Genotypes (Sum Rule)
 - **What to do**: Select multiple genotypes from the list (hold Ctrl/Cmd to select more than one)
 - **What you'll learn**: How to calculate the probability of getting ANY of several genotypes by adding their individual probabilities
@@ -508,6 +529,8 @@ from playground.utils import dihybrid_part2
 
 display(dihybrid_part2.multiple_genotypes_widget())
 ```
+
+<!-- #cell -->
 
 ### Part 3
 The widget below hightligthes the the described phenotypes in the dropdown menu. 

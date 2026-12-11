@@ -28,7 +28,26 @@ Example of a correct answer: The human genome contains an estimated 20,000–25,
 different chromosome
 :::
 
+<!-- #cell -->
+
 ## Exercise 29
+
+If we call the amount of DNA per genome “x,” name a situation or situations in diploid
+organisms in which the amount of DNA per cell is
+a. x
+b. 2x
+c. 4x
+
+::: {.callout-solution}
+Answer: Because the DNA levels vary fourfold, the range covers cells that are haploid
+(gametes) to cells that are dividing (after DNA has replicated but prior to cell division).
+The following cells would fit the DNA measurements:
+a. x haploid cells
+b. 2x diploid cells in G1 or cells after meiosis I but prior to meiosis II
+c. 4x diploid cells after S but prior to cell divisio
+:::
+
+<!-- #cell -->
 
 ## Exercise 34
 
@@ -58,6 +77,22 @@ C. In what ways does the second division differ from mitosis
 
 D: Make up mneumonics for remembering the five stages of prophase I of meiosis and the four stages of mitosis
 
+::: {.callout-solution}
+Answer:
+
+a. see widget
+b. see widget
+c. 
+
+- Meiosis II begins with haploid cells, whereas mitosis can occur in both haploid and diploid cells.
+- No DNA replication occurs between meiosis I and meiosis II, whereas mitosis is normally preceded by DNA replication.
+- The sister chromatids in meiosis II may be genetically different due to crossing over during prophase I.
+- Meiosis II completes the formation of four genetically distinct haploid cells from the original diploid cell, whereas mitosis normally produces two genetically identical daughter cells with the same ploidy as the parent cell.
+d. Please Make Another Tea: prophase(P), metaphase (M), Anaphase (A), Telophase (T) 
+:::
+
+<!-- #cell -->
+
 ## Exercise 42
 
 Four of the following event are part of both meiosis and mitosis, but only one is meiotic. Which one?
@@ -70,6 +105,8 @@ Four of the following event are part of both meiosis and mitosis, but only one i
 ::: {.callout-solution}
 Answer: Chromosome pairing
 :::
+
+<!-- #cell -->
 
 ## Exercise 43 
 In corn, the allele ƒ´ causes floury endosperm and the allele f ´´ causes flinty
@@ -89,7 +126,7 @@ Answer: The endosperms would be f´´/f ´/f ´ (floury) and f ´/f ´´/f´´ (
 allelic dose effect.
 :::
 
-Vi tilføjer her en figur der visualisere endosperm - jeg tror vi sætter den på som hint eller efter opgaven hvis vi vil stille flere spørgsmål til den
+<!-- #cell -->
 
 ## Exercise 45
 
@@ -100,6 +137,8 @@ would you make to determine if the fly’s genotype was A/A or A/a?
 Answer: Do a testcross (cross to a/a). If the fly was A/A, all the progeny will be
 phenotypically A; if the fly was A/a, half the progeny will be A and half will be a.
 :::
+
+<!-- #cell -->
 
 ## Exercise 49
 
@@ -121,6 +160,7 @@ allele is not affected, for example, so that one wild-type allele could be
 upregulated to produce eight units.
 :::
 
+<!-- #cell -->
 
 ## Exercise 52
 In the plant Arabidopsis thaliana, a geneticist is interested in the development of
@@ -130,12 +170,12 @@ development. (If they were determined by single-gene mutations, then finding the
 normal and abnormal functions of these genes would be instructive.) Each plant is
 crossed with wild type; in both cases, the next generation (F1) had normal trichomes.
 When F1 plants were selfed, the resulting F2 progeny were as follows:
+
 F2 from mutant A: 602 normal; 198 no trichomes
 F2 from mutant B: 267 normal; 93 no trichomes
-a. What do these results show? Include proposed genotypes of all plants in your
-answer.
-b. Under your explanation to part a, is it possible to confidently predict the F1 from
-crossing the original mutant A with the original mutant B?
+
+a. What do these results show? Include proposed genotypes of all plants in yourn answer.
+b. Under your explanation to part a, is it possible to confidently predict the F1 from crossing the original mutant A with the original mutant B?  
 c. check your proposed solution in A by plotting the expected frequency of no trichomes to the observed frequency of trichomes in each example. 
 
 ```{python}
@@ -196,6 +236,7 @@ f2_df
 
 Compare your expected and observed frequencies for plant A and B. Do they match?
 
+<!-- #cell -->
 
 # Extra exercises
 

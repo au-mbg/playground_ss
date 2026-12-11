@@ -26,6 +26,7 @@ website:
 brand: _brand.yml
 
 filters:
+  - scripts/notebook-image-references.lua
   - callout-solution
   - strip-solution
   - jupyterlite-link

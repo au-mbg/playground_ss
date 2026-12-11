@@ -1,6 +1,11 @@
 project:
   output-dir: _site/instructor
 
+format:
+  ipynb:
+    # Parse lists before the solution filter wraps them in notebook disclosures.
+    from: markdown+lists_without_preceding_blankline
+
 teaching:
   show-solutions: true
   default-solution-title: "Solution"

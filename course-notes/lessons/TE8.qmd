@@ -1,0 +1,27 @@
+---
+title: TE1
+subtitle: Extra for exercise  12 and 15
+jupyter: python3
+jupyterlite: true
+
+---
+
+```{python}
+#| eval: false
+#| code-fold: true
+
+try:
+    import playground
+    print("Already installed")
+except ImportError:
+    %pip install -q "course-utils[pyodide] @ https://au-mbg.github.io/playground_ss/wheels/course_utils-0.1.1-py3-none-any.whl"
+```
+
+```{python}
+import pandas as pd
+import numpy as np
+import yaml
+from IPython.display import display, HTML
+import matplotlib.pyplot as plt
+```
+
