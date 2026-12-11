@@ -13,7 +13,7 @@ try:
     import playground
     print("Already installed")
 except ImportError:
-    %pip install -q "course-utils[pyodide] @ https://au-mbg.github.io/playground_ss/wheels/course_utils-0.1.0-py3-none-any.whl"
+    %pip install -q "course-utils[pyodide] @ https://au-mbg.github.io/playground_ss/wheels/course_utils-0.1.1-py3-none-any.whl"
 ```
 
 

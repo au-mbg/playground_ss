@@ -31,6 +31,17 @@ description = "Remove generated Quarto output, state, notebooks, and Python cach
 depends-on = ["render-all"]
 description = "Render both profiles and assemble the GitHub Pages artifact"
 
+[tasks.build-wheel]
+cmd = "uv build --wheel course-utils --out-dir dist"
+default-environment = "dev"
+description = "Build the course utilities wheel"
+
+[tasks.check-wheel]
+cmd = "python course-utils/check_wheel.py"
+depends-on = ["build-wheel"]
+default-environment = "dev"
+description = "Validate wheel metadata and the versioned copy served by Pages"
+
 [tasks._render-student]
 cmd = "quarto render --profile student"
 cwd = "course-notes"

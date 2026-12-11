@@ -1,14 +1,22 @@
 
 [project]
 name = "course-utils"
-version = "0.1.0"
+version = "0.1.1"
 description = "Reusable Python helpers for the course"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "ipython>=8",
+    "ipywidgets>=8.1",
+    "matplotlib>=3.10.6",
+    "numpy>=2.3.3",
+    "pandas>=2.3.2",
+    "pyyaml>=6.0",
+    "seaborn>=0.13.2,<0.14",
+]
 
 [build-system]
-requires = ["uv_build>=0.8.18,<0.9.0"]
+requires = ["uv_build==0.8.18"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
@@ -17,28 +25,18 @@ module-root = "src"
 
 [project.optional-dependencies]
 standard = [
-    "matplotlib>=3.10.6",
-    "numpy>=2.3.3",
     "openpyxl>=3.1.5",
-    "pandas>=2.3.2",
-    "ipywidgets>=8.1",
     "anywidget>=0.9.18",
     "plotly>=6.3.0",
     "scipy",
     "biopython",
     "jupyter",
-    "seaborn>=0.13.2,<0.14"
 ]
 
 pyodide = [
-    "matplotlib",
-    "numpy",
     "openpyxl",
-    "pandas",
-    "ipywidgets",
     "anywidget",
     "plotly",
     "scipy",
     "biopython",
-    "seaborn"
 ]

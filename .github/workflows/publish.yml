@@ -20,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: prefix-dev/setup-pixi@v0.9.4
         with:
           pixi-version: v0.72.1
@@ -30,6 +32,14 @@ jobs:
       - name: Debug Pixi installation
         run: pixi install --locked -vvv
 
+      - name: Protect existing wheel releases
+        if: github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000'
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: git diff --exit-code --diff-filter=DMRT "$BEFORE" HEAD -- 'course-notes/wheels/*.whl'
+
+      - name: Build and verify course wheel
+        run: pixi run --locked check-wheel -- --published
 
       - name: Render and assemble both course sites
         timeout-minutes: 15
@@ -76,7 +86,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
   publish-notebooks:
-    needs: build
+    needs: [build, deploy]
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
