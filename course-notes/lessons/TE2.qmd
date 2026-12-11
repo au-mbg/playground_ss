@@ -46,6 +46,8 @@ mitosis_widget()
 B. Choose the correct phase for each cell phase. Describe what happens in each phase
 
 ```{python}
+#| eval: false
+#| code-fold: true
 
 from playground.utils import meiosis_ordering_widget
 
@@ -76,6 +78,8 @@ in the reciprocal cross, all the progeny endosperms are flinty. What is a possib
 explanation? (Hint: Check the legend for Figure 2-6. If you need another hint use the widget to illustrate the situation.)
 
 ```{python}
+#| eval: false
+#| code-fold: true
 from playground.utils import endosperm_inheritance_widget 
 display(endosperm_inheritance_widget())
 ```
