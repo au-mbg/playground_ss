@@ -1,4 +1,4 @@
-# COURSE_TITLE
+# Molecular Genetics 2027
 
 Starter repository for an HTML course website built with Quarto and Pixi. It
 keeps student exercises and instructor solutions in the same source files and

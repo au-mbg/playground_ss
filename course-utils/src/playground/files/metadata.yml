@@ -3,6 +3,14 @@ datasets:
   parent_child_seq.csv:
     shortnames: ["seq_data"]
     week: 1
-    orignialname: "parent_child_seq.csv"
+    orignialname: "seq_data.csv"
     exercise: TØ1.qmd
     description: "seq data generated for 2 alleles pr family member"
+
+#TØ3
+  trichome_mutants.csv:
+    shortnames: ["trichome_mutants"]
+    week: 2
+    orignialname: "trichome_mutants.csv"
+    exercise: TE3.qmd
+    description: "Genotype and phenotype data for trichome mutants"
