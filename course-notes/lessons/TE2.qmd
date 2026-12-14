@@ -51,9 +51,7 @@ c. 4x diploid cells after S but prior to cell divisio
 
 ## Exercise 34
 
-Try the two widgets below to recall the different phases in mitosis and meiosis
-
-A. Choose the correct phase for each cell phase in mitosis. Describe what happens in each phase
+A. The widget below illustrates the different phases in mitosis. Choose the correct phase for each illustration and describe what happens in each phase
 
 ```{python}
 from playground.utils import mitosis_widget
@@ -61,8 +59,7 @@ from playground.utils import mitosis_widget
 mitosis_widget()
 ```
 
-
-B. Choose the correct phase for each cell phase. Describe what happens in each phase
+B. The widget below illustrates the different phases in meiosis. Choose the correct phase for each illustration and describe what happens in each phase
 
 ```{python}
 #| eval: false
@@ -83,12 +80,11 @@ Answer:
 a. see widget
 b. see widget
 c. 
-
 - Meiosis II begins with haploid cells, whereas mitosis can occur in both haploid and diploid cells.
 - No DNA replication occurs between meiosis I and meiosis II, whereas mitosis is normally preceded by DNA replication.
 - The sister chromatids in meiosis II may be genetically different due to crossing over during prophase I.
 - Meiosis II completes the formation of four genetically distinct haploid cells from the original diploid cell, whereas mitosis normally produces two genetically identical daughter cells with the same ploidy as the parent cell.
-d. Please Make Another Tea: prophase(P), metaphase (M), Anaphase (A), Telophase (T) 
+d. Example: Please Make Another Tea: prophase(P), metaphase (M), Anaphase (A), Telophase (T) 
 :::
 
 <!-- #cell -->
@@ -112,7 +108,8 @@ Answer: Chromosome pairing
 In corn, the allele ƒ´ causes floury endosperm and the allele f ´´ causes flinty
 endosperm. In the cross ƒ´/ƒ´ ♀ × ƒ´´/ƒ´´ ♂, all the progeny endosperms are floury, but
 in the reciprocal cross, all the progeny endosperms are flinty. What is a possible
-explanation? (Hint: Check the legend for Figure 2-6. If you need another hint use the widget to illustrate the situation.)
+explanation? 
+(Hint: Check the legend for Figure 2-6. You can also use the widget to illustrate the situation.)
 
 ```{python}
 #| eval: false

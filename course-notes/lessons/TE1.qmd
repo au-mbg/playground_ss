@@ -86,11 +86,9 @@ b. If the first-generation hybrids are all tall, then tall must be dominant, and
 
 <!-- #cell -->
 
-## Exercise 12 - another example of blending theory
+*The flower garden*
 
-### The flower garden
-
-In exercise 12 you were asked how tall a plant would be according to blending theory. Play around with the widget below. Why does a cross between a white and a red flower only result in pink flowers? What happens if you cross a pink and a red flower? a pink and a white flower? what fraction of each color combination would you expect for each cross? Are the fractions of each color as you expected?
+c. Play around with the widget below. Why does a cross between a white and a red flower only result in pink flowers? What happens if you cross a pink and a red flower? a pink and a white flower? what fraction of each color combination would you expect for each cross? Are the fractions of each color as you expected?
 
 ```{python}
 #| eval: false
@@ -103,14 +101,22 @@ flowers.flower_garden_widget()
 The figure below shows the DNA sequence of a portion of one of the chromosomes from
 a trio (mother, father, and child). Can you spot any new point mutations in the child
 that are not in either parent? In which parent did the mutation arise?
+
 ![](../Skærmbillede%202026-12-02%20kl.%2010.27.18.png)
 
- 
-Spotting a de novo mutation would not be that easy in a real life, as it was in the small sequences you just compared, as the genome is much much longer than that. Imagine having to comapare thousands ands thousands of basepairs in the same way as you did in exercise 15 - that would be tiresome really fast!
 
-Thankfully we have different tools that can help with this today. Try and run the code piece below and take a look at the sequences. Then run the next code piece and look at where the code found de novo mutations.
+In the exercise above, you identified a de novo mutation by manually comparing DNA sequences from a child and its parents. Although this is manageable for short DNA sequences, identifying mutations in larger genomic regions is considerably more challenging.
 
-The code below uploads a csv file containing sequences for a part of the alleles from two parents and their child.
+Consider that the human haploid genome contains approximately 3.2 billion base pairs. Manually comparing DNA sequences on this scale would be extremely time-consuming and prone to errors.
+
+Computational tools allow us to automate such comparisons and identify positions at which the DNA sequence of a child differs from those of its parents.
+
+In this part of the exercise, you will use Python to investigate how potential de novo mutations can be identified through sequence comparison
+
+
+The code below loads a dataset containing six DNA sequences, each 1,000 base pairs (bp) long. The sequences represent the same genomic region on the two homologous chromosomes of the mother, father, and child.
+
+Run the code and inspect the sequences.
 
 ```{python}
 seq = load_dataset('seq_data')
@@ -120,7 +126,21 @@ display(HTML(
 ))
 ```
 
-Now we can use the codepiece below to highlight the differences in the childs allel sequences that not found in either the mother or fathers alleles.(You dont have to understand the code. Just see that very few lines can save us from a lot of manual labour.)
+How easily can you identify potential de novo mutations by manually comparing these sequences? 
+
+<!-- #cell -->
+
+Rather than comparing the sequences manually, we can write a Python function that performs the comparison for us.
+
+At each nucleotide position, the function compares the nucleotide in one of the child's sequences with the nucleotides at the corresponding position in all four parental sequences.
+
+If the child's nucleotide is not present in any of the parental sequences at that position, it is flagged as a potential de novo mutation.
+
+The function highlights these nucleotides in red and records their positions in the sequence.
+
+You are not expected to understand every line of the code. Instead, focus on the biological principle behind the comparison and how it can be automated.
+
+Run the code below to define the function.
 
 ```{python}
 def de_novo_mut(mom1, mom2, dad1, dad2, child, show_html=True, line_length=100):
@@ -148,7 +168,12 @@ def de_novo_mut(mom1, mom2, dad1, dad2, child, show_html=True, line_length=100):
 
 ```
 
-The last codepiece prints the sequences and hightligts the found de novo mutations
+
+Now that the function has been defined, we can apply it to each of the child's two DNA sequences.
+
+The code below displays both sequences, highlights potential de novo mutations in red, and reports their number and positions.
+
+Run the code and examine the results.
 
 ```{python}
 # --- Run mutation detection and show results ---
@@ -162,6 +187,16 @@ print(f"Found {len(mutations_found_2)} de novo mutations at positions: {mutation
 ```
 
 <!-- #cell -->
+
+c. Will the function necessarily identify all de novo point mutations in the child's DNA sequences? Describe a situation in which a de novo mutation would not be detected by the function.
+
+d. Can you determine whether a mutation arose on the maternally or paternally inherited chromosome based solely on the output of the function? Explain your reasoning and suggest how the surrounding DNA sequence could help you determine the parental origin of the chromosome.
+
+::: {.callout-solution}
+c. If the child inherits an A from the mother and a C from the father, but the paternally inherited C mutates to G, the function will not detect this mutation because G is already present in one of the maternal sequences. This represents a false negative.
+d. No, the parental origin of a mutation cannot be determined solely from the output of the function. The function identifies nucleotides that are absent from all four parental sequences but does not determine which parental chromosome the child inherited. You have to look at the surrounding DNA and compare with parental sequences.
+:::
+
 
 ## Exercise 16
 
@@ -261,7 +296,7 @@ def simulate_mendelian_trait(N, p, rng):
     return df_mendelian
 ```
 
-Now take a look at your dataset - ** What data is in your dataframe?**
+Now take a look at your dataset -  ** What data is in your dataframe?**
 
 ```{python}
 stim_men_traits = simulate_mendelian_trait(N,p,rng)
@@ -302,7 +337,7 @@ fig,ax = plt.subplots()
 ax.bar(counts_phenotypes.index, ..., color = ("hotpink","skyblue")) # your code here
 ... # add a title to your plot 
 ... # add a y-label to your plot
-... # add a xx-label to your plot
+... # add a x-label to your plot
 
 plt.show()
 ```
@@ -324,7 +359,10 @@ ax.set_ylabel("Count")
 ax.set_title("Phenotype")
 
 ```
-** Some question for the two plots **
+
+**Which genotype is most frequent in the simulated population? Can you explain why?**
+
+<!-- #cell -->
 
 ### Quantative traits
 

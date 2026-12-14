@@ -20,12 +20,14 @@ except ImportError:
 ```{python}
 import pandas as pd
 import matplotlib as plt
+from playground.files import load_dataset
 import numpy as np
 ```
 # Assignments
 
 ## Exercise 24
 Assume independent assortment and start with a plant that is dihybrid A/a ; B/b:
+
 a. What phenotypic ratio is produced from selfing it?
 b. What genotypic ratio is produced from selfing it?
 c. What phenotypic ratio is produced from testcrossing it?
@@ -33,6 +35,7 @@ d. What genotypic ratio is produced from testcrossing it
 
 ::: {.callout-solution}
 Answer:
+
 a. The expected phenotypic ratio from the self cross of A/a ; B/b is:
 9 A– ; B–
 3 A– ; b/b
@@ -62,6 +65,7 @@ c. and d. The expected phenotypic and genotypic ratios from the testcross of A/a
 ## Exercise 25 
 Normal mitosis takes place in a diploid cell of genotype A/a ; B/b. Which of the following
 genotypes might represent possible daughter cells?
+
 a. A ; B
 b. a ; b
 c. A ; b
@@ -100,6 +104,7 @@ the solution is 2^5, or 32 possible centromere combinations.
 ## Exercise 29
 In moss, the genes A and B are expressed only in the gametophyte. A sporophyte of genotype
 A/a ; B/b is allowed to produce gametophytes.
+
 a. What proportion of the gametophytes will be A ; B?
 b. If fertilization is random, what proportion of sporophytes in the next generation will
 be A/a ; B/b?
@@ -172,18 +177,18 @@ d. 50 red, 54 white
 
 You can either write the calculation in normal markdown or use definitions in python to help your do the calculations. If you want the obervations in a dataframe that can be done as shown below. 
 
-Remember that Python will not be available at the exam, so it is important that you understand each step of the calculations and are able to perform the calculations independently
+**Remember** that Python will not be available at the exam, so it is important that you understand each step of the calculations and are able to perform the calculations independently using only a calculator.
+
 
 ```{python}
 #| teaching: exercise
 #| eval: false
 cross_a = pd.DataFrame({
     "Phenotype": ['Red','White'],
-    "Observed":[120,100],
+    "Observed":[200,500],
 })
 cross_a
 ```
-
 
 
 ::: {.callout-solution}
@@ -204,7 +209,9 @@ d. c2 = [(50 − 52)2 + (54 − 52)2]/52
 :::
 
 ```{python}
+#| teaching: solution
 # python answer - for test cross b,c,d students have to change numbers in dataframe and name of dataframe should they chose to use it
+total = cross_a['Observed'].sum()
 cross_a['Expected']= total*0.5
 cross_a['O-E']=cross_a['Observed']-cross_a['Expected']
 cross_a['(O-E)^2/E'] = cross_a['O-E']**2/cross_a['Expected']
@@ -213,28 +220,24 @@ cross_a
 ```
 
 ```{python}
+#| teaching: solution
 chi_squared = cross_a['(O-E)^2/E'].sum()
 print(chi_squared)
 ```
 
 
+## Chi squared in a 100 mutant lines
 
-## Chi squared  - forced to use programming
-
-You have now tried calculating chi_squared by hand. Now you will try to apply the same calculations to a very big dataset. Are you to this by hand, it will take you forever. 
+You have now tried calculating chi_squared by hand. Now you will try to apply the same calculations to a very big dataset.
 
 A research group studying trichome development in Arabidopsis thaliana has isolated 100 independent mutant lines lacking trichomes.
 
 Each mutant line was crossed with a wild-type plant. All F₁ offspring displayed normal trichomes. The F₁ plants were subsequently self-fertilized, and the phenotypes of the F₂ offspring were recorded. The researchers want to investigate which mutant lines show segregation patterns consistent with recessive inheritance.
 
-Upload the file 'trichome_mutants.csv' and read it into 
+The file is uploaded for you by the widget below.
 
 ```{python}
-#| teaching: exercise
-#| eval: false
-data_file = 
-mut_df = pd.read_csv('data_file')
-mut_df
+seq = load_dataset('trichome_mutants.csv')
 ```
 a) What inheritance model is suggested by the F₁ generation?
 
@@ -244,11 +247,11 @@ c) What is your null hypothesis?
 
 d) How many degrees of freedom should be used?
 
-Do the calculations below. Remember that if you want to se see the your dataset, you simply write the name of your dataset and then 
+Do the calculations below. Remember that if you want to se see the your dataset, you simply write the name of your dataset and run the codecell
 ```{python}
 #| teaching: exercise
 #| eval: false
-mut_df['total']= # Calculate the total number of individuals in the each row
+mut_df['total']=  # Calculate the total amount of plants in each cross
 mut_df['Expected normal trichomes'] = # Calculate the Expected amount of plants with normal trichomes
 mut_df['Expected no trichomes'] =  # Calculate the Expected amount of plants with no trichomes
 mut_df
@@ -461,12 +464,11 @@ p(5 failures) = (0.8)5. The p(at least one success) = 1 − (0.8)5 = 1 − 0.328
 
 <!-- #cell -->
 
-# Notebook content
+## Exercise-  Interactive Dihybrid Cross: Understanding Probability Rules in Genetics
 ```{python}
 from playground.utils import dihybrid_common
 ```
 
-# Interactive Dihybrid Cross: Understanding Probability Rules in Genetics
 
 This interactive notebook helps you visualize and understand how probability rules work in genetics, specifically for a **dihybrid cross** (AaBb × AaBb). You'll explore how to calculate the probability of different genotypes and phenotypes using the **product rule** and **sum rule**.
 
@@ -517,6 +519,7 @@ display(dihybrid_part1.single_genotype_widget())
 
 The widget below allows you to choose several genotypes at once. 
 Before you try the widget,predict the probability of:
+
 - Exactly one dominant trait?
 - At least one dominant trait?
 - Both recessive traits?
@@ -535,6 +538,7 @@ display(dihybrid_part2.multiple_genotypes_widget())
 ### Part 3
 The widget below hightligthes the the described phenotypes in the dropdown menu. 
 Before you try the widget, try to predict the following:
+
 - The probability of both A and B being dominant.
 - The probability of A being dominat and B recessive
 - The probability of A being recessive and B being dominant
