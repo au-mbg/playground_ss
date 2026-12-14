@@ -6,6 +6,10 @@ execute:
   enabled: false
 ---
 
+
+{{< include ../tidbits/_install_import.qmd >}}
+
+
 ```{python}
 from playground.utils import mutant_growth_widget
 from playground.utils import biochemical_pathway_widget

@@ -1,10 +1,13 @@
 ---
-title: TE1
-subtitle: Extra for exercise  12 and 15
+title: TE8
 jupyter: python3
 jupyterlite: true
 
 ---
+
+
+{{< include ../tidbits/_install_import.qmd >}}
+
 
 ```{python}
 #| eval: false

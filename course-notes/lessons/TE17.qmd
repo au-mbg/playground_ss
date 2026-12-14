@@ -6,6 +6,8 @@ execute:
   enabled: false
 ---
 
+{{< include ../tidbits/_install_import.qmd >}}
+
 ```{python}
 #| eval: false
 #| code-fold: true

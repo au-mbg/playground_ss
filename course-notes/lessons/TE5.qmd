@@ -5,6 +5,9 @@ jupyterlite: true
 execute:
   enabled: false
 ---
+
+{{< include ../tidbits/_install_import.qmd >}}
+
 ```{python}
 from playground.utils import mouse_recombination_widget
 from playground.utils import crossing_over_widget

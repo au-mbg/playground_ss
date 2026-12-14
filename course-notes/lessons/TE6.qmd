@@ -9,6 +9,10 @@ execute:
 
 ## Recombination -interactive exercise
 
+
+{{< include ../tidbits/_install_import.qmd >}}
+
+
 ```{python}
 from playground.utils import visualize_crossovers_vs_recombinants
 from ipywidgets import interact, FloatSlider
