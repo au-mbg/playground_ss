@@ -239,13 +239,13 @@ The file is uploaded for you by the widget below.
 ```{python}
 seq = load_dataset('trichome_mutants.csv')
 ```
-a) What inheritance model is suggested by the F₁ generation?
+a. What inheritance model is suggested by the F₁ generation?
 
-b) What phenotypic ratio would you expect in the F₂ generation under monogenic recessive inheritance?
+b. What phenotypic ratio would you expect in the F₂ generation under monogenic recessive inheritance?
 
-c) What is your null hypothesis?
+c. What is your null hypothesis?
 
-d) How many degrees of freedom should be used?
+d. How many degrees of freedom should be used?
 
 Do the calculations below. Remember that if you want to se see the your dataset, you simply write the name of your dataset and run the codecell
 ```{python}
@@ -307,7 +307,7 @@ ax.legend()
 plt.show()
 ```
 
-e) For which plants can you reject the hypothesis?
+e. For which plants can you reject the hypothesis?
 
 <!-- #cell -->
 
