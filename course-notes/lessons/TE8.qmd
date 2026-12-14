@@ -28,3 +28,134 @@ from IPython.display import display, HTML
 import matplotlib.pyplot as plt
 ```
 
+
+
+## Exercise 23
+a. What is the difference between a contig and a scaffold?
+
+The widget below simulates sequencing of a small genome
+of 1,000 base pairs. Sequencing reads are generated from
+random positions within the genome.
+
+```{python}
+from playground.utils import sequencing_coverage_widget
+
+sequencing_coverage_widget()
+```
+
+a. Explain how overlapping sequencing reads can be used to reconstruct a genomic sequence.
+
+b. Keep the read length constant and increase the number of sequencing reads. Describe what happens.
+
+c. Keep the number of reads constant and increase the length of the reads. Describe what happens.
+
+d. Repeat the sequencing experiment several times using identical settings. Why are the results different?
+
+e. Why is repetitive DNA a problem for genome assembly?
+
+
+::: {.callout-solution}
+Answer: 
+
+A. scaffold is also called a supercontig. A contig is a sequence of overlapping
+reads assembled into a unit, and a scaffold is a collection of joined-together contigs.
+
+B. Sequencing reads that originate from overlapping regions of the genome contain identical or highly similar nucleotide sequences. By identifying these overlaps, the reads can be aligned and combined into longer, continuous sequences called contigs
+
+C. Increasing the number of sequencing reads increases the coverage of the genome, which means that more regions of the genome are represented in the reads. This can lead to more overlaps between reads, allowing for longer contigs to be assembled.
+
+D. Increasing the length of the reads increases the likelihood of overlaps between reads, which can also lead to longer contigs being assembled. Longer reads can span repetitive regions, making it easier to resolve ambiguities in the assembly.
+
+E. Repetitive DNA contains identical or highly similar sequences at multiple locations in the genome. This can lead to ambiguities in the assembly process, as it may be difficult to determine which reads belong to which location in the genome. As a result, repetitive DNA can cause gaps or misassemblies in the final genome sequence.
+
+:::
+
+## Exercise 24
+Two particular contigs are suspected to be adjacent, possibly separated by repetitive DNA.
+In an attempt to link them, end sequences are used as primers to try to bridge the gap. Is
+this approach reasonable? In what situation will it not work?
+
+::: {.callout-solution}
+Answer: Yes. If the gap is short, PCR fragments can be generated from primers based on
+the ends of your contigs, and these fragments can be directly sequenced without a cloning
+step. The process does not work if the gap is too long. 
+:::
+
+## Exercise 28
+In a two-hybrid test, a certain gene A gave positive results with two clones, M and N.
+When M was used, it gave positives with three clones, A, S, and Q. Clone N gave only one
+positive (with A). Develop a tentative interpretation of these results.
+
+::: {.callout-solution}
+Answer: The yeast two-hybrid test detects possible physical interactions between two
+proteins. These results indicate that gene A codes for a protein that interacts with proteins
+encoded by clones M and N, and further, that clone M encodes a protein that also interacts
+with proteins encoded by clones S and Q. For example:
+
+!()[(../Skærmbillede%202026-12-14%20kl.%2012.35.05.png)]
+:::
+
+## Exercise 40
+You have the following sequence reads from a genomic clone of the Homo sapiens
+genome:
+
+- Read 1: ATGCGATCTGTGAGCCGAGTCTTTA
+- Read 2: AACAAAAATGTTGTTATTTTTATTTCAGATG
+- Read 3: TTCAGATGCGATCTGTGAGCCGAG
+- Read 4: TGTCTGCCATTCTTAAAAACAAAAATGT
+- Read 5: TGTTATTTTTATTTCAGATGCGA
+- Read 6: AACAAAAATGTTGTTATT
+
+a. Use these six sequence reads to create a sequence contig of this part of the H. sapiens genome.
+b. Translate the sequence contig in all possible reading frames.
+c. Go to the BLAST page of the National Center for Biotechnology Information, or NCBI !(http://www.ncbi.nlm.nih.gov/BLAST/, Appendix B) and see if you can identify the gene of which this sequence is a part by using each of the reading frames as a query for protein–protein comparison (BLASTp).
+
+::: {.callout-solution}
+
+Answer:
+a. This is just a matter of aligning the sequences to determine their overlap
+
+![](<../Skærmbillede 2026-12-14 kl. 12.42.17.png>)
+
+Since you do not know if the DNA sequence represents the template strand for the mRNA
+or is the complementary strand, there are two possible transcripts:
+
+5′-UGUCUGCCAUUCUUAAAAACAAAAAUGUUGUUAUUUUUAUUUCAGAUGCGAUCUGUGAGCCGAGUCUUUA-3'
+and 
+3′-ACAGACGGUAAGAAUUUUUGUUUUUACAACAAUAAAAAUAAAGUCUACGCUAGACACUCGGCUCAGAAAU-5′
+
+b. Translation of the first possible transcript starting at the first letter reads
+    CLPFLKTKMLLFLFQMRSVSRVF
+
+Translation starting at the second letter reads
+    VCHS stop
+
+Translation starting at the third letter reads
+    SAILKNKNVVIFISDAICRPSL
+
+For the second possible transcript, starting at the first letter reads 
+    stop
+
+For the second possible transcript, starting at the second letter reads
+    KDSAHRSHLK stop
+
+For the second possible transcript, starting at the third letter reads
+    KTRLTDRI stop
+
+c. Using the nucleotide sequence of the contig and performing BLASTn or the possible translation products and performing tBLASTn, you will discover that this sequence and
+the translation product above listed first match perfectly with a region of exon 19 of the
+human CFTR gene
+:::
+
+## Exercise 42
+Some exons in the human genome are quite small (less than 75 bp long). Identification of such “microexons” is difficult because these distances are too short to reliably use ORF identification or codon bias to determine if small genomic sequences are truly part of an mRNA and a polypeptide. What techniques of “gene finding” can be used to try to assess if
+a given region of 75 bp constitutes an exon.
+
+::: {.callout-solution}
+Answer: Assessing whether a short sequence constitutes an exon is difficult. The best way
+to determine if a suspected microexon is actually used is to look for a cDNA or an EST that
+includes it. Alternatively, identification of consensus donor and acceptor splice site
+sequences can be tried, as can the use of comparative genomics, that is, the conservation of
+the predicted amino acid encoded by the microexon in the same or other genomes.
+:::
+

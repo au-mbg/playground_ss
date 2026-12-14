@@ -17,6 +17,7 @@ from .interactive_gen_recom import (
     analyze_three_point_cross_correct,
 )
 from .biochemical_pathway import biochemical_pathway_widget
+from .seq_cover import sequencing_coverage_widget
 
 
 def __getattr__(name):
