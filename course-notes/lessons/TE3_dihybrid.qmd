@@ -229,7 +229,8 @@ Each mutant line was crossed with a wild-type plant. All F₁ offspring displaye
 The file is uploaded for you by the widget below.
 
 ```{python}
-seq = load_dataset('trichome_mutants.csv')
+mut_df = load_dataset('trichome_mutants')
+mut_df
 ```
 a. What inheritance model is suggested by the F₁ generation?
 
