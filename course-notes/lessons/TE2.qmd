@@ -5,7 +5,7 @@ jupyterlite: true
 ---
 
 
-{{< include ../tidbits/_install_import.qmd >}}
+{{< include ../../course-utils/tidbits/_install_import.qmd >}}
 
 ```{python}
 import pandas as pd
