@@ -11,6 +11,14 @@ execute:
 ```{python}
 import numpy as np
 import matplotlib.pyplot as plt
+import numpy as np
+import matplotlib.pyplot as plt
+from playground.utils import (
+    simulate_two_children_inheritance_mc,
+    simulate_one_child_inheritance_mc,
+    one_child_convergence,
+    make_colors
+)
 ```
 
 ## Exercise 58
@@ -265,7 +273,7 @@ inherit the disease. The probability of inheritance is controlled by the
 
 ```{python}
 ## Run this cell! ## 
-amg_si.simulate_one_child_inheritance_mc(n_samples=100, inheritance_probability=0.5)
+simulate_one_child_inheritance_mc(n_samples=100, inheritance_probability=0.5)
 ```
 
 
@@ -307,7 +315,7 @@ questions
 
 ```{python}
 ## Run this cell! ## 
-amg_si.one_child_convergence(inheritance_probability=0.5)
+one_child_convergence(inheritance_probability=0.5)
 ```
 
 
@@ -332,7 +340,7 @@ disease.
 
 ```{python}
 ## Run this cell! ## 
-amg_si.simulate_two_children_inheritance_mc(n_samples=400, inheritance_probability=0.5)
+simulate_two_children_inheritance_mc(n_samples=400, inheritance_probability=0.5)
 ```
 
 #### Exercise 62-4:
@@ -410,7 +418,7 @@ sample = np.random.binomial(n=n_children, p=inheritance_probability, size=n_samp
 ## Plotting the results ##
 fig, ax = plt.subplots(figsize=(6, 5))
 
-colors = amg_si.make_colors(n_children)
+colors = make_colors(n_children)
 
 for n_child in range(0, n_children+1):
     ax.bar(n_child, (sample==n_child).sum()/n_samples, width=0.9, edgecolor='black', color=colors[n_child], alpha=0.7)
@@ -541,6 +549,8 @@ b.	Most likely, the mutant DNA is mitochondrial.
 ### Part 1
 
 The pedigree below shows the recurrence of a rare neurological disease (large black symbols) and spontaneous fetal abortion (small black symbols) in one family. (A slash means that the individual is deceased.) 
+
+#### Exercise 68-1
 Provide an explanation for this pedigree in regard to the cytoplasmic segregation of defective mitochondria.
 
 ![](<../Skærmbillede 2026-12-10 kl. 16.34.32.png>)
@@ -554,7 +564,78 @@ The cells of the ovarian tissue of the original mother must have contained a mix
 
 <!-- #cell -->
 
+
 ## Part 2 - Disease model
+
+## Exploring variation from mother to oocytes.
+
+![](https://raw.githubusercontent.com/au-mbg/molecular_genetics/refs/heads/master/quarto/lessons/media/genetic_drift.jpg)
+
+The transmission of heteroplasmic mitochondrial DNA (mtDNA) from mother
+to offspring is complicated by the genetic bottleneck during
+development. This bottleneck occurs owing to a profound dilution of
+mtDNA during the formation of the primordial germ cell (PGC), followed
+potentially by selective replication of mtDNA genomes. This can lead to
+profoundly different levels of heteroplasmy in different mature oocytes
+of women and is an important consideration when counselling mothers with
+heteroplasmy for pathogenic mtDNA about the risks of having offspring
+with mitochondrial diseases. The simulation below explores this.
+
+The simulation has two parameters:
+
+-   `maternal_heteroplasmy`: This is the fraction of pathogenic mtDNA in
+    the mother’s PGC.
+-   `n_samples`: The number of oocytes sampled, the default of `10000`
+    corresponds to more oocytes than a single woman produces whereas a
+    number like 500 could be considered a snapshot from a single woman.
+
+You may notice that the `sample_oocyte`-function can take an additional
+parameter `N`, `N` is an effective bottleneck size: the number of mtDNA
+genomes that effectively found the oocyte population - in humans that
+number is roughly 30.
+
+
+```{python}
+def sample_oocyte(maternal_heteroplasmy, n_samples=1, N=30):
+    oocyte_sample = np.random.binomial(n=N, p=maternal_heteroplasmy, size=n_samples)
+    p_oocyte = oocyte_sample / N
+    return oocyte_sample, p_oocyte
+
+
+## Parameters
+maternal_heteroplasmy = 0.3 # Maternal heteroplasmy.
+n_samples = 10000 # Number of oocytes sampled.
+
+## Sampling
+sample, p_ooc = sample_oocyte(maternal_heteroplasmy, n_samples)
+
+## Plot 
+fig, ax = plt.subplots()
+N = 30
+bins = np.linspace(-0.5/N, 1 + 0.5/N, N + 2)
+ax.hist(p_ooc, bins=bins, edgecolor='black')
+ax.set_xlabel('Oocyte pathogenic mtDNA fraction')
+ax.set_ylabel('Count')
+plt.show()
+```
+
+
+#### Exercise 68-2
+The number of oocytes produced by a woman during her lifespan is roughly 500. Run the simulation multiple times with n_samples = 500 and consider the variation in oocyte outcomes for mothers with the same maternal_heteroplasmy. Does the true distribution change, or just our estimate of it?
+
+<!-- #cell -->
+
+If women produced fewer oocytes, say 100, what changes about what you observe from one woman if she produces 100 oocytes instead of 500?
+
+#### Exercise 68-3
+Vary maternal_heteroplasmy through 0.1, 0.3 and 0.6. How does the center of the distribution change? Does the width of the distribution change significantly?
+
+<!-- #cell -->
+
+#### Exercise 68-4
+Two women have the same average pathogenic mtDNA fraction. One gives birth to a set of children with very different outcomes, the other is giving birth to a set of children with similar outcomes. Explain how that can happen?
+
+<!-- #cell -->
 
 A simple model of the risk of disease development in a child, based on
 the fraction of pathogenic mtDNA in the oocyte is a threshold model.
@@ -636,7 +717,7 @@ child_state = threshold_model(p_ooc, t1, t2)
 model_plot(p_ooc, child_state, t1, t2, bins, n_samples)
 ```
 
-#### Exercise 68-1
+#### Exercise 68-5
 
 With `maternal_heteroplasmy = 0.2`, `t1 = 0.3` and `t2 = 0.4`, the
 mother’s fraction of pathogenic mtDNA (`maternal_heteroplasmy`) is below
@@ -645,7 +726,7 @@ affected children still appear in the simulation?
 
 <!-- #cell -->
 
-#### Exercise 68-2
+#### Exercise 68-6
 
 Based on the simulations can you explain how a disease caused by
 pathogenic mtDNA might skip a generation? That is for example a woman

@@ -101,7 +101,7 @@ def simulate_two_children_inheritance_mc(n_samples: int, inheritance_probability
     n_children = 2
     sample_raw_mc = simulate_disease_inheritance_mc(n_children, n_samples)
 
-    fig, axes = plt.subplots(1, 2, figsize=(12, 6)) 
+    fig, axes = plt.subplots(2, 1, figsize=(10, 12), layout='constrained') 
 
     colors = [get_color(x, y, threshold=inheritance_probability) for x, y in sample_raw_mc]
 
