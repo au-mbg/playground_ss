@@ -43,7 +43,7 @@ E does not support the growth of any mutant and can be considered the starting s
 for the pathway. D supports all except 3, and so on. The data indicate the following:
 a. and b
 
-![](<'../Skærmbillede 2026-12-10 kl. 11.33.53.png'>)
+![](<../Skærmbillede 2026-12-10 kl. 11.33.53.png>)
 
 Vertical lines indicate the step where each mutant is blocked.
 
