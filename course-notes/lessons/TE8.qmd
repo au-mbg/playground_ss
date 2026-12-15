@@ -98,7 +98,7 @@ proteins. These results indicate that gene A codes for a protein that interacts 
 encoded by clones M and N, and further, that clone M encodes a protein that also interacts
 with proteins encoded by clones S and Q. For example:
 
-!()[(../Skærmbillede%202026-12-14%20kl.%2012.35.05.png)]
+![](<'../Skærmbillede%202026-12-14%20kl.%2012.35.05.png'>)
 :::
 
 <!-- #cell -->
@@ -116,14 +116,15 @@ genome:
 
 a. Use these six sequence reads to create a sequence contig of this part of the H. sapiens genome.
 b. Translate the sequence contig in all possible reading frames.
-c. Go to the BLAST page of the National Center for Biotechnology Information, or NCBI !(http://www.ncbi.nlm.nih.gov/BLAST/, Appendix B) and see if you can identify the gene of which this sequence is a part by using each of the reading frames as a query for protein–protein comparison (BLASTp).
+c. Go to the BLAST page of the National Center for Biotechnology Information, or NCBI !()[http://www.ncbi.nlm.nih.gov/BLAST/], Appendix B) and see if you can identify the gene of which this sequence is a part by using each of the reading frames as a query for protein–protein comparison (BLASTp).
 
 ::: {.callout-solution}
 
 Answer:
+
 a. This is just a matter of aligning the sequences to determine their overlap
 
-![](<../Skærmbillede 2026-12-14 kl. 12.42.17.png>)
+![](<'../Skærmbillede 2026-12-14 kl. 12.42.17.png'>)
 
 Since you do not know if the DNA sequence represents the template strand for the mRNA
 or is the complementary strand, there are two possible transcripts:

@@ -25,14 +25,16 @@ What is this?
 When two genes are linked on the same chromosome, we measure how often they recombine during meiosis. This recombination frequency (RF) is our raw observable — but it is not the same as map distance. Haldane’s mapping function converts RF to map distance (centiMorgans, cM), correcting for double crossovers that go undetected because they restore the parental combination.
 
 The two plots explained
-Left plot: Shows how Haldane’s curve (blue) diverges from the simple linear expectation (red dashed). At short distances they agree, but as RF increases toward 50%, Haldane assigns increasingly larger map distances than RF alone would suggest.
-Right plot: Shows the extra map distance added by the Haldane correction — i.e., the distance hidden in undetected double crossovers. This correction grows rapidly and approaches infinity as RF → 50%, because genes that appear completely unlinked (RF = 50%) could still be on the same chromosome but very far apart.
+
+- Left plot: Shows how Haldane’s curve (blue) diverges from the simple linear expectation (red dashed). At short distances they agree, but as RF increases toward 50%, Haldane assigns increasingly larger map distances than RF alone would suggest.
+- Right plot: Shows the extra map distance added by the Haldane correction — i.e., the distance hidden in undetected double crossovers. This correction grows rapidly and approaches infinity as RF → 50%, because genes that appear completely unlinked (RF = 50%) could still be on the same chromosome but very far apart.
 
 How to use it
-Move the RF slider and observe how both plots update
-At low RF (< 0.10), notice the two methods give nearly identical results — double crossovers are rare when genes are close
-At RF > 0.30, notice the rapidly growing divergence — Haldane adds substantial distance that RF alone misses
-At RF = 0.50, the curve asymptotes to infinity — RF can never exceed 50% even for very distant genes
+
+- Move the RF slider and observe how both plots update
+- At low RF (< 0.10), notice the two methods give nearly identical results — double crossovers are rare when genes are close
+- At RF > 0.30, notice the rapidly growing divergence — Haldane adds substantial distance that RF alone misses
+- At RF = 0.50, the curve asymptotes to infinity — RF can never exceed 50% even for very distant genes
 
 
 ```{python}
@@ -43,6 +45,7 @@ interact(visualize_rf_vs_map_distance,
 ```
 
 Key questions to answer
+
 a. At what RF does the Haldane correction start to become substantial?
 b. Why can RF never exceed 50%, even for genes very far apart?
 c. Why does the right-hand curve approach infinity rather than levelling off?
@@ -67,14 +70,15 @@ What is this?
 This part illustrates the key problem with using RF as a direct measure of distance: double crossovers restore parental combinations and are invisible to us. A meiosis with two crossovers between two loci looks exactly like a meiosis with no crossovers when we score the offspring.
 
 The two plots explained
-Left plot: Shows the distribution of meioses with 0, 1, 2 or 3+ crossovers. As map distance increases, double and triple crossovers become more common.
-Right plot: Shows the consequence — progeny are classified as either parental (even number of crossovers, including zero) or recombinant (odd number of crossovers). The recombinant class never exceeds 50% because every new double crossover moves an individual back into the parental class.
+
+- Left plot: Shows the distribution of meioses with 0, 1, 2 or 3+ crossovers. As map distance increases, double and triple crossovers become more common.
+- Right plot: Shows the consequence — progeny are classified as either parental (even number of crossovers, including zero) or recombinant (odd number of crossovers). The recombinant class never exceeds 50% because every new double crossover moves an individual back into the parental class.
 
 How to use it
-Set map distance to 10 cM — note that almost all meioses have zero crossovers, and single crossovers dominate the recombinant class
-Increase to 40 cM — double crossovers become much more frequent; notice how recombinant % grows more slowly than the map distance
-Increase to 80–100 cM — double crossovers are now very common and the recombinant class approaches but never reaches 50%
-This is exactly why Haldane’s function is necessary: RF systematically underestimates distance, and the underestimation grows with distance
+
+- Set map distance to 10 cM — note that almost all meioses have zero crossovers, and single crossovers dominate the recombinant class
+- Increase to 40 cM — double crossovers become much more frequent; notice how recombinant % grows more slowly than the map distance
+- Increase to 80–100 cM — double crossovers are now very common and the recombinant class approaches but never reaches 50% . This is exactly why Haldane’s function is necessary: RF systematically underestimates distance, and the underestimation grows with distance
 
 ```{python}
 interact(visualize_crossovers_vs_recombinants,
@@ -84,6 +88,7 @@ interact(visualize_crossovers_vs_recombinants,
 ```
 
 Key questions to answer
+
 a. At 20 cM map distance, what proportion of meioses have a double crossover? What does this look like in the offspring?
 b. Why do recombinants plateau near 50% and not continue increasing?
 c. How does this simulation explain the shape of the Haldane curve you saw in Part 1?
@@ -122,6 +127,7 @@ The double crossover class is the detective tool for gene order. Compare the par
 4. The two outer genes stay together in both parental and DCO classes
 
 How to use it
+
 1. Start with gene order ABC, distances 10 cM and 15 cM
 2. Confirm the parental class (ABC and abc) is most frequent
 3. Confirm the DCO class (A b C and a B c) is least frequent — note only B/b has switched relative to the parentals
@@ -143,6 +149,7 @@ interact(analyze_three_point_cross_correct,
 ```
 
 Key questions to answer
+
 a. For gene order ACB with distances 10 cM and 20 cM: which allele switches between parental and DCO classes? What does this confirm?
 b. Why is the DCO class always the least frequent, regardless of the distances involved?
 c. If you were given only the offspring counts (without being told the gene order), how would you work out which gene is in the middle?
@@ -152,14 +159,13 @@ d. How would you calculate the map distance between genes 1 and 2 from the proge
 a. In a dobbelt crossover both the first and the last gene has crossed over leaving the middle gene as the only changed gene compared to the parental.
 The parental classes are \(ABC\) and \(abc\), whereas the double crossover classes are \(ABc\) and \(abC\).
 
-<!-- #cell -->
-
 Comparing the parental and DCO classes:
 - \(ABC \rightarrow ABc\)
 - \(abc \rightarrow abC\)
 Only the \(C/c\) allele switches, confirming that gene C is located between genes A and B. The gene order is therefore A–C–B
+
 b. Because the change of crossover happening between the genes not once, but twice is far lower than for it to happen once
-c. First, identify the two most frequent offspring classes as the parental classes and the two least frequent offspring classes as the DCO classes. Compare the allele combinations of the parental and DCO classes. The gene whose allele switches, while the alleles of the other two genes remain unchanged, is the middle gene.
+c. First, identify the two most frequent offspring classes as the parental classes and the two least frequent offspring classes as the DCO classes. Compare the allele combinations of the parental and DCO classes. The gene whose allele switches, while the alleles of the other two genes remain unchanged, is the middle gene. 
 d.Add the number of offspring resulting from single crossovers in Region I and double crossovers, and divide by the total number of offspring:
 
 $$
@@ -340,7 +346,7 @@ Gene pair Recombinants Recombination fraction
 | w–y | 116 + 113 + 626 + 601 | $\frac{1456}{6708}=0.217$ |
 
 Thus, analysis of the data yields the following map:
-!()['course-notes/Skærmbillede 2026-12-10 kl. 09.26.27.png']
+![](<'../Skærmbillede 2026-12-10 kl. 09.26.27.png'>)
 
 BTW: The best way to confirm linkage is by using the c2 test of independence. There are
 three tests to perform: shrunken with white, shrunken with waxy, and white with waxy. For
@@ -348,24 +354,26 @@ each test, the Expected values (E) are calculated as the product of the frequenc
 the first locus times the frequency of the allele at the second locus times the sample size.
 These expected values along with the observed values (O) are used in the c2 formula.
 c2 = ∑ (observed − expected)2/expected
+
 c. Interference = 1 − (observed double crossovers/expected double crossovers)
 = 1 – 6 / (0.035*0.184*6708) = 1 – 6/43,2 = 0.86
 This indicates there is a lot of interference (interdependence). Hotspots etc.. And places it never
-happens
+happens.
 
 :::
 
 <!-- #cell -->
 
 ## Exercise 38
-The Neurospora cross al-2+ ´ al-2 is made. A linear tetrad analysis reveals that the second-
+The Neurospora cross *al-2+ ´ al-2* is made. A linear tetrad analysis reveals that the second-
 division segregation frequency is 8 percent.
+
 a. Draw two examples of second-division segregation patterns in this cross.
 b. What can be calculated by using the 8 percent value
 
 ::: {.callout-solution}
 a.
-!()['course-notes/Skærmbillede 2026-12-10 kl. 09.27.55.png']
+![](<'../Skærmbillede 2026-12-10 kl. 09.27.55.png'>)
 b. The 8 percent value can be used to calculate the distance between the gene and the
 centromere. That distance is ½ the percentage of second-division segregation, or 4 m.u
 
@@ -534,7 +542,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
     ::: {.callout-solution}
     Answer: Meiosis occurs immediately following fertilization in Neurospora.
-    !()['course-notes/Skærmbillede 2026-12-10 kl. 09.31.11.png']
+    ![](<'../Skærmbillede 2026-12-10 kl. 09.31.11.png'>)
 
     :::
 
@@ -602,7 +610,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
     it occurred between chromatids 1 and 3, and in the third ascus the crossover was between
     chromatids 1 and 4. A fourth equivalent ascus would contain a crossover between chromatids
     2 and 3. All four indicate a crossover between the second gene and its centromere, and all are
-    tetratypes
+    tetratypes.
 
     :::
 
@@ -612,7 +620,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
     different spore orders not change the class?
 
     ::: {.callout-solution}
-    Answer: This is exemplified in the answer to part 17 above
+    Answer: This is exemplified in the answer to part 17 above.
 
     :::
 
@@ -731,12 +739,12 @@ d_{arg^+-\text{centromere}}
 \end{aligned}
 $$
 
-!()['course-notes/Skærmbillede 2026-12-10 kl. 09.42.03.png']
+![](<'../Skærmbillede 2026-12-10 kl. 09.42.03.png'>)
 
 b. Class 6 can be obtained if a single crossover occurred between chromatids 2 and 3
 between each gene and its centromere
 
-!()['course-notes/Skærmbillede 2026-12-10 kl. 09.43.23.png']
+![](<'../Skærmbillede 2026-12-10 kl. 09.43.23.png'>)
 
 :::
 
@@ -749,10 +757,10 @@ between a set of nine loci—A through I. The cells with “ns” signify that t
 significantly different from 50%. These RF values were calculated by a computer program
 which in its next step would use the data in the matrix to assign the loci to linkage “groups.”
 With this small data set, you can do the grouping by inspection of the data.
+
 a. By inspection, determine the number of linkage groups represented by these nine loci.
 b. What loci are in each group?
-c. Do these linkage groups necessarily correspond to an equal number of chromosomes?
-Why?
+c. Do these linkage groups necessarily correspond to an equal number of chromosomes? Why?
 d. Infer the order of the loci for any group with three or more loci.
 
 |   | A  | B  | C  | D  | E  | F  | G  | H  |
@@ -768,6 +776,7 @@ d. Infer the order of the loci for any group with three or more loci.
 
 ::: {.callout-solution}
 Answer:
+
 a. 3
 b. A G ; B C F H ; D E I
 c. No. Two groups could be on the same chromosome if they are too far apart to detect
@@ -796,7 +805,7 @@ Solving for a measured RF = 5% gives a corrected map distance of 5.27 cM. Simila
 10% would be corrected to 11.2 cM, RF = 20% to 25.5 cM, RF = 30% to 45.8 cM, and RF = 40%
 to 80.5 cM. A graph of these data is presented below
 
-!()['course-notes/Skærmbillede 2026-12-10 kl. 09.46.31.png']
+![](<'../Skærmbillede 2026-12-10 kl. 09.46.31.png'>)
 As can be observed, when RF is small, its value is similar to the value in cM obtained using
 the Haldane mapping function. However, as RF gets larger, it is substantially less than the
 value in cM. So, the larger the RF, the more important it is to correct for underestimation of
@@ -813,11 +822,12 @@ Vulcans have pointed ears (determined by allele P), absent adrenals (determined 
 right-sided heart (determined by R). All these alleles are dominant to normal Earth alleles:
 rounded ears (p), present adrenals (a), and a left-sided heart (r). The three loci are autosomal
 and linked as shown in this linkage map:
-!()['course-notes/Skærmbillede 2026-12-10 kl. 09.47.45.png']
+![](<'../Skærmbillede 2026-12-10 kl. 09.47.45.png'>)
 
 Mr. Spock, first officer of the starship Enterprise, has a Vulcan father and an Earthling
 mother. If Mr. Spock marries an Earth woman and there is no (genetic) interference, what
 proportion of their children will have
+
 a. Vulcan phenotypes for all three characters?
 b. Earth phenotypes for all three characters?
 c. Vulcan ears and heart but Earth adrenals?
@@ -827,8 +837,13 @@ d. Vulcan ears but Earth heart and adrenals?
 Answer: Part a of this problem is solved two ways: once in the standard way and once in a
 way that emphasizes a more mathematical approach.
 The cross is
+
 P P A R/P A R ´ p a r/p a r
-F1 P A R/p a r ´ p a r/p a r, a three-point testcross (assuming that Mr. Spock is P A R /p a r)
+
+F1 P A R/p a r ´ p a r/p a r, 
+
+a three-point testcross (assuming that Mr. Spock is P A R /p a r)
+
 a. In order to find what proportion will have the Vulcan phenotype for all three
 characteristics, we must determine the frequency of parentals. Crossing over occurs 10
 percent of the time between P and A, which means it does not occur 90 percent of the
@@ -854,7 +869,9 @@ $$
 
 Because half the parentals are Earth alleles and half are Vulcan, the frequency of children
 with all three Vulcan characteristics is 1/2(0.68) = 0.34.
+
 b. Same as above, 0.34. It is the same calculation, just the other 50%.
+
 c. To yield Vulcan ears and hearts and Earth adrenals, a crossover must occur in both
 regions, producing double crossovers. The frequency of Vulcan ears and hearts and
 Earth adrenals will be half the DCOs, or 1/2(0.10) (0.25) = 0.0125.

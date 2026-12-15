@@ -24,8 +24,7 @@ from playground.utils import mutant_growth_widget
 mutant_growth_widget()
 ```
 
-: Growth of mutants on media containing the tested compounds.
-a. What is the order of compounds A to E in the pathway? If you need a hint try the widget below
+a. What is the order of compounds A to E in the pathway? If you need a hint try the widget below.
 
 ```{python}
 biochemical_pathway_widget()
@@ -43,7 +42,8 @@ all mutants and can be considered the end product of the pathway. Alternatively,
 E does not support the growth of any mutant and can be considered the starting substrate
 for the pathway. D supports all except 3, and so on. The data indicate the following:
 a. and b
-!()['course-notes/Skærmbillede 2026-12-10 kl. 11.33.53.png']
+
+![](<'../Skærmbillede 2026-12-10 kl. 11.33.53.png'>)
 
 Vertical lines indicate the step where each mutant is blocked.
 
@@ -65,7 +65,7 @@ separate plants and are found to be on different chromosomes. Mutation 1 (m1) gi
 petals when homozygous (m1/m1). Mutation 2 (m2) gives red petals when homozygous
 (m2/m2). Biochemists working on the synthesis of flower pigments in this species have
 already described the following pathway:
-!()['course-notes/Skærmbillede 2026-12-10 kl. 11.35.18.png']
+![](<'../Skærmbillede 2026-12-10 kl. 11.35.18.png'>)
 
 a. Which mutant would you expect to be deficient in enzyme A activity?
 b. A plant has the genotype M1/m1 ; M2/m2. What would you expect its phenotype to be?
@@ -74,6 +74,7 @@ d. Why are these mutants recessive
 
 ::: {.callout-solution}
 Answer:
+
 a. If enzyme A was defective or missing (m2/m2), red pigment would still be made, and the petals would be red.
 b. Purple, because it has a wild-type allele for each gene, and you are told that the mutations are recessive.
 

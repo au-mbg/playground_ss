@@ -41,7 +41,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 1. Can the problem be restated as a pedigree? If so, write one
 
    ::: {.callout-solution}
-   !()['course-notes/Skærmbillede 2026-12-10 kl. 16.13.25.png']
+   ![](<'../Skærmbillede 2026-12-10 kl. 16.13.25.png'>)
    :::
 
 <!-- #cell -->
@@ -68,7 +68,6 @@ John and Martha are contemplating having children, but John’s brother has gala
 
 <!-- #cell -->
 
-## Exercise 65
 3. Can parts of the problem be restated by using branch diagrams?
 
    ::: {.callout-solution}
@@ -188,7 +187,7 @@ Answer: p(child has galactosemia) = p(John is G/g) × p(Martha is G/g) × p(both
 
 ## Exercise 65
 The following pedigree was obtained for a rare kidney disease.
-!()['course-notes/Skærmbillede 2026-12-10 kl. 16.21.55.png']
+![]('<../Skærmbillede 2026-12-10 kl. 16.21.55.png'>)
 
 a.	Deduce the inheritance of this condition, stating your reasons.
 b.	If persons 1 and 2 marry, what is the probability that their first child will have the kidney disease?
@@ -196,7 +195,8 @@ b.	If persons 1 and 2 marry, what is the probability that their first child will
 
 ::: {.callout-solution}
 Answer:
-a.	Autosomal recessive: affected individuals inherited the trait from unaffected parents and a daughter inherited the trait from an unaffected father.
+a
+.	Autosomal recessive: affected individuals inherited the trait from unaffected parents and a daughter inherited the trait from an unaffected father.
 b.	Both parents must be heterozygous to have a 1/4 chance of having an affected child. Parent 2 is heterozygous, since her father is homozygous for the recessive allele, and parent 1 has a 1/2 chance of being heterozygous, since his father is heterozygous because parent 1’s paternal grandmother was affected. Overall, 1 × 1/2 × 1/4 = 1/8.
 :::
 
@@ -211,7 +211,7 @@ c.	If the first child does have cystic fibrosis, what is the probability that th
 ::: {.callout-solution}
 Answer:
 a.	Let C stand for the normal allele and c stand for the allele that causes cystic fibrosis.
-!()['course-notes/Skærmbillede 2026-12-10 kl. 16.23.50.png']
+![](<'../Skærmbillede 2026-12-10 kl. 16.23.50.png'>)
 
 b.	The man has a 100 percent probability of having the c allele. His wife, who is from the general population, has a 1/50 chance of having the c allele. If both have the allele, then 1/4 of their children will have cystic fibrosis. The probability that their first child will have cystic fibrosis is:
     p(man has c) × p(woman has c) × p(both pass c to the child) 
@@ -226,7 +226,7 @@ c.	If the first child does have cystic fibrosis, then the woman is a carrier of 
 
 ### Part 1
 The accompanying pedigree is for a rare but relatively mild hereditary disorder of the skin.
-!()['course-notes/Skærmbillede 2026-12-10 kl. 16.25.41.png']
+![]('../Skærmbillede 2026-12-10 kl. 16.25.41.png')
 
 a.	How is the disorder inherited? State reasons for your answer.
 b.	Give genotypes for as many individuals in the pedigree as possible. (Invent your own defined allele symbols.)
@@ -235,6 +235,7 @@ c.	Consider the four unaffected children of parents III-4 and III-5. In all four
 
 ::: {.callout-solution}
 Answer:
+
 a.	The disorder appears to be autosomal dominant because all affected individuals have an affected parent. If the trait was recessive, then I-1, II-2, III-1, and III-8 would all have to be carriers (heterozygous for the rare allele). Equal numbers of both sexes are shown making X linkage initially seem unlikely. This is supported by male-to-male transmission in the cross of generation II parents, which is impossible for X linkage.
 b.	Assuming dominance, the genotypes are:
 I: d/d, D/d
@@ -448,13 +449,16 @@ healthy? Hint: Consider your answer to problem 62C.
 
 ## Exercise 79
 The pedigree below concerns a certain rare disease that is incapacitating but not fatal.
-!()['course-notes/Skærmbillede 2026-12-10 kl. 16.26.59.png']
+
+![]('<../Skærmbillede 2026-12-10 kl. 16.26.59.png'>)
+
 a.	Determine the most likely mode of inheritance of this disease.
 b.	Write the genotype of each family member according to your proposed mode of inheritance.
 c.	If you were this family’s doctor, how would you advise the three couples in the third generation about the likelihood of having an affected child?
 
 ::: {.callout-solution}
 Answer:
+
 a.	Recessive (unaffected parents have affected progeny) and X-linked (only assumption is that the grandmother, I-2, is a carrier). If autosomal, then I-1, I-2, and II-6 would all have to be carriers.
 b.	Generation I:	XA/Y, XA/Xa
 	Generation II:	XA/XA, Xa/Y, XAY, XA/X–, XA/Xa, XA/Y
@@ -485,7 +489,7 @@ b.	What is the probability that their first two children will be tasters of eith
 Answer:
 a.	By considering the pedigree (below), you will discover that the cross in question is T/t × T/t. Therefore, the probability of being a taster is 3/4, and the probability of being a nontaster is 1/4.
 
- !()['course-notes/Skærmbillede 2026-12-10 kl. 16.29.24.png']
+ ![](<../Skærmbillede 2026-12-10 kl. 16.29.24.png'>)
 
 Also, the probability of having a boy equals the probability of having a girl equals 1/2.
     1.	p(nontaster girl) = p(nontaster) × p(girl) = 1/4 × 1/2 = 1/8
@@ -501,11 +505,12 @@ b.	p(taster for first two children) = p(taster for first child) × p(taster for 
 
 Four human pedigrees are shown in the accompanying illustration. The black symbols represent an abnormal phenotype inherited in a simple Mendelian manner
 
-!()['course-notes/Skærmbillede 2026-12-10 kl. 16.30.32.png']
+![](../Skærmbillede 2026-12-10 kl. 16.30.32.png)
 a.	For each pedigree, state whether the abnormal condition is dominant or recessive. Try to state the logic behind your answer.
 
 ::: {.callout-solution}
 Answer:
+
 a.	Pedigree 1: The best answer is autosomal recessive because two unaffected individuals had affected progeny. For it to be X-linked, the father in the last cross would have to be affected. Also, the disorder skips generations and appears in a mating between two related individuals.
 
 Pedigree 2: The best answer is dominant because two affected parents have an unaffected child. Also, it appears in each generation, roughly half the progeny are affected, and all affected individuals have an affected parent. An affected father has an unaffected daughter, impossible with X-linkage.
@@ -523,6 +528,9 @@ Consider the accompanying pedigree for a rare human muscle disease.
 a.	What unusual feature distinguishes this pedigree from those studied earlier in this chapter?
 b.	Where do you think the mutant DNA responsible for this phenotype resides in the cell?
 
+
+
+
 <!-- #cell -->
 
 
@@ -532,7 +540,7 @@ b.	Where do you think the mutant DNA responsible for this phenotype resides in t
 The pedigree below shows the recurrence of a rare neurological disease (large black symbols) and spontaneous fetal abortion (small black symbols) in one family. (A slash means that the individual is deceased.) 
 Provide an explanation for this pedigree in regard to the cytoplasmic segregation of defective mitochondria.
 
-!()['course-notes/Skærmbillede 2026-12-10 kl. 16.34.32.png']
+![](../Skærmbillede 2026-12-10 kl. 16.34.32.png')
 
 ::: {.callout-solution}
 Answer: 
@@ -543,7 +551,7 @@ The cells of the ovarian tissue of the original mother must have contained a mix
 
 <!-- #cell -->
 
-## part 2 - Disease model
+## Part 2 - Disease model
 
 A simple model of the risk of disease development in a child, based on
 the fraction of pathogenic mtDNA in the oocyte is a threshold model.
@@ -625,7 +633,7 @@ child_state = threshold_model(p_ooc, t1, t2)
 model_plot(p_ooc, child_state, t1, t2, bins, n_samples)
 ```
 
-### Exercise 68-1
+#### Exercise 68-1
 
 With `maternal_heteroplasmy = 0.2`, `t1 = 0.3` and `t2 = 0.4`, the
 mother’s fraction of pathogenic mtDNA (`maternal_heteroplasmy`) is below
@@ -657,26 +665,28 @@ When twin pairs are examined to determine how frequently a disease that occurs i
 | Disease F | 47 | 12 |
 
 a. Which of the diseases A–F has a concordance rate that suggests:
-1) a multifactorial disease.
-2) a highly contagious disease of childhood.
-3) a mitochondrial disease.
-4) an autosomal dominant disease.
-5) an autosomal recessive disease.
-6) the chromosomal disorder trisomy 21 (47,XX,+21 or 47,XY,+21).
+    1) a multifactorial disease.
+    2) a highly contagious disease of childhood.
+    3) a mitochondrial disease.
+    4) an autosomal dominant disease.
+    5) an autosomal recessive disease.
+    6) the chromosomal disorder trisomy 21 (47,XX,+21 or 47,XY,+21).
+
 Each disease A–F matches only one of the disease categories 1)-6)
 
 The presence of endometrial tissue in locations within the abdominal cavity other than the inside of the uterus is called endometriosis, and it often causes severe pain and reduced fertility. It occurs in approximately 2% of women. The risk of developing the condition is estimated to be about seven times higher if a first-degree relative is affected. However, many affected women are the only ones in their family with the condition. A study of monozygotic twin pairs showed that 75% of these pairs were concordant for the condition.
 
 
 b. Which of the following inheritance patterns are likely for endometriosis?
-1) Autosomal inheritance with full penetrance
-2) X-linked inheritance with full penetrance
-3) Polygenic
-4) Multifactorial
+    1) Autosomal inheritance with full penetrance
+    2) X-linked inheritance with full penetrance
+    3) Polygenic
+    4) Multifactorial
 
 
 ::: {.callout-solution}
 Answer:
+
 a. 	Disease A = 2) a highly contagious disease of childhood.
 Disease B = 3) a mitochondrial disease.
 Disease C = 6) the chromosomal disorder trisomy 21 (47,XX,+21 or 47,XY,+21)
