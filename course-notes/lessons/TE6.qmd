@@ -346,7 +346,7 @@ Gene pair Recombinants Recombination fraction
 | w–y | 116 + 113 + 626 + 601 | $\frac{1456}{6708}=0.217$ |
 
 Thus, analysis of the data yields the following map:
-![](<'../Skærmbillede 2026-12-10 kl. 09.26.27.png'>)
+![](<../Skærmbillede 2026-12-10 kl. 09.26.27.png>)
 
 BTW: The best way to confirm linkage is by using the c2 test of independence. There are
 three tests to perform: shrunken with white, shrunken with waxy, and white with waxy. For
@@ -373,7 +373,7 @@ b. What can be calculated by using the 8 percent value
 
 ::: {.callout-solution}
 a.
-![](<'../Skærmbillede 2026-12-10 kl. 09.27.55.png'>)
+![](<../Skærmbillede 2026-12-10 kl. 09.27.55.png>)
 b. The 8 percent value can be used to calculate the distance between the gene and the
 centromere. That distance is ½ the percentage of second-division segregation, or 4 m.u
 
@@ -542,7 +542,7 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
     ::: {.callout-solution}
     Answer: Meiosis occurs immediately following fertilization in Neurospora.
-    ![](<'../Skærmbillede 2026-12-10 kl. 09.31.11.png'>)
+    ![](<../Skærmbillede 2026-12-10 kl. 09.31.11.png>)
 
     :::
 
@@ -739,12 +739,12 @@ d_{arg^+-\text{centromere}}
 \end{aligned}
 $$
 
-![](<'../Skærmbillede 2026-12-10 kl. 09.42.03.png'>)
+![](<../Skærmbillede 2026-12-10 kl. 09.42.03.png>)
 
 b. Class 6 can be obtained if a single crossover occurred between chromatids 2 and 3
 between each gene and its centromere
 
-![](<'../Skærmbillede 2026-12-10 kl. 09.43.23.png'>)
+![](<../Skærmbillede 2026-12-10 kl. 09.43.23.png>)
 
 :::
 
@@ -805,7 +805,7 @@ Solving for a measured RF = 5% gives a corrected map distance of 5.27 cM. Simila
 10% would be corrected to 11.2 cM, RF = 20% to 25.5 cM, RF = 30% to 45.8 cM, and RF = 40%
 to 80.5 cM. A graph of these data is presented below
 
-![](<'../Skærmbillede 2026-12-10 kl. 09.46.31.png'>)
+![](<../Skærmbillede 2026-12-10 kl. 09.46.31.png>)
 As can be observed, when RF is small, its value is similar to the value in cM obtained using
 the Haldane mapping function. However, as RF gets larger, it is substantially less than the
 value in cM. So, the larger the RF, the more important it is to correct for underestimation of
@@ -822,7 +822,7 @@ Vulcans have pointed ears (determined by allele P), absent adrenals (determined 
 right-sided heart (determined by R). All these alleles are dominant to normal Earth alleles:
 rounded ears (p), present adrenals (a), and a left-sided heart (r). The three loci are autosomal
 and linked as shown in this linkage map:
-![](<'../Skærmbillede 2026-12-10 kl. 09.47.45.png'>)
+![](<../Skærmbillede 2026-12-10 kl. 09.47.45.png>)
 
 Mr. Spock, first officer of the starship Enterprise, has a Vulcan father and an Earthling
 mother. If Mr. Spock marries an Earth woman and there is no (genetic) interference, what

@@ -65,7 +65,7 @@ separate plants and are found to be on different chromosomes. Mutation 1 (m1) gi
 petals when homozygous (m1/m1). Mutation 2 (m2) gives red petals when homozygous
 (m2/m2). Biochemists working on the synthesis of flower pigments in this species have
 already described the following pathway:
-![](<'../Skærmbillede 2026-12-10 kl. 11.35.18.png'>)
+![](<../Skærmbillede 2026-12-10 kl. 11.35.18.png>)
 
 a. Which mutant would you expect to be deficient in enzyme A activity?
 b. A plant has the genotype M1/m1 ; M2/m2. What would you expect its phenotype to be?
@@ -143,6 +143,7 @@ erminette pattern is suggested? How would you test your hypotheses?
 
 ::: {.callout-solution}
 Answer:
+
 The progeny appear in an approximate ratio of 1:2:1. This suggests that you are dealing
 with a heterozygous x heterozygous cross involving one gene and that the erminette
 phenotype must be the heterozygous phenotype. Let C be a color gene.
@@ -160,6 +161,7 @@ white feathers, you might classify the phenotype as codominant. Your decision wi
 whether you look at the whole animal (incomplete dominance) or at individual feathers
 (codominance). This is yet another instance where what you conclude is determined by
 how you observe.
+
 To test the hypothesis that the erminette phenotype is a heterozygous phenotype, you could
 cross an erminette with either, or both, of the homozygotes. You should observe a 1:1 ratio
 in the progeny of both crosses
@@ -223,6 +225,7 @@ c. What results would they expect in the F2 if
 
 ::: {.callout-solution}
 Answer:
+
 a. To assess the impact of the suppressor upon bli-4, a double mutant worm strain with the
 genotype *bli-4/bli-4 ; su/su* would have to be generated through controlled matings.
 

@@ -631,7 +631,7 @@ observation tells you that the W/w and B/b genes are linked, and both are unlink
 G/g gene.
 
 a. *W/w · G/g · B/b x w/w · g/g · b/b*
-b. ![]('<../Skærmbillede 2026-12-08 kl. 15.53.23.png>')
+b. ![](<../Skærmbillede 2026-12-08 kl. 15.53.23.png>)
 c. For this cross, *W B* and *w b* begin linked to each other, so any progeny of the testcross
 that are *W b* or *w B* are recombinant.
 map distance = (4 + 5 + 5 + 6)/100 x 100% = 20 map units

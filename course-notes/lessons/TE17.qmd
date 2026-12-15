@@ -41,7 +41,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 1. Can the problem be restated as a pedigree? If so, write one
 
    ::: {.callout-solution}
-   ![](<'../Skærmbillede 2026-12-10 kl. 16.13.25.png'>)
+   ![](<../Skærmbillede 2026-12-10 kl. 16.13.25.png>)
    :::
 
 <!-- #cell -->
@@ -51,7 +51,8 @@ John and Martha are contemplating having children, but John’s brother has gala
    ::: {.callout-solution}
    Answer: In order to state this problem as a Punnett square, you must first know the genotypes of John and Martha. The genotypes can be determined only through considering the pedigree. Even with the pedigree, however, the required genotypes to have a galactosemic child can be stated only as G/– for both John and Martha.
    ¢The probability that John is heterozygous is 2/3. John’s parents were both G/g. A Punnett square for their mating would be:
-   !()['course-notes/Skærmbillede 2026-12-10 kl. 16.14.41.png']
+   
+   ![](<../Skærmbillede 2026-12-10 kl. 16.14.41.png>)
 
    The cross is:
    P	G/g ´ G/g
@@ -187,7 +188,7 @@ Answer: p(child has galactosemia) = p(John is G/g) × p(Martha is G/g) × p(both
 
 ## Exercise 65
 The following pedigree was obtained for a rare kidney disease.
-![]('<../Skærmbillede 2026-12-10 kl. 16.21.55.png'>)
+![](<../Skærmbillede 2026-12-10 kl. 16.21.55.png>)
 
 a.	Deduce the inheritance of this condition, stating your reasons.
 b.	If persons 1 and 2 marry, what is the probability that their first child will have the kidney disease?
@@ -211,7 +212,7 @@ c.	If the first child does have cystic fibrosis, what is the probability that th
 ::: {.callout-solution}
 Answer:
 a.	Let C stand for the normal allele and c stand for the allele that causes cystic fibrosis.
-![](<'../Skærmbillede 2026-12-10 kl. 16.23.50.png'>)
+![](<../Skærmbillede 2026-12-10 kl. 16.23.50.png>)
 
 b.	The man has a 100 percent probability of having the c allele. His wife, who is from the general population, has a 1/50 chance of having the c allele. If both have the allele, then 1/4 of their children will have cystic fibrosis. The probability that their first child will have cystic fibrosis is:
     p(man has c) × p(woman has c) × p(both pass c to the child) 
@@ -226,7 +227,7 @@ c.	If the first child does have cystic fibrosis, then the woman is a carrier of 
 
 ### Part 1
 The accompanying pedigree is for a rare but relatively mild hereditary disorder of the skin.
-![]('../Skærmbillede 2026-12-10 kl. 16.25.41.png')
+![](<../Skærmbillede 2026-12-10 kl. 16.25.41.png>)
 
 a.	How is the disorder inherited? State reasons for your answer.
 b.	Give genotypes for as many individuals in the pedigree as possible. (Invent your own defined allele symbols.)
@@ -450,7 +451,7 @@ healthy? Hint: Consider your answer to problem 62C.
 ## Exercise 79
 The pedigree below concerns a certain rare disease that is incapacitating but not fatal.
 
-![]('<../Skærmbillede 2026-12-10 kl. 16.26.59.png'>)
+![](<../Skærmbillede 2026-12-10 kl. 16.26.59.png>)
 
 a.	Determine the most likely mode of inheritance of this disease.
 b.	Write the genotype of each family member according to your proposed mode of inheritance.
@@ -489,7 +490,7 @@ b.	What is the probability that their first two children will be tasters of eith
 Answer:
 a.	By considering the pedigree (below), you will discover that the cross in question is T/t × T/t. Therefore, the probability of being a taster is 3/4, and the probability of being a nontaster is 1/4.
 
- ![](<../Skærmbillede 2026-12-10 kl. 16.29.24.png'>)
+ ![](<../Skærmbillede 2026-12-10 kl. 16.29.24.png>)
 
 Also, the probability of having a boy equals the probability of having a girl equals 1/2.
     1.	p(nontaster girl) = p(nontaster) × p(girl) = 1/4 × 1/2 = 1/8
@@ -505,7 +506,7 @@ b.	p(taster for first two children) = p(taster for first child) × p(taster for 
 
 Four human pedigrees are shown in the accompanying illustration. The black symbols represent an abnormal phenotype inherited in a simple Mendelian manner
 
-![](../Skærmbillede 2026-12-10 kl. 16.30.32.png)
+![](<../Skærmbillede 2026-12-10 kl. 16.30.32.png>)
 a.	For each pedigree, state whether the abnormal condition is dominant or recessive. Try to state the logic behind your answer.
 
 ::: {.callout-solution}
@@ -540,7 +541,7 @@ b.	Where do you think the mutant DNA responsible for this phenotype resides in t
 The pedigree below shows the recurrence of a rare neurological disease (large black symbols) and spontaneous fetal abortion (small black symbols) in one family. (A slash means that the individual is deceased.) 
 Provide an explanation for this pedigree in regard to the cytoplasmic segregation of defective mitochondria.
 
-![](../Skærmbillede 2026-12-10 kl. 16.34.32.png')
+![](<../Skærmbillede 2026-12-10 kl. 16.34.32.png>)
 
 ::: {.callout-solution}
 Answer: 
