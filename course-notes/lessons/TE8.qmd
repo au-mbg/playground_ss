@@ -38,6 +38,8 @@ of 1,000 base pairs. Sequencing reads are generated from
 random positions within the genome.
 
 ```{python}
+#| eval: false
+#| code-fold: true
 from playground.utils import sequencing_coverage_widget
 
 sequencing_coverage_widget()
