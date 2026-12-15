@@ -19,6 +19,7 @@ from playground.utils import (
     one_child_convergence,
     make_colors
 )
+from playground.utils import mitochondrial_bottleneck_widget
 ```
 
 ## Exercise 58
@@ -568,9 +569,6 @@ The cells of the ovarian tissue of the original mother must have contained a mix
 ## Part 2 - Disease model
 
 ## Exploring variation from mother to oocytes.
-
-![](https://raw.githubusercontent.com/au-mbg/molecular_genetics/refs/heads/master/quarto/lessons/media/genetic_drift.jpg)
-
 The transmission of heteroplasmic mitochondrial DNA (mtDNA) from mother
 to offspring is complicated by the genetic bottleneck during
 development. This bottleneck occurs owing to a profound dilution of
@@ -579,7 +577,16 @@ potentially by selective replication of mtDNA genomes. This can lead to
 profoundly different levels of heteroplasmy in different mature oocytes
 of women and is an important consideration when counselling mothers with
 heteroplasmy for pathogenic mtDNA about the risks of having offspring
-with mitochondrial diseases. The simulation below explores this.
+with mitochondrial diseases. The rest of this exercise investigates this. 
+
+Use the interactive simulation below to illustrate the bottleneck effect in maternal inheritance of mtDNA.
+
+```{python}
+mitochondrial_bottleneck_widget()
+```
+
+The simulation below explores the risk of mothers with
+heteroplasmy for pathogenic mtDNA having offspring with mitochondrial diseases .
 
 The simulation has two parameters:
 
