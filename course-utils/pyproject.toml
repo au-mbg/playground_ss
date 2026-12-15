@@ -1,7 +1,7 @@
 
 [project]
 name = "course-utils"
-version = "0.1.3"
+version = "0.1.4"
 description = "Reusable Python helpers for the course"
 readme = "README.md"
 requires-python = ">=3.12"

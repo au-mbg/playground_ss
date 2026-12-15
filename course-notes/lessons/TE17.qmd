@@ -6,16 +6,7 @@ execute:
   enabled: false
 ---
 
-```{python}
-#| eval: false
-#| code-fold: true
-
-try:
-    import au_molecular_genetics
-    print("Already installed")
-except ImportError:
-    %pip install -q "au_molecular_genetics @ git+https://github.com/au-mbg/molecular_genetics.git"
-```
+{{< include ../../course-utils/tidbits/_install_import.qmd >}}
 
 ```{python}
 import numpy as np
@@ -188,6 +179,7 @@ Answer: p(child has galactosemia) = p(John is G/g) × p(Martha is G/g) × p(both
 
 ## Exercise 65
 The following pedigree was obtained for a rare kidney disease.
+
 ![](<../Skærmbillede 2026-12-10 kl. 16.21.55.png>)
 
 a.	Deduce the inheritance of this condition, stating your reasons.
@@ -227,6 +219,7 @@ c.	If the first child does have cystic fibrosis, then the woman is a carrier of 
 
 ### Part 1
 The accompanying pedigree is for a rare but relatively mild hereditary disorder of the skin.
+
 ![](<../Skærmbillede 2026-12-10 kl. 16.25.41.png>)
 
 a.	How is the disorder inherited? State reasons for your answer.
@@ -507,6 +500,7 @@ b.	p(taster for first two children) = p(taster for first child) × p(taster for 
 Four human pedigrees are shown in the accompanying illustration. The black symbols represent an abnormal phenotype inherited in a simple Mendelian manner
 
 ![](<../Skærmbillede 2026-12-10 kl. 16.30.32.png>)
+
 a.	For each pedigree, state whether the abnormal condition is dominant or recessive. Try to state the logic behind your answer.
 
 ::: {.callout-solution}
@@ -526,10 +520,18 @@ Pedigree 4: The best answer is autosomal recessive. Two unaffected individuals h
 ## Exercise 64
 Consider the accompanying pedigree for a rare human muscle disease.
 
+![](<../Skærmbillede 2026-12-15 kl. 14.37.33.png>)
+
+
 a.	What unusual feature distinguishes this pedigree from those studied earlier in this chapter?
 b.	Where do you think the mutant DNA responsible for this phenotype resides in the cell?
 
+::: {.callout-solution}
+Answer:
 
+a.	The pedigree clearly shows maternal inheritance.
+b.	Most likely, the mutant DNA is mitochondrial.
+:::
 
 
 <!-- #cell -->
@@ -652,9 +654,10 @@ diseased.
 
 <!-- #cell -->
 
-## Exstra Exercise
+## Extra Exercise
 
 When twin pairs are examined to determine how frequently a disease that occurs in one twin also occurs in the other twin, the concordance rate of the disease can be determined. By comparing the concordance rate in several monozygotic (identical) twin pairs with that in several dizygotic (fraternal) twin pairs, it is possible to estimate the relative contributions of genetic and environmental factors to the disease. In the table below, the concordance rates for monozygotic (MZ) and dizygotic (DZ) twin pairs are given as percentages.
+
 
 | Disease | MZ (%) | DZ (%) |
 |---|---:|---:|
@@ -664,6 +667,7 @@ When twin pairs are examined to determine how frequently a disease that occurs i
 | Disease D | 100 | 50 |
 | Disease E | 100 | 25 |
 | Disease F | 47 | 12 |
+
 
 a. Which of the diseases A–F has a concordance rate that suggests:
     1) a multifactorial disease.

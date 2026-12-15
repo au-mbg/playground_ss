@@ -18,6 +18,8 @@ from .interactive_gen_recom import (
 )
 from .biochemical_pathway import biochemical_pathway_widget
 from .seq_cover import sequencing_coverage_widget
+from .monte_carlo import simulate_two_children_inheritance_mc, simulate_one_child_inheritance_mc, one_child_convergence, make_colors
+from .trait_stim import generate_mendelian_quantitative_comparison
 
 
 def __getattr__(name):
