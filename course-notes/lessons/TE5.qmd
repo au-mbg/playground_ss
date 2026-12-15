@@ -25,8 +25,8 @@ crossing_over_widget()
 ```
 
 ## Exercise 18
-The A locus and the D locus are so tightly linked that no recombination is ever observed
-between them. If Ad/Ad is crossed with aD/aD and the F1 is intercrossed, what phenotypes
+The *A* locus and the *D* locus are so tightly linked that no recombination is ever observed
+between them. If *Ad/Ad* is crossed with *aD/aD* and the F1 is intercrossed, what phenotypes
 will be seen in the F2, and in what proportions?
 
 
@@ -40,26 +40,31 @@ F2 1/4 AAdd phenotype: Ad
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 19
-The R and S loci are 35 m.u. apart. If a plant of genotype
+a. The R and S loci are 35 m.u. apart. If a plant of genotype
+
 !()['course-notes/Skærmbillede 2026-12-08 kl. 15.10.11.png']
+
 is selfed, what progeny phenotypes will be seen, and in what proportions?
 
-We will now extend this principle to three linked genes. The interactive illustration below shows a testcross between a triple heterozygous mouse (ABC/abc) and a homozygous recessive mouse (abc/abc).
+
+A mouse has three linked genes, A, B, and C. The widget below investigates a cross between a triple heterozygous mouse (ABC/abc) and a homozygous recessive mouse (abc/abc). The widget allows you to set the genetic distances between the genes and observe the resulting offspring distribution.
 
 ```{python}
 display(mouse_recombination_widget())
 ```
 
-a. Set both genetic distances to 0 cM. Explain the resulting offspring distribution.
+b. Set both genetic distances to 0 cM. Explain the resulting offspring distribution.
 
-b. Increase the distance between A and B while keeping the distance between B and C at 0 cM. Which new offspring phenotypes appear? Explain how they arise.
+c. Increase the distance between A and B while keeping the distance between B and C at 0 cM. Which new offspring phenotypes appear? Explain how they arise.
 
-c. Now increase the distance between B and C. Explain how the additional offspring phenotypes arise.
+d. Now increase the distance between B and C. Explain how the additional offspring phenotypes arise.
 
-d. Investigate how increasing the genetic distances affects the relative frequencies of parental, single-recombinant and double-recombinant offspring.
+e. Investigate how increasing the genetic distances affects the relative frequencies of parental, single-recombinant and double-recombinant offspring.
 
-e. Can genes located on the same chromosome produce an offspring distribution resembling that expected from independently assorting genes? Use the illustration to support your explanation.
+f. Can genes located on the same chromosome produce an offspring distribution resembling that expected from independently assorting genes? Use the illustration to support your explanation.
 
 
 ::: {.callout-solution}
@@ -87,6 +92,8 @@ r S 0.1138 + 0.0306 = 0.1444
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 20
 The cross E/E · F/F x e/e · f/f is made, and the F1 is then backcrossed with the recessive
 parent. The progeny genotypes are inferred from the phenotypes. The progeny genotypes,
@@ -109,6 +116,8 @@ RF = 100% x 1/3 = 33.3%
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 22
 A female animal with genotype A/a · B/b is crossed with a double-recessive male (a/a · b/b).
 Their progeny include 442 A/a · B/b, 458 a/a · b/b, 46 A/a · b/b, and 54 a/a · B/b. Explain
@@ -127,6 +136,8 @@ RF = 100% x (46 + 54)/1000 = 10%
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 23
 
 If A/A · B/B is crossed with a/a · b/b and the F1 is testcrossed, what percentage of the
@@ -136,6 +147,7 @@ testcross progeny will be a/a · B/b if the two genes are (a) unlinked; (b) comp
 
 ::: {.callout-solution}
 Answer: The cross is A/A · B/B x a/a · a/a. The F1 would be A/a · B/b.
+
 a. If the genes are unlinked, all four progeny classes from the testcross (including a/a ;
 B/b) would equal 25 percent.
 b. With completely linked genes, the F1 would produce only A B and a b gametes. There
@@ -146,8 +158,10 @@ d. 12 percent (see logic of part c).
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 24
-In a haploid organism, the C and D loci are 8 m.u. apart. From a cross C d  c D, give the
+In a haploid organism, the C and D loci are 8 m.u. apart. From a cross C d x c D, give the
 proportion of each of the following progeny classes: **(a)** *C D;* **(b)** *c d;* **(c)** *C d;* **(d)** all recombinants.
 
 ::: {.callout-solution}
@@ -163,6 +177,8 @@ d. 8%
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 26
 
 A three-point testcross was made in corn. The results and a recombination analysis are
@@ -171,11 +187,12 @@ shown in the display below, which is typical of three-point testcrosses (p = pur
 Study the display, and answer parts a through c.
 
 P           +/+ · +/+ · +/+   x   p/p · v/v · b/b
+
 Gametes     + · + · +               p · v · b
 
 a. Determine which genes are linked.
 b. Draw a map that shows distances in map units.
-c. Calculate interference, if appropriate
+c. Calculate interference, if appropriate.
 
 !()['course-notes/Skærmbillede 2026-12-08 kl. 15.27.12.png']
 
@@ -191,6 +208,8 @@ c. Calculate interference, if appropriate
 
    :::
 
+<!-- #cell -->
+
 2. Why do all the +’s look the same, even for different genes? Why does this not cause
    confusion?
 
@@ -204,6 +223,8 @@ c. Calculate interference, if appropriate
 
    :::
 
+<!-- #cell -->
+
 3. How can a phenotype be purple and brown, for example, at the same time?
 
    ::: {.callout-solution}
@@ -212,12 +233,16 @@ c. Calculate interference, if appropriate
 
    :::
 
+<!-- #cell -->
+
 4. Is it significant that the genes are written in the order p-v-b in the problem?
 
    ::: {.callout-solution}
    Answer: There is no significance associated with the original sequence of the data.
 
    :::
+
+<!-- #cell -->
 
 5. What is a tester, and why is it used in this analysis?
 
@@ -227,6 +252,8 @@ c. Calculate interference, if appropriate
    progeny.
 
    :::
+
+<!-- #cell -->
 
 6. What does the column marked “Progeny phenotypes” represent? In class 1, for example,
    state exactly what “gre sen pla” means.
@@ -239,6 +266,8 @@ c. Calculate interference, if appropriate
 
    :::
 
+<!-- #cell -->
+
 7. What does the line marked “Gametes” represent, and how is it different from the column
    marked “F1 gametes”? In what way is comparison of these two types of gametes relevant to
    recombination?
@@ -250,12 +279,16 @@ c. Calculate interference, if appropriate
 
    :::
 
+<!-- #cell -->
+
 8. Which meiosis is the main focus of study? Label it on your drawing.
 
    ::: {.callout-solution}
    Answer: The main focus is meiosis occurring in the F1 plant.
 
    :::
+
+<!-- #cell -->
 
 9. Why are the gametes from the tester not shown?
 
@@ -264,6 +297,8 @@ c. Calculate interference, if appropriate
    obvious; they contribute nothing to the phenotypic differences seen in the progeny.
 
    :::
+
+<!-- #cell -->
 
 10. Why are there only eight phenotypic classes? Are there any classes missing?
 
@@ -275,6 +310,8 @@ c. Calculate interference, if appropriate
 
     :::
 
+<!-- #cell -->
+
 11. What classes (and in what proportions) would be expected if all the genes were on separate
     chromosomes?
 
@@ -284,6 +321,8 @@ c. Calculate interference, if appropriate
 
     :::
 
+<!-- #cell -->
+
 12. To what do the four pairs of class sizes (very big, two intermediates, very small)
     correspond?
 
@@ -292,6 +331,8 @@ c. Calculate interference, if appropriate
     crossovers (intermediate), and double crossovers (smallest).
 
     :::
+
+<!-- #cell -->
 
 13. What can you tell about gene order simply by inspecting the phenotypic classes and their
     frequencies?
@@ -304,6 +345,8 @@ c. Calculate interference, if appropriate
 
     :::
 
+<!-- #cell -->
+
 14. What will be the expected phenotypic class distribution if only two genes are linked?
 
     ::: {.callout-solution}
@@ -312,6 +355,8 @@ c. Calculate interference, if appropriate
     classes will have equal numbers of C and c.
 
     :::
+
+<!-- #cell -->
 
 15. What does the word point refer to in a three-point testcross? Does this word usage imply
     linkage? What would a four-point testcross be like?
@@ -323,6 +368,8 @@ c. Calculate interference, if appropriate
 
     :::
 
+<!-- #cell -->
+
 16. What is the definition of recombinant, and how is it applied here?
 
     ::: {.callout-solution}
@@ -333,6 +380,8 @@ c. Calculate interference, if appropriate
 
     :::
 
+<!-- #cell -->
+
 17. What do the “Recombinant for” columns mean?
 
     ::: {.callout-solution}
@@ -340,6 +389,8 @@ c. Calculate interference, if appropriate
     exhibit recombination between those gene pairs.
 
     :::
+
+<!-- #cell -->
 
 18. Why are there only three “Recombinant for” columns?
 
@@ -349,6 +400,8 @@ c. Calculate interference, if appropriate
 
     :::
 
+<!-- #cell -->
+
 19. What do the R’s mean, and how are they determined?
 
     ::: {.callout-solution}
@@ -357,7 +410,7 @@ c. Calculate interference, if appropriate
 
     :::
 
-<!-- -->
+<!-- #cell -->
 
 21. What is the diagnostic test for linkage?
 
@@ -367,6 +420,8 @@ c. Calculate interference, if appropriate
 
     :::
 
+<!-- #cell -->
+
 22. What is a map unit? Is it the same as a centimorgan?
 
     ::: {.callout-solution}
@@ -374,6 +429,8 @@ c. Calculate interference, if appropriate
     same as a centimorgan.
 
     :::
+
+<!-- #cell -->
 
 23. In a three-point testcross such as this one, why are the F1 and the tester not considered to be
     parental in calculating recombination? (They are parents in one sense.)
@@ -384,6 +441,8 @@ c. Calculate interference, if appropriate
     relevant parents for this analysis are the parents that produced the F1.
 
     :::
+
+<!-- #cell -->
 
 24. What is the formula for interference? How are the “expected” frequencies calculated in the
     coefficient-of-coincidence formula?
@@ -396,12 +455,16 @@ c. Calculate interference, if appropriate
 
     :::
 
+<!-- #cell -->
+
 25. Why does part c of the problem say “if appropriate”?
 
     ::: {.callout-solution}
     Answer: If the three genes are not all linked, then interference cannot be calculated.
 
     :::
+
+<!-- #cell -->
 
 26. How much work is it to obtain such a large progeny size in corn? Which of the three genes
     would take the most work to score? Approximately how many progeny are represented by
@@ -416,6 +479,8 @@ c. Calculate interference, if appropriate
 
     :::
 
+<!-- #cell -->
+
 ::: {.callout-solution}
 Answer:
 a. The three genes are linked.
@@ -423,6 +488,8 @@ b. Comparing the parentals (most frequent) with the double recombinants (least f
 !()['course-notes/Skærmbillede 2026-12-08 kl. 15.37.33.png']
 
 :::
+
+<!-- #cell -->
 
 ## Exercise 44
 A rice breeder obtained a triple heterozygote carrying the three recessive alleles for albino
@@ -474,6 +541,8 @@ b. The most common classes of progeny (the parentals) tell you the original geno
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 50
 The fungal cross + · + x c · m was made, and nonlinear (unordered) tetrads were collected.
 The results were
@@ -491,7 +560,7 @@ b. Use the Haldane mapping function to convert the RF value into a “corrected�
 
 ::: {.callout-solution}
 
-Answer: Since the cross is + +  c m, the first class of tetrad is PD, the second class is T,
+Answer: Since the cross is + + x c m, the first class of tetrad is PD, the second class is T,
 and the third class is NPD. That PD > NPD tells you the genes are linked.
 a. RF = (½T + NPD) 100% = (0.205 + 0.03) 100% = 23.5%
 b. The formula for the Haldane mapping function is 
@@ -502,6 +571,8 @@ $$
 which gives a corrected map distance of 31.74%.
 
 :::
+
+<!-- #cell -->
 
 ## Exercise 51
 In mice, the following alleles were used in a cross:

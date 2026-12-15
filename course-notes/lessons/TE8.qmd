@@ -72,6 +72,8 @@ E. Repetitive DNA contains identical or highly similar sequences at multiple loc
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 24
 Two particular contigs are suspected to be adjacent, possibly separated by repetitive DNA.
 In an attempt to link them, end sequences are used as primers to try to bridge the gap. Is
@@ -82,6 +84,8 @@ Answer: Yes. If the gap is short, PCR fragments can be generated from primers ba
 the ends of your contigs, and these fragments can be directly sequenced without a cloning
 step. The process does not work if the gap is too long. 
 :::
+
+<!-- #cell -->
 
 ## Exercise 28
 In a two-hybrid test, a certain gene A gave positive results with two clones, M and N.
@@ -96,6 +100,8 @@ with proteins encoded by clones S and Q. For example:
 
 !()[(../Skærmbillede%202026-12-14%20kl.%2012.35.05.png)]
 :::
+
+<!-- #cell -->
 
 ## Exercise 40
 You have the following sequence reads from a genomic clone of the Homo sapiens
@@ -148,6 +154,8 @@ c. Using the nucleotide sequence of the contig and performing BLASTn or the poss
 the translation product above listed first match perfectly with a region of exon 19 of the
 human CFTR gene
 :::
+
+<!-- #cell -->
 
 ## Exercise 42
 Some exons in the human genome are quite small (less than 75 bp long). Identification of such “microexons” is difficult because these distances are too short to reliably use ORF identification or codon bias to determine if small genomic sequences are truly part of an mRNA and a polypeptide. What techniques of “gene finding” can be used to try to assess if

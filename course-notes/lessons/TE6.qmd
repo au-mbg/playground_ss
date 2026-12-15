@@ -13,7 +13,10 @@ execute:
 
 
 ```{python}
-from playground.utils import visualize_crossovers_vs_recombinants
+from playground.utils import (
+    visualize_rf_vs_map_distance,
+    visualize_crossovers_vs_recombinants,
+    analyze_three_point_cross_correct,)
 from ipywidgets import interact, FloatSlider
 ```
 
@@ -56,6 +59,8 @@ as RF approaches 0.5, the term \(1-2RF\) approaches zero. Since the natural loga
 This reflects the fact that genetic distance can continue to increase even though the observed recombination fraction cannot exceed 50%. Consequently, RF becomes increasingly unreliable for estimating large genetic distances.
 
 :::
+
+<!-- #cell -->
 
 ### Part 2 - Crossovers vs Recombinants
 What is this?
@@ -147,6 +152,8 @@ d. How would you calculate the map distance between genes 1 and 2 from the proge
 a. In a dobbelt crossover both the first and the last gene has crossed over leaving the middle gene as the only changed gene compared to the parental.
 The parental classes are \(ABC\) and \(abc\), whereas the double crossover classes are \(ABc\) and \(abC\).
 
+<!-- #cell -->
+
 Comparing the parental and DCO classes:
 - \(ABC \rightarrow ABc\)
 - \(abc \rightarrow abC\)
@@ -169,6 +176,8 @@ $$
 Double crossovers must be included because they also involve recombination between genes 1 and 2.
 
 :::
+
+<!-- #cell -->
 
 ## Exercise 31
 
@@ -268,6 +277,8 @@ The result is statistically significant. The null hypothesis can be rejected.
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 34
 In corn, a triple heterozygote was obtained carrying the mutant alleles s (shrunken kernels), w
 (white aleurone), and y (waxy endosperm), all paired with their normal wild-type alleles. This
@@ -344,6 +355,8 @@ happens
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 38
 The Neurospora cross al-2+ ´ al-2 is made. A linear tetrad analysis reveals that the second-
 division segregation frequency is 8 percent.
@@ -357,6 +370,8 @@ b. The 8 percent value can be used to calculate the distance between the gene an
 centromere. That distance is ½ the percentage of second-division segregation, or 4 m.u
 
 :::
+
+<!-- #cell -->
 
 ## Exercise 41
 
@@ -386,6 +401,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
    :::
 
+<!-- #cell -->
+
 2. How many ascospores are in the ascus of Neurospora? Does your answer match the number
    presented in this problem? Explain any discrepancy.
 
@@ -394,6 +411,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
    presented in the data.
 
    :::
+
+<!-- #cell -->
 
 3. What is mating type in fungi? How do you think it is determined experimentally?
 
@@ -404,6 +423,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
    :::
 
+<!-- #cell -->
+
 4. Do the symbols A and a have anything to do with dominance and recessiveness?
 
    ::: {.callout-solution}
@@ -411,6 +432,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
    symbolize the mating-type difference.
 
    :::
+
+<!-- #cell -->
 
 5. What does the symbol arg-1 mean? How would you test for this genotype?
 
@@ -421,6 +444,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
    :::
 
+<!-- #cell -->
+
 6. How does the arg-1 symbol relate to the symbol +?
 
    ::: {.callout-solution}
@@ -429,12 +454,16 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
    :::
 
+<!-- #cell -->
+
 7. What does the expression wild type mean?
 
    ::: {.callout-solution}
    Answer: Wild type refers to the common form of an organism in its natural population.
 
    :::
+
+<!-- #cell -->
 
 8. What does the word mutant mean?
 
@@ -444,6 +473,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
    :::
 
+<!-- #cell -->
+
 9. Does the biological function of the alleles shown have anything to do with the solution of this
    problem?
 
@@ -452,6 +483,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
    problem.
 
    :::
+
+<!-- #cell -->
 
 10. What does the expression linear octad analysis mean?
 
@@ -468,6 +501,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
     :::
 
+<!-- #cell -->
+
 11. In general, what more can be learned from linear tetrad analysis that cannot be learned from
     unordered tetrad analysis?
 
@@ -476,6 +511,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
     which cannot be done with unordered tetrad analysis.
 
     :::
+
+<!-- #cell -->
 
 12. How is a cross made in a fungus such as Neurospora? Explain how to isolate asci and
     individual ascospores. How does the term tetrad relate to the terms ascus and octad?
@@ -490,6 +527,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
     :::
 
+<!-- #cell -->
+
 13. Where does meiosis take place in the Neurospora life cycle? (Show it on a diagram of the life
     cycle.)
 
@@ -499,6 +538,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
     :::
 
+<!-- #cell -->
+
 14. What does Problem 41 have to do with meiosis?
 
     ::: {.callout-solution}
@@ -506,12 +547,16 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
     :::
 
+<!-- #cell -->
+
 15. Can you write out the genotypes of the two parental strains?
 
     ::: {.callout-solution}
     Answer: The cross is A · arg-1 ´ a · arg-1+.
 
     :::
+
+<!-- #cell -->
 
 16. Why are only four genotypes shown in each class?
 
@@ -522,6 +567,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
     spores. (It is easier..)
 
     :::
+
+<!-- #cell -->
 
 17. Why are there only seven classes? How many ways have you learned for classifying tetrads
     generally? Which of these classifications can be applied to both linear and unordered tetrads?
@@ -559,6 +606,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
     :::
 
+<!-- #cell -->
+
 18. Do you think there are several different spore orders within each class? Why would these
     different spore orders not change the class?
 
@@ -566,6 +615,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
     Answer: This is exemplified in the answer to part 17 above
 
     :::
+
+<!-- #cell -->
 
 19. Why is the following class not listed?
     a · +
@@ -579,6 +630,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
     :::
 
+<!-- #cell -->
+
 20. What does the expression linkage arrangement mean?
 
     ::: {.callout-solution}
@@ -587,6 +640,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
     :::
 
+<!-- #cell -->
+
 21. What is a genetic interval?
 
     ::: {.callout-solution}
@@ -594,6 +649,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
     map units.
 
     :::
+
+<!-- #cell -->
 
 22. Why does the problem state “centromere or centromeres” and not just “centromere”? What is
     the general method for mapping centromeres in tetrad analysis?
@@ -609,6 +666,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
     :::
 
+<!-- #cell -->
+
 23. What is the total frequency of A · + ascospores? (Did you calculate this frequency by using a
     formula or by inspection? Is this a recombinant genotype? If so, is it the only recombinant
     genotype?)
@@ -621,6 +680,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
 
     :::
 
+<!-- #cell -->
+
 24. The first two classes are the most common and are approximately equal in frequency. What
     does this information tell you? What is their content of parental and recombinant genotypes?
 
@@ -629,6 +690,8 @@ b. Diagram the meiotic divisions that led to class 6. Label clearly.
     Because they occur at equal frequencies, the two genes are not linked! They are independent!
 
     :::
+
+<!-- #cell -->
 
 
 ::: {.callout-solution}
@@ -677,6 +740,8 @@ between each gene and its centromere
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 45
 
 The matrix below shows statistically significant estimates of the percentage of recombination
@@ -713,6 +778,8 @@ Group 3: I_E_D
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 56
 Use the Haldane map function to calculate the corrected map distance in cM for cases where the
 measured RF = 5%, 10%, 20%, 30%, and 40%.
@@ -737,6 +804,8 @@ map distance by use of a mapping function.
 Also see Figure 4-13!
 
 :::
+
+<!-- #cell -->
 
 ## Extra exercise 63
 
@@ -796,3 +865,5 @@ Of these, 1/2 are P a r and 1/2 are p A R. Therefore, the proportion with Vulcan
 an Earth heart and adrenals is 0.0375
 
 :::
+
+<!-- #cell -->

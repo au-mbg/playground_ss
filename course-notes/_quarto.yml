@@ -21,6 +21,7 @@ website:
           - lessons/TE5.qmd
           - lessons/TE6.qmd
           - lessons/TE7.qmd
+          - lessons/TE8.qmd
           - lessons/TE17.qmd
 
 brand: _brand.yml

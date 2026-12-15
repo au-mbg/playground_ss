@@ -6,17 +6,15 @@ execute:
   enabled: false
 ---
 
-{{< include ../../course-utils/tidbits/_install_import.qmd >}}
-
 ```{python}
 #| eval: false
 #| code-fold: true
 
 try:
-    import playground
+    import au_molecular_genetics
     print("Already installed")
 except ImportError:
-    %pip install -q "course-utils[pyodide] @ https://au-mbg.github.io/playground_ss/wheels/course_utils-0.1.1-py3-none-any.whl"
+    %pip install -q "au_molecular_genetics @ git+https://github.com/au-mbg/molecular_genetics.git"
 ```
 
 ```{python}
@@ -34,6 +32,8 @@ p(both normal) + p(both albino)
 	(3/4)(3/4) + (1/4)(1/4) = 9/16 + 1/16 = 10/16 = 5/8
 :::
 
+<!-- #cell -->
+
 ## Exercise 56
 John and Martha are contemplating having children, but John’s brother has galactosemia (an autosomal recessive disease) and Martha’s great-grandmother also had galactosemia. Martha has a sister who has three children, none of whom have galactosemia. What is the probability that John and Martha’s first child will have galactosemia?
 
@@ -43,6 +43,8 @@ John and Martha are contemplating having children, but John’s brother has gala
    ::: {.callout-solution}
    !()['course-notes/Skærmbillede 2026-12-10 kl. 16.13.25.png']
    :::
+
+<!-- #cell -->
 
 2. Can parts of the problem be restated by using Punnett squares?
 
@@ -64,6 +66,8 @@ John and Martha are contemplating having children, but John’s brother has gala
    This information does not fit easily into a Punnett square.
    :::
 
+<!-- #cell -->
+
 ## Exercise 65
 3. Can parts of the problem be restated by using branch diagrams?
 
@@ -71,11 +75,15 @@ John and Martha are contemplating having children, but John’s brother has gala
    Answer: While the above information could be put into a branch diagram, it does not easily fit into one and overcomplicates the problem, just as a Punnett square would
    :::
 
+<!-- #cell -->
+
 4. In the pedigree, identify a mating that illustrates Mendel’s first law.
 
    ::: {.callout-solution}
    Answer: The marriage between John’s parents illustrates Mendel’s first law, a simple monohybrid cross showing equal segregation in both parents.
    :::
+
+<!-- #cell -->
 
 5. Define all the scientific terms in the problem, and look up any other terms about which you are uncertain.
 
@@ -85,6 +93,8 @@ John and Martha are contemplating having children, but John’s brother has gala
    Recessive means that it is not expressed in the presence of a specific alternative allele, called dominant. In order for an allele to be expressed, it must be homozygous.
    :::
 
+<!-- #cell -->
+
 
 6. What assumptions need to be made in answering this problem?
 
@@ -92,11 +102,15 @@ John and Martha are contemplating having children, but John’s brother has gala
    Answer: The major assumption is that, if nothing is stated about a person’s phenotype, the person is of normal phenotype. Another assumption that may be of value, but is not actually needed, is that all people marrying into these two families are normal and do not carry the allele for galactosemia.
    :::
 
+<!-- #cell -->
+
 7. Which unmentioned family members must be considered? Why?
 
    ::: {.callout-solution}
    Answer: The people not mentioned in the problem but who must be considered are John’s parents and Martha’s grandparent and parent descended from her affected great-grandmother.
    :::
+
+<!-- #cell -->
 
 8. What statistical rules might be relevant, and in what situations can they be applied? Do such situations exist in this problem?
 
@@ -105,11 +119,15 @@ John and Martha are contemplating having children, but John’s brother has gala
    that the parent passed that allele on to Martha and that Martha will pass that allele on to her child?).
    :::
 
+<!-- #cell -->
+
 9. What are two generalities about autosomal recessive diseases in human populations?
 
    ::: {.callout-solution}
    Answer: Autosomal recessive disorders are assumed to be rare and to occur equally frequently in males and females. They are mostly seen in progeny of crosses of unaffected parents.
    :::
+
+<!-- #cell -->
 
 10. What is the relevance of the rareness of the phenotype under study in pedigree analysis generally, and what can be inferred in this problem?
 
@@ -117,11 +135,15 @@ John and Martha are contemplating having children, but John’s brother has gala
     Answer: Rareness leads to the assumption that people who marry into a family that is being studied do not carry the allele, which was assumed in entry 6.
     :::
 
+<!-- #cell -->
+
 11. In this family, whose genotypes are certain and whose are uncertain?
 
     ::: {.callout-solution}
     Answer: The only certain genotypes in the pedigree are John’s parents, John’s brother, and Martha’s great-grandmother and grandmother. All other individuals have uncertain genotypes.
     :::
+
+<!-- #cell -->
 
 12. In what way is John’s side of the pedigree different from Martha’s side? How does this difference affect your calculations?
 
@@ -129,11 +151,15 @@ John and Martha are contemplating having children, but John’s brother has gala
     Answer: John’s family can be treated simply as a monohybrid cross, with John having a 2/3 probability of being a carrier, while it is unknown whether either of Martha’s parents carry the allele. Therefore, Martha’s chance of being a carrier must be calculated as a series of probabilities.
     :::
 
+<!-- #cell -->
+
 13. Is there any irrelevant information in the problem as stated?
 
     ::: {.callout-solution}
     Answer: The information regarding Martha’s sister and her children turns out to be irrelevant to the problem.
     :::
+
+<!-- #cell -->
 
 14. In what way is solving this kind of problem similar to solving problems that you have already successfully solved? In what way is it different?
 
@@ -141,11 +167,14 @@ John and Martha are contemplating having children, but John’s brother has gala
     Answer: The problem contains a number of assumptions that have not been necessary in problem solving until now.
     :::
 
+<!-- #cell -->
+
 15. Can you make up a short story based on the human dilemma in this problem? 
 
     ::: {.callout-solution}
     Answer: Many scenarios are possible in response to this question
     :::
+<!-- #cell -->
 
 Now try to solve the problem. If you are unable to do so, try to identify the obstacle and write a sentence or two describing your difficulty. Then go back to the expansion questions and see if any of them relate to your difficulty.
 
@@ -155,6 +184,7 @@ Solution to the Problem
 Answer: p(child has galactosemia) = p(John is G/g) × p(Martha is G/g) × p(both parents passed g to the child) = (2/3)(1/4)(1/4) = 2/48 = 1/24
 :::
 
+<!-- #cell -->
 
 ## Exercise 65
 The following pedigree was obtained for a rare kidney disease.
@@ -169,6 +199,8 @@ Answer:
 a.	Autosomal recessive: affected individuals inherited the trait from unaffected parents and a daughter inherited the trait from an unaffected father.
 b.	Both parents must be heterozygous to have a 1/4 chance of having an affected child. Parent 2 is heterozygous, since her father is homozygous for the recessive allele, and parent 1 has a 1/2 chance of being heterozygous, since his father is heterozygous because parent 1’s paternal grandmother was affected. Overall, 1 × 1/2 × 1/4 = 1/8.
 :::
+
+<!-- #cell -->
 
 ## Exercise 69
 A rare recessive allele inherited in a Mendelian manner causes the disease cystic fibrosis. A phenotypically normal man whose father had cystic fibrosis marries a phenotypically normal woman from outside the family, and the couple consider having a child.
@@ -188,6 +220,8 @@ c.	If the first child does have cystic fibrosis, then the woman is a carrier of 
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 62
 
 ### Part 1
@@ -197,13 +231,6 @@ The accompanying pedigree is for a rare but relatively mild hereditary disorder 
 a.	How is the disorder inherited? State reasons for your answer.
 b.	Give genotypes for as many individuals in the pedigree as possible. (Invent your own defined allele symbols.)
 c.	Consider the four unaffected children of parents III-4 and III-5. In all four-child progenies from parents of these genotypes, what proportion is expected to contain all unaffected children?
-
-### Part 2
-
-
-
-
-
 
 
 ::: {.callout-solution}
@@ -216,6 +243,208 @@ III: d/d, D/d, d/d, D/d, d/d, d/d, D/d, d/d
 IV: D/d, d/d, D/d, d/d, d/d, d/d, d/d, D/d, d/d
 c.	The mating is D/d × d/d. The probability of an affected child (D/d) equals 1/2, and the probability of an unaffected child (d/d) equals 1/2. Therefore, the chance of having four unaffected children (since each is an independent event) is 1/2 × 1/2 × 1/2 × 1/2 = 1/16.
 :::
+
+<!-- #cell -->
+
+### Part 2
+
+# 1 Monte Carlo Simulation with 1 child.
+
+After having solved part 1 of problem 62 in chapter 2, reconsider the situation of
+the couple III-4 and III-5. Each time they are expecting a child there
+are two possible outcomes
+
+1.  The child inherits the disease.
+2.  The child doesn’t inherit the disease.
+
+To illustrate this risk to the couple, we can simulate a large number of
+child births by drawing a uniformly random number between 0 and 1 and if
+the number is less than the probability of inheritance counting that as
+the child having inherited the disease.
+
+The cell below makes this simulation by drawing `n_samples` random
+numbers and plotting each value on the left hand side and in the
+right-hand panel counts the number of children that did not and did
+inherit the disease. The probability of inheritance is controlled by the
+`inheritance_probability` input.
+
+```{python}
+## Run this cell! ## 
+amg_si.simulate_one_child_inheritance_mc(n_samples=100, inheritance_probability=0.5)
+```
+
+
+#### Exercise 62-1:
+
+With `n_samples = 100` and `inheritance_probability=0.5` what is the
+expected number of children that have inherited the disease?
+
+Does the simulation repeatedly yield exactly that number? If not, why
+not?
+
+<!-- #cell -->
+
+#### Exercise 62-2:
+
+Set `inheritance_probability` to 0.5 and 0.25 (the risk of a child
+inheriting an autosomal recessive disease if both parents are carriers).
+For each value, run the simulation with `n_samples = 1000`. How does the
+histogram change?
+
+<!-- #cell -->
+
+#### Exercise 62-3:
+
+The cell below makes boxplots the fraction of children that inherit the
+disease as a function of the number of samples. Consider the following
+questions
+
+-   How does the spread of the fraction change as the number of samples
+    increases?
+-   Why do the results vary much more for small numbers of samples than
+    for large ones?
+-   What value do the results appear to approach as the number of
+    samples becomes large?
+-   Why do simulations with `n_samples = 10` sometimes give very high or
+    very low fractions, even though the inheritance probability is 0.5?
+-   Is it “wrong” when a simulation with 10 samples gives a fraction of
+    0.8 or 0.2? Why or why not?
+
+```{python}
+## Run this cell! ## 
+amg_si.one_child_convergence(inheritance_probability=0.5)
+```
+
+
+### Monte Carlo Simulation with 2 children.
+
+Now consider that the couple is planning to have two children. To
+illustrate the risk of both children inheriting the disease, we can
+extend the simulation with one child. The idea is the same, but now we
+have two dimensions - one for each child. A sample is simulated by
+drawing two random numbers $c_1$ and $c_2$, now the possible outcomes
+are
+
+1.  None of the children inherit the disease ($c_1 > p$ and $c_2 > p$).
+2.  Child 1 inherits the disease ($c_1 < p$ and $c_2 > p$).
+3.  Child 2 inherits the disease ($c_1 > p$ and $c_2 < p$).
+4.  Both children inherit the disease ($c_1 < p$ and $c_2 < p$).
+
+The cell below makes such a simulation, on the left the randomly drawn
+segregation values are shown and on the right a histogram of the number
+of samples with neither, one of, or both children inheriting the
+disease.
+
+```{python}
+## Run this cell! ## 
+amg_si.simulate_two_children_inheritance_mc(n_samples=400, inheritance_probability=0.5)
+```
+
+#### Exercise 62-4:
+
+With `inheritance_probability=0.5` the left-hand plot is split into 4
+quadrants of equal area - why is that?
+
+Why is the number of cases where one child inherits the disease higher
+than the the number of cases where none inherit the disease?
+
+What is the area of the quadrant where both children inherit the
+disease? And how does this area relates to the risk of the couple having
+two children with the disease?
+
+<!-- #cell -->
+
+#### Exercise 62-5:
+
+If you set `inheritance_probability=0.25`, what happens to the 4
+quadrants? What happens to the histogram?
+
+<!-- #cell -->
+
+#### Exercise 62-6:
+
+With `inheritance_probability=0.5` and `n_samples=400` what is the
+expected number of cases where both children have inherited the disease?
+
+<!-- #cell -->
+
+## More children
+
+This way of simulating could be extended to any number of children,
+however visualizing it becomes more challenging with three children
+since we would draw three numbers ($c_1$, $c_2$, $c_3$) in a 3D cube,
+which we could plot - but with four children we would draw four numbers
+($c_1$, $c_2$, $c_3$, $c_4$) in a 4D “hypercube” which our senses are
+not particularly equipped to visualize.
+
+<!-- #cell -->
+
+#### Exercise 62-7:
+
+With four children how many possible outcomes are there? It may help to
+think of it as how many unique sequences of length four with `0`
+(healthy child) and `1` (diseased child) are possible (E.g. `0000`,
+`0001`).
+
+### Binomial distribution
+
+Another possibility is to draw directly from a binomial distribution,
+That means that if a disease has a probability $p$ of being inherited,
+the probability of $n$ children inheriting the disease is given by
+
+$$
+P(k) = \binom{N}{k} \, p^{k} \, (1 - p)^{N - k},
+$$
+
+Where $N$ is the total number of children, $k$ is the number of children
+who inherit the disease and $p$ is the probability of inheritance.
+
+The cell below draw samples from a binomial distribution and plots the
+results. You can change the parameters `n_children` ($N$), `n_samples`
+and `inheritance_probability` ($p$).
+
+```{python}
+## Parameters ##
+n_children = 4
+n_samples = 1000
+inheritance_probability = 0.5
+
+## Draw sample ##
+sample = np.random.binomial(n=n_children, p=inheritance_probability, size=n_samples)
+
+## Plotting the results ##
+fig, ax = plt.subplots(figsize=(6, 5))
+
+colors = amg_si.make_colors(n_children)
+
+for n_child in range(0, n_children+1):
+    ax.bar(n_child, (sample==n_child).sum()/n_samples, width=0.9, edgecolor='black', color=colors[n_child], alpha=0.7)
+
+
+ax.set_xticks(range(n_children + 1))
+ax.set_xlabel('Number of children with disease $(k)$')
+ax.set_ylabel('Probability')
+ax.set_title('Distribution of Children Inheriting Disease')
+plt.show()
+```
+
+#### Exercise 62-8:
+
+For `n_children = 4` and `inheritance_probability = 0.5` use the
+simulation to estimate the probability that no children inherit the
+disease and that all four children inherit the disease. Does this agree
+with your expectation? Are these two probabilities the same, why/why
+not?
+
+<!-- #cell -->
+
+#### Exercise 62-9:
+
+Using the same geometric reasoning as in the one and two children cases,
+what is the “hypervolume” of the region where all four children are
+healthy? Hint: Consider your answer to problem 62C.
+
+<!-- #cell -->
 
 ## Exercise 79
 The pedigree below concerns a certain rare disease that is incapacitating but not fatal.
@@ -234,6 +463,8 @@ b.	Generation I:	XA/Y, XA/Xa
 c.	Because it is stated that the trait is rare, the assumption is that no one marrying into the pedigree carries the recessive allele. Therefore, the first couple has no chance of an affected child because the son received a Y chromosome from his father. The second couple has a 50 percent chance of having affected sons and no chance of having affected daughters. The third couple has no chance of having an affected child, but all their daughters will be carriers
 :::
 
+<!-- #cell -->
+
 ## Exercise 72
 An X-linked dominant allele causes hypophosphatemia in humans. A man with hypophosphatemia marries a normal woman. What proportion of their sons will have hypophosphatemia?
 
@@ -241,6 +472,7 @@ An X-linked dominant allele causes hypophosphatemia in humans. A man with hypoph
 Answer: Let H = hypophosphatemia and h = normal. The cross is H/Y × h/h, yielding H/h (females) and h/Y (males). The answer is 0 percent because sons always inherit an X chromosome from their mothers and a Y chromosome from their fathers.
 :::
 
+<!-- #cell -->
 
 ## Exercise 55
 a. The ability to taste the chemical phenylthiocarbamide is an autosomal dominant phenotype, and the inability to taste it is recessive. If a taster woman with a nontaster father marries a taster man who had a nontaster daughter in a previous marriage, what is the probability that their first child will be:
@@ -263,83 +495,7 @@ b.	p(taster for first two children) = p(taster for first child) × p(taster for 
 
 :::
 
-## 1 Exploring variation from mother to oocytes.
-
-![](https://raw.githubusercontent.com/au-mbg/molecular_genetics/refs/heads/master/quarto/lessons/media/genetic_drift.jpg)
-
-The transmission of heteroplasmic mitochondrial DNA (mtDNA) from mother
-to offspring is complicated by the genetic bottleneck during
-development. This bottleneck occurs owing to a profound dilution of
-mtDNA during the formation of the primordial germ cell (PGC), followed
-potentially by selective replication of mtDNA genomes. This can lead to
-profoundly different levels of heteroplasmy in different mature oocytes
-of women and is an important consideration when counselling mothers with
-heteroplasmy for pathogenic mtDNA about the risks of having offspring
-with mitochondrial diseases. The simulation below explores this.
-
-The simulation has two parameters:
-
--   `maternal_heteroplasmy`: This is the fraction of pathogenic mtDNA in
-    the mother’s PGC.
--   `n_samples`: The number of oocytes sampled, the default of `10000`
-    corresponds to more oocytes than a single woman produces whereas a
-    number like 500 could be considered a snapshot from a single woman.
-
-You may notice that the `sample_oocyte`-function can take an additional
-parameter `N`, `N` is an effective bottleneck size: the number of mtDNA
-genomes that effectively found the oocyte population - in humans that
-number is roughly 30.
-
-```{python}
-def sample_oocyte(maternal_heteroplasmy, n_samples=1, N=30):
-    oocyte_sample = np.random.binomial(n=N, p=maternal_heteroplasmy, size=n_samples)
-    p_oocyte = oocyte_sample / N
-    return oocyte_sample, p_oocyte
-
-
-## Parameters
-maternal_heteroplasmy = 0.3 # Maternal heteroplasmy.
-n_samples = 10000 # Number of oocytes sampled.
-
-## Sampling
-sample, p_ooc = sample_oocyte(maternal_heteroplasmy, n_samples)
-
-## Plot 
-fig, ax = plt.subplots()
-N = 30
-bins = np.linspace(-0.5/N, 1 + 0.5/N, N + 2)
-ax.hist(p_ooc, bins=bins, edgecolor='black')
-ax.set_xlabel('Oocyte pathogenic mtDNA fraction')
-ax.set_ylabel('Count')
-plt.show()
-```
-
-#### Exercise 1
-
-The number of oocytes produced by a woman during her lifespan is roughly
-500. Run the simulation multiple times with `n_samples = 500` and
-consider the variation in oocyte outcomes for mothers with the same
-`maternal_heteroplasmy`. Does the *true* distribution change, or just
-our estimate of it?
-
-If women produced fewer oocytes, say 100, what changes about what you
-observe from one woman if she produces 100 oocytes instead of 500?
-
-#### Exercise 2
-
-Vary `maternal_heteroplasmy` through `0.1`, `0.3` and `0.6`. How does
-the center of the distribution change? Does the width of the
-distribution change significantly?
-
-#### Exercise 3
-
-Two women have the same average pathogenic mtDNA fraction. One gives
-birth to a set of children with very different outcomes, the other is
-giving birth to a set of children with similar outcomes. Explain how
-that can happen?
-
-
-
+<!-- #cell -->
 
 ## Exercise 63
 
@@ -359,19 +515,35 @@ Pedigree 3: The best answer is dominant, for many of the reasons stated for pedi
 Pedigree 4: The best answer is autosomal recessive. Two unaffected individuals had affected progeny. X-linked recessive is not possible because to get an affected female in a right-hand cross would need a heterozygous mother and an affected father.
 :::
 
+<!-- #cell -->
+
 ## Exercise 64
 Consider the accompanying pedigree for a rare human muscle disease.
 
 a.	What unusual feature distinguishes this pedigree from those studied earlier in this chapter?
 b.	Where do you think the mutant DNA responsible for this phenotype resides in the cell?
 
+<!-- #cell -->
+
 
 ## Exercise 68
-The pedigree below shows the recurrence of a rare neurological disease (large black symbols) and spontaneous fetal abortion (small black symbols) in one family. (A slash means that the individual is deceased.) Provide an explanation for this pedigree in regard to the cytoplasmic segregation of defective mitochondria.
+### Part 1
+
+The pedigree below shows the recurrence of a rare neurological disease (large black symbols) and spontaneous fetal abortion (small black symbols) in one family. (A slash means that the individual is deceased.) 
+Provide an explanation for this pedigree in regard to the cytoplasmic segregation of defective mitochondria.
 
 !()['course-notes/Skærmbillede 2026-12-10 kl. 16.34.32.png']
 
-## 2 Disease model
+::: {.callout-solution}
+Answer: 
+Recall that each cell has many mitochondria, each with numerous genomes. Also, recall that cytoplasmic segregation is routinely found in mitochondrial mixtures within the same cell.
+
+The cells of the ovarian tissue of the original mother must have contained a mixture of normal and aberrant mitochondria. During egg cell production, cytoplasmic segregation must have occurred so that some eggs (by chance, those producing sons) contained a large proportion of abnormal mitochondria resulting in disease and death. The two daughters by chance inherited lower proportions of lethal mitochondria. Although these women were unaffected, cytoplasmic segregation resulted in some of their eggs receiving toxic doses and some not.
+:::
+
+<!-- #cell -->
+
+## part 2 - Disease model
 
 A simple model of the risk of disease development in a child, based on
 the fraction of pathogenic mtDNA in the oocyte is a threshold model.
@@ -453,28 +625,23 @@ child_state = threshold_model(p_ooc, t1, t2)
 model_plot(p_ooc, child_state, t1, t2, bins, n_samples)
 ```
 
-### Exercise 4
+### Exercise 68-1
 
 With `maternal_heteroplasmy = 0.2`, `t1 = 0.3` and `t2 = 0.4`, the
 mother’s fraction of pathogenic mtDNA (`maternal_heteroplasmy`) is below
 the disease threshold (the mother is healthy). Why do mildly or severely
 affected children still appear in the simulation?
 
-#### Exercise 5
+<!-- #cell -->
+
+#### Exercise 68-2
 
 Based on the simulations can you explain how a disease caused by
 pathogenic mtDNA might skip a generation? That is for example a woman
 that has several healthy children but some of her grandchildren are
 diseased.
 
-
-
-::: {.callout-solution}
-Answer: 
-Recall that each cell has many mitochondria, each with numerous genomes. Also, recall that cytoplasmic segregation is routinely found in mitochondrial mixtures within the same cell.
-
-The cells of the ovarian tissue of the original mother must have contained a mixture of normal and aberrant mitochondria. During egg cell production, cytoplasmic segregation must have occurred so that some eggs (by chance, those producing sons) contained a large proportion of abnormal mitochondria resulting in disease and death. The two daughters by chance inherited lower proportions of lethal mitochondria. Although these women were unaffected, cytoplasmic segregation resulted in some of their eggs receiving toxic doses and some not.
-:::
+<!-- #cell -->
 
 ## Exstra Exercise
 

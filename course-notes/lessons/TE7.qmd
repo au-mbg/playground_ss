@@ -10,7 +10,6 @@ execute:
 
 
 ```{python}
-from playground.utils import mutant_growth_widget
 from playground.utils import biochemical_pathway_widget
 ```
 
@@ -18,9 +17,10 @@ from playground.utils import biochemical_pathway_widget
 You have isolated several mutants, all of which require compound G for growth. The compounds (A to
 E) in the biosynthetic pathway to G are known, but their order in the pathway is not known.
 Use the widget below to test if the cells can grow in media added compound X.
-In the table with the reesults, a plus sign indicates growth and a minus sign indicates no growth. 
+In the table with the results, a plus sign indicates growth and a minus sign indicates no growth. 
 
 ```{python}
+from playground.utils import mutant_growth_widget
 mutant_growth_widget()
 ```
 
@@ -56,6 +56,7 @@ five necessary enzymes is present in the cell
 
 :::
 
+<!-- #cell -->
 
 ## Exercise 24
 
@@ -66,7 +67,7 @@ petals when homozygous (m1/m1). Mutation 2 (m2) gives red petals when homozygous
 already described the following pathway:
 !()['course-notes/Skærmbillede 2026-12-10 kl. 11.35.18.png']
 
-Which mutant would you expect to be deficient in enzyme A activity?
+a. Which mutant would you expect to be deficient in enzyme A activity?
 b. A plant has the genotype M1/m1 ; M2/m2. What would you expect its phenotype to be?
 c. If the plant in part b is selfed, what colors of progeny would you expect and in what proportions?
 d. Why are these mutants recessive
@@ -91,6 +92,8 @@ normal levels of pigment.
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 25
 In sweet peas, the synthesis of purple anthocyanin pigment in the petals is controlled by
 two genes, B and D. The pathway is
@@ -102,7 +105,7 @@ $$
 \text{Anthocyanin (purple)}
 $$
 
-What color petals would you expect in a pure-breeding plant unable to catalyze the first
+a. What color petals would you expect in a pure-breeding plant unable to catalyze the first
 reaction?
 b. What color petals would you expect in a pure-breeding plant unable to catalyze the
 second reaction?
@@ -111,6 +114,7 @@ d. What ratio of purple:blue:white plants would you expect in the F2?
 
 ::: {.callout-solution}
 Answer:
+
 a. If enzyme B is missing, a white intermediate will accumulate and the petals will be
 white.
 b. If enzyme D is missing, a blue intermediate will accumulate and the petals will be blue.
@@ -127,6 +131,7 @@ The ratio of purple:blue:white would be 9:3:4
 
 :::
 
+<!-- #cell -->
 
 ## Exercise 27
 Most of the feathers of erminette fowl are light colored, with an occasional black one,
@@ -160,6 +165,7 @@ in the progeny of both crosses
 
 :::
 
+<!-- #cell -->
 
 ## Exercise 33
 On a fox ranch in Wisconsin, a mutation arose that gave a “platinum” coat color. The
@@ -182,6 +188,8 @@ homozygous
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 47
 
 Two albinos marry and have four normal children. How is this possible?
@@ -197,6 +205,8 @@ and they would have a pigmented phenotype because of complementation.
 
 :::
 
+<!-- #cell -->
+
 ## Exercise 87
 In the nematode *C. elegans*, some worms have blistered cuticles due to a recessive
 mutation in one of the *bli* genes. Someone studying a suppressor mutation that suppressed
@@ -207,8 +217,8 @@ wild type.
 a. How would they determine whether this recessive suppressor mutation would suppress mutations in *bli-4*? In other words, what is the genotype of the worms required to answer the question?
 b. What cross(es) would they carry out to make these worms?
 c. What results would they expect in the F2 if
-(1) it did act as a suppressor of *bli-4*?
-(2) it did not act as a suppressor of *bli-4*?
+    (1) it did act as a suppressor of *bli-4*?
+    (2) it did not act as a suppressor of *bli-4*?
 
 ::: {.callout-solution}
 Answer:
@@ -226,6 +236,7 @@ expected.
 
 :::
 
+<!-- #cell -->
 
 ## Extra exercise 43
 
@@ -247,7 +258,7 @@ b. A cross between a certain blue F2 plant and a certain white F2 plant gave pro
 which 3/8 were blue, 1/8 were pink, and 1/2 were white. What must the genotypes of
 these two F2 plants have been
 
-
+<!-- #cell -->
 
 ### Unpacking Problem 43
 1. What is the character being studied?
@@ -257,12 +268,16 @@ these two F2 plants have been
 
    :::
 
+   <!-- #cell -->
+
 2. What is the wild-type phenotype?
 
    ::: {.callout-solution}
    Answer: The wild-type phenotype is blue.
 
    :::
+
+<!-- #cell -->
 
 3. What is a variant?
 
@@ -271,12 +286,16 @@ these two F2 plants have been
 
    :::
 
+<!-- #cell -->
+
 4. What are the variants in this problem?
 
    ::: {.callout-solution}
    Answer: There are two variants: pink and white.
 
    :::
+
+<!-- #cell -->
 
 5. What does “in nature” mean?
 
@@ -285,6 +304,8 @@ these two F2 plants have been
    were found growing in wild populations (e.g., fields).
 
    :::
+<!-- #cell -->
+
 
 6. In what way would the variants have been found in nature? (Describe the scene.)
 
@@ -294,6 +315,8 @@ these two F2 plants have been
 
    :::
 
+<!-- #cell -->
+
 7. At which stages in the experiments would seeds be used?
 
    ::: {.callout-solution}
@@ -301,16 +324,20 @@ these two F2 plants have been
 
    :::
 
-8. Would the way of writing a cross “blue  white,” for example, mean the same as “white 
+<!-- #cell -->
+
+8. Would the way of writing a cross “blue x white,” for example, mean the same as “white x
    blue”? Would you expect similar results? Why or why not?
 
    ::: {.callout-solution}
    Answer: Given that no sex linkage appears to exist (sex is not specified in parents or
-   offspring), blue  white means the same as white  blue. Sometimes geneticists use the
+   offspring), blue x white means the same as white x blue. Sometimes geneticists use the
    convention of writing the female parent first. Similar results would be expected because the
    trait being studied appears to be autosomal.
 
    :::
+
+<!-- #cell -->
 
 9. In what way do the first two rows in the table differ from the third row?
 
@@ -321,12 +348,16 @@ these two F2 plants have been
 
    :::
 
+<!-- #cell -->
+
 10. Which phenotypes are dominant?
 
     ::: {.callout-solution}
     Answer: Blue is dominant to both white and pink.
 
     :::
+
+<!-- #cell -->
 
 11. What is complementation?
 
@@ -335,6 +366,8 @@ these two F2 plants have been
     genotypes that are mutant in different genes.
 
     :::
+
+<!-- #cell -->
 
 12. Where does the blueness come from in the progeny of the pink x white cross?
 
@@ -346,6 +379,8 @@ these two F2 plants have been
 
     :::
 
+<!-- #cell -->
+
 13. What genetic phenomenon does the production of a blue F1 from pink and white parents
     represent?
 
@@ -354,12 +389,16 @@ these two F2 plants have been
 
     :::
 
+<!-- #cell -->
+
 14. List any ratios that you can see.
 
     ::: {.callout-solution}
     Answer: The following ratios are observed: 3:1, 9:4:3.
 
     :::
+
+<!-- #cell -->
 
 15. Are there any monohybrid ratios?
 
@@ -368,12 +407,16 @@ these two F2 plants have been
 
     :::
 
+<!-- #cell -->
+
 16. Are there any dihybrid ratios?
 
     ::: {.callout-solution}
     Answer: There is a modified 9:3:3:1 ratio in the third cross.
 
     :::
+
+<!-- #cell -->
 
 17. What does observing monohybrid and dihybrid ratios tell you?
 
@@ -383,6 +426,8 @@ these two F2 plants have been
 
     :::
 
+<!-- #cell -->
+
 18. List four modified Mendelian ratios that you can think of.
 
     ::: {.callout-solution}
@@ -390,12 +435,16 @@ these two F2 plants have been
 
     :::
 
+<!-- #cell -->
+
 19. Are there any modified Mendelian ratios in the problem?
 
     ::: {.callout-solution}
     Answer: There is a modified dihybrid ratio in the third cross.
 
     :::
+
+<!-- #cell -->
 
 20. What do modified Mendelian ratios indicate generally?
 
@@ -405,6 +454,8 @@ these two F2 plants have been
 
     :::
 
+<!-- #cell -->
+
 21. What is indicated by the specific modified ratio or ratios in this problem?
 
     ::: {.callout-solution}
@@ -412,7 +463,9 @@ these two F2 plants have been
 
     :::
 
-22. Draw chromosomes representing the meioses in the parents in the cross blue  white and
+<!-- #cell -->
+
+22. Draw chromosomes representing the meioses in the parents in the cross blue x white and
     representing meiosis in the F1.
 
     ::: {.callout-solution}
@@ -438,6 +491,8 @@ these two F2 plants have been
 
     :::
 
+<!-- #cell -->
+
 23. Repeat step 22 for the cross blue x pink
 
     ::: {.callout-solution}
@@ -454,6 +509,8 @@ these two F2 plants have been
     | | | | $A$ | $b$ |
 
     :::
+
+<!-- #cell -->
 
 
 ::: {.callout-solution}
