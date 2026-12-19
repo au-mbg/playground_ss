@@ -1,0 +1,368 @@
+---
+title: TE11
+subtitle: chapter 13 + 14 + 17
+jupyter: python3
+jupyterlite: true
+execute:
+  enabled: false
+---
+
+{{< include ../../course-utils/tidbits/_install_import.qmd >}}
+
+```{python}
+import pandas as pd
+from Bio.Seq import Seq
+from Bio.Align import PairwiseAligner
+from playground.files import load_dataset
+```
+
+# From chapter 13
+
+## Exercise 28
+During mouse development, a homolog of the Drosophila wingless gene called Wnt7a is expressed
+in the developing limbs and the female reproductive tract. What phenotypes would be predicted to
+occur in mice with a mutation in the coding region of Wnt7a?
+
+::: {.callout-solution}
+Answer: Mutations in the coding region of developmental genes are often more deleterious than mutations
+in the cis-acting regulatory elements (whereas the latter control where and when the gene is
+expressed, the former destroys all function). Given this general rule, severe developmental defects
+in both the developing limbs and the female reproductive tract would be expected at minimum, and
+more severe defects could be expected in the cases where Wnt7a may be used beyond its assumed
+role in development. A future mouse would likely have both mobility and reproductive deficiencies
+if heterozygous; if homozygous, the mouse could potentially die in gestation
+:::
+
+<!-- #cell -->
+
+## Exercise 29
+Mutations in the Wnt7a gene have been associated with a human syndrome in which there are
+abnormalities of both the limbs and genitalia. Do you predict that these mutations are in the coding
+sequence or in a cis-acting regulatory element of the Wnt7a gene?
+
+::: {.callout-solution}
+Answer: It is likely that abnormalities in limbs and genitalia without any consequent or obvious other
+deficiencies indicate mutations in the cis-acting regulatory element of Wnt7a. The argument comes
+from the discussions of Shh cis-regulatory or coding region mutations on pages 455 and 456:
+“because only one of several cis-acting regulatory elements may be affected, other gene functions
+may be completely normal.” Therefore, mutations that cause morphological defects but don’t result
+in any physiological deficiencies (put another way, an organism that may look abnormal but be
+otherwise healthy) are a big clue in favor of cis-regulatory mutations, simply because abnormalities
+indicate deficiencies in spatiotemporal regulation rather than deficiencies in gene function.
+:::
+
+<!-- #cell -->
+
+## Exercise 33
+Gene X is expressed in the developing brain, heart, and lungs of mice. Mutations that selectively
+affect gene X function in these three tissues map to three different regions (A, B, and C, respectively)
+5′ of the X coding region.
+
+a. Explain the nature of these mutations.
+b. Draw a map of the X locus consistent with the preceding information.
+c. How would you test the function of the A, B, and C regions
+
+::: {.callout-solution}
+Answer:
+a. The mutations are in distinct cis-acting regulatory elements of gene X. The A element controls
+expression of gene X in the brain, the B element controls heart expression, and the C element
+controls lung expression.
+b. 
+![](<../Skærmbillede 2026-12-17 kl. 13.03.15.png>)
+
+c. Transgenic experiments using three cis-acting regulatory elements hooked up to a reporter gene
+(for example, GFP, green fluorescent protein from jellyfish) will allow visualization of localized
+expression. In this case, you would expect a transgenic fly with the element-A-GFP construct to
+show GFP expression in the brain. Other constructs should confirm the other expression patterns
+:::
+
+<!-- #cell -->
+
+## Exercise 34
+Why are regulatory mutations at the mouse Sonic hedgehog gene dominant and viable? Why do
+coding mutations cause more widespread defects?
+
+::: {.callout-solution}
+
+Answer: Sonic hedgehog (Shh) is expressed in several tissues of developing vertebrates; for example, the
+ZPA (zone of polarizing activity) of developing limb buds, the floor plate of the neural tube, and
+developing feather buds in chickens. These serve to illustrate the different roles played by toolkit
+genes, like Shh, at different places and times in development. Since these genes have multiple roles
+in different tissues and cell types, mutations in coding regions will likely have widespread defects.
+Mutations in regulatory regions will be dominant and viable because the wild-type allele of Shh will
+still supply the necessary functions, while the not-properly expressed mutant allele will cause the
+mutant phenotype.
+
+:::
+
+<!-- #cell -->
+
+
+## Genetics and society
+
+Justify the genetic study of development in model organisms such as Drosophila and C. Elegans to
+understand human development and disease.
+
+<!-- #cell -->
+
+## Exercise 25
+In a genomic analysis looking for a specific disease gene, one candidate gene was found to have a
+single–base-pair substitution resulting in a nonsynonymous amino acid change. What would you
+have to check before concluding that you had identified the disease-causing gene?
+
+::: {.callout-solution}
+Answer: You still need to verify that the gene with the amino acid ¬¬change is the correct
+candidate for the phenotype under study. For example, you can perform an experiment in a model
+organism such as mice where you transform mutants with a wild-type copy of the candidate gene
+and see if the mutant phenotype is similar to the phenotype in humans.
+:::
+
+<!-- #cell -->
+
+## Exercise 31
+
+The dataset primate_sequences contains three simulated homologous DNA sequences representing the same gene in humans, chimpanzees and gorillas.
+
+```{python}
+# this loads and displays the data for you
+primate_seq = load_dataset('primate_seq')
+display(primate_seq)
+```
+
+```{python}
+# Exstract the sequences for each species 
+human_dna = df['Human']['DNA_sequence']
+chimp_dna = df['Chimpanzee']['DNA_sequence']
+gorilla_dna =df['Gorilla']['DNA_sequence']
+
+```
+
+a. Complete the scaffold code below to determine the length of each DNA sequence. What do you observe?
+
+```{python}
+#| teaching: exercise
+#| eval: false
+# Fill out this code the obtain the lengths of each sequence
+human_dna_len = len(human_dna)
+chimp_dna_len = 
+gorilla_dna_len =
+```
+
+```{python}
+#| teaching: solution
+# Answer
+human_dna_len = len(human_dna)
+chimp_dna_len = len(chimp_dna)
+gorilla_dna_len =len(gorilla_dna)
+print('Human DNA lenght:', human_dna_len)
+print('Chimpanzee DNA lenght:', chimp_dna_len)
+print('Gorilla DNA lenght:', gorilla_dna_len)
+```
+
+b. How would you determine whether the deletion was correct or an error in the sequencing?
+
+Run the code below to perform a simple alignment of the sequences.
+
+
+```{python}
+# Define the parameters required by the PairwiseAligner function. You will learn more about these parameters later in your education.
+# For now, it is sufficient to know that they define a scoring system, that allows the algorithm to identify an optimal sequence alignment.
+aligner = PairwiseAligner()
+
+aligner.mode = "global"
+aligner.match_score = 2
+aligner.mismatch_score = -1
+aligner.open_gap_score = -5
+aligner.extend_gap_score = -1
+```
+```{python}
+# Align the gorilla and human DNA sequences. In the output, 'target' represents the gorilla sequence, while 'query' represents the human sequence.
+alignment_gorilla_human = aligner.align(gorilla_dna, human_dna)[0]
+
+print(alignment_gorilla_human)
+```
+
+```{python}
+# Align the gorilla and chimpanzee DNA sequences. In the output, 'target' represents the gorilla sequence, while 'query' represents the chimpanzee sequence
+
+alignment_gorilla_chimp = aligner.align(gorilla_dna, chimp_dna)[0]
+
+print(alignment_gorilla_chimp)
+```
+
+
+c.Examine the two sequence alignments. Can you identify the two-base-pair deletion? Does the deletion occur in the same region in both the human and chimpanzee sequences?
+
+d. Based on your knowledge of the genetic code, predict how the two-base-pair deletion is likely to affect the resulting amino acid sequence.
+
+We can now investigate your prediction by translating the three DNA sequences into their corresponding amino acid sequences using Biopython.
+
+Run the code cell below to obtain the predicted protein sequence for each species.
+
+```{python}
+# align gorilla and chimpanzee genome. 'target' in the output figure is the gorilla.
+# Seq().translates can translate the dna sequences into protein sequences
+protein_gorilla = Seq(gorilla_dna).translate(to_stop=True)
+protein_human = Seq(human_dna).translate(to_stop=True)
+protein_chimp = Seq(chimp_dna).translate(to_stop=True)
+
+print("Gorilla:", protein_gorilla)
+print("Human:", protein_human)
+print("Chimpanzee:", protein_chimp)
+```
+
+e. Compare the three predicted protein sequences. What are the consequences of the two-base-pair deletion for the amino acid sequence and protein length? Do the results support your prediction in question d?
+
+f. You have now identified the same two-base-pair deletion in the human and chimpanzee homologs of the gene, whereas the reading frame of the gorilla homolog remains intact. Given the phylogeny of great apes in the figure below, what can you conclude about when in ape evolution the mutation occurred?
+
+![](<../Skærmbillede 2026-12-17 kl. 14.06.47.png>)
+
+::: {.callout-solution}
+Answer:
+a. The gorilla dna sequence is two bp longer than the chimpanzee and human genome. This indicates either a two bp deletion or insertion
+b. To determine whether the 2-bp deletion was a sequencing error, you would simply resequence that region of the genome, or a cDNA copy of the gene.
+c. yes, they are in both the same region.
+d. it would cause a shift in the reading frame, likly resulting in a premature stop-codon.
+e.Yes, the human and chimpanzee protein sequences are significantly shorter than the Gorullas protein product.
+f. You would conclude that the 2-bp deletion occurred in the common ancestor of both chimpanzees and humans after the divergence from the ancestor of gorillas
+:::
+
+<!-- #cell -->
+
+## Exercise 32
+
+In browsing through the chimpanzee genome, you find that it has three homologs of a particular
+gene, whereas humans have only two.
+
+a. What are two alternative explanations for this observation?
+b. How could you distinguish between these two possibilities?
+
+::: {.callout-solution}
+Answer:
+a. It may be that the ancestor of both chimpanzees and humans had three copies of the gene and one was lost after the human ancestors diverged from chimpanzees, or conversely, that the common ancestor had two copies and a duplication occurred in the chimpanzee line.
+b. One would determine how many copies are present in the other great apes. This would allow
+one to determine when in the evolution of apes the change occurred
+:::
+
+<!-- #cell -->
+
+## Exercise 33
+
+The platypus is one of the few venomous mammals. The male platypus has a spur on the hind foot
+through which it can deliver a mixture of venom proteins. Looking at the phylogeny in Figure 14-19,
+how would you go about determining whether these venom proteins are unique to the platypus?
+
+::: {.callout-solution}
+Answer: One would perform an analysis similar to the one described for vitellogenin in the
+textbook. One would search the genome sequences of other mammals and at least one evolutionary
+outgroup for orthologs of the venom protein genes.
+:::
+
+<!-- #cell -->
+
+## Exercise 35
+If you sequenced the genomes of any two unrelated humans, what types of sequence changes would
+you expect to find, and how many total base pairs would be affected by each type of sequence
+change?
+
+::: {.callout-solution}
+Answer: Approximately 3 million base pairs, or 0.1% of the human genome, vary from individual
+to individual via single nucleotide polymorphisms, or SNPs. Variations can also occur via copy
+number variations, or CNVs, where anywhere from a few thousand base pairs to 5 million base pairs
+can be duplicated or repeated.
+:::
+
+<!-- #cell -->
+
+## Exercise 36
+You have access to both normal cells and cancerous cells taken from a biopsy patient with liver
+cancer. Describe the genomic approaches you would use to characterize the differences between
+these cells.
+
+::: {.callout-solution}
+
+Answer: Exome sequencing can be used to identify the many mutations present in the cancerous
+cell relative to the normal cell. This would allow the altered mechanisms driving the cancer to be
+identified. However, this will identify only any mutations that impact coding regions. If this fails to
+identify mutations, whole-genome sequencing can be used to identify all of the sequence differences
+between the two cell types. RNA-seq would identify genes with differences in gene expression
+:::
+
+<!-- #cell -->
+
+## Exercise 38
+Why might exome sequencing fail to identify a disease-causing mutation in an affected person?
+
+::: {.callout-solution}
+Answer: Exome sequencing includes only the exonic regions of the genome. Mutations in intron
+and other noncoding regions of the genome would not be detected by exome sequencing.
+:::
+
+<!-- #cell -->
+
+## Exercise 39
+You have identified a noncoding sequence that is conserved in all mammals. Can you conclude that
+it is functional?
+
+::: {.callout-solution}
+Answer: Conservation of a noncoding sequence across species is a good indication that a sequence
+might have a functional role, but you cannot conclude that it is functional without performing
+functional tests. For example, you could do a reporter gene assay to see whether the sequence can
+drive expression of a reporter gene. You could see whether it bound proteins by doing a ChIP
+experiment. You could also make a mutation in the sequence (by random mutagenesis or targeted
+mutagenesis) to see if it has any phenotypic effects.
+:::
+
+<!-- #cell -->
+
+# From chapter 17
+
+## Exercise 49
+Distinguish among Klinefelter, Down, and Turner syndromes. Which syndromes are found in both
+sexes?
+
+::: {.callout-solution}
+Answer:
+Klinefelter: syndrome XXY, male
+Down syndrome, Trisomy 21, both sexes
+Turner syndrome, XO, female
+:::
+
+<!-- #cell -->
+
+## Exercise 52
+
+A woman with Turner syndrome is found to be color-blind (an X-linked recessive phenotype). Both
+her mother and her father have normal vision.
+
+a. Explain the simultaneous origin of Turner syndrome and color blindness by the abnormal behavior of chromosomes at meiosis.
+b. Can your explanation distinguish whether the abnormal chromosome behavior occurred in the father or the mother?
+c. Can your explanation distinguish whether the abnormal chromosome behavior occurred at the first or second division of meiosis?
+d. Now assume that a color-blind Klinefelter man has parents with normal vision, and answer parts a, b, and c.
+
+::: {.callout-solution}
+Answer:
+a, b, and c:  One of the parents of the woman with Turner syndrome (XO) must have been a carrier
+for color blindness, an X-linked recessive disorder. Because her father has normal vision, she
+could not have obtained her only X from him, and she must have inherited the mutant
+chromosome from her mother. Therefore, nondisjunction occurred in her father. A sperm
+lacking a sex chromosome fertilized an egg with the X chromosome carrying the color
+blindness allele. The nondisjunctive event could have occurred during either meiotic division.
+d: If the color-blind patient had Klinefelter syndrome (XXY), then both X’s must carry the allele
+for color blindness. Therefore, nondisjunction had to occur in the mother. Remember that
+during meiosis I, given no crossover between the gene and the centromere, allelic alternatives
+separate from each other. During meiosis II, identical alleles on sister chromatids separate.
+Therefore, assuming there have been no crossovers between the color-blind allele and the
+centromere, the nondisjunctive event had to occur during meiosis II because both alleles are
+identical. If the gene is far from the centromere, it would be difficult to determine if
+nondisjunction happened at meiosis I or meiosis II without molecular studies on haplotypes
+near the centromere.
+
+:::
+
+<!-- #cell -->
+
+## Genetics and society
+Based on the data shown in Figures 17-15 and 17-37, at what age would you recommend screening of
+expectant mothers for fetal chromosome abnormalities? And for which chromosomal abnormalities?
+What aspects of an expectant mother’s health history would influence this judgement?

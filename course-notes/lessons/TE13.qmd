@@ -1,0 +1,184 @@
+---
+title: TE13
+subtitle: chapter 20
+jupyter: python3
+jupyterlite: true
+execute:
+  enabled: false
+---
+
+
+## Exercise 1
+The frequency of allele A in a population is 0.5. Based on Figure 20-2, what is the frequency of this allele after a bottleneck has occurred? Will the frequency of the A allele increase, decrease, or stay the same if there is natural selection against yellow bugs? What happens to the frequency of the A allele if there is natural selection against green bugs?
+
+![](<../fig-20-2.png>)
+
+Figure 20-2: The effects of various forces of evolution on genetic and phenotypic variation in populations. Bugs with a yellow phenotype have genotype AA or Aa, and bugs with a green phenotype have genotype aa. In a population comprised of green bugs with genotype aa, the A allele and yellow phenotype can appear either due to mutation or migration from a yellow population. In a population with both genetic and phenotypic variation, a change in the allele and phenotype frequencies can occur due to genetic drift (e.g., after a bottleneck event) or due to natural selection (e.g., more yellow bugs are eaten by birds).
+
+<!-- #cell -->
+
+## Exercise 2
+In Table 20-2, what is the selective advantage of the AS genotype relative to the SS genotype? What is the selective advantage of the AA genotype relative to the SS genotype?
+
+![](<../Skærmbillede 2026-12-19 kl. 11.19.36.png>)
+
+<!-- #cell -->
+
+## Exercise 6
+Examining Table 20-3, how would the interpretation of the McDonald–Kreitman test results differ if the number of nonsynonymous observed species differences was 1 instead of 7?
+
+![](<../Skærmbillede 2026-12-19 kl. 11.41.14.png>)
+
+<!-- #cell -->
+
+## Exercise 7
+In Figure 20-9c, mutations in the coding region of the gene are responsible for neofunctionalization. Propose a mechanism by which changes to a cis-regulatory element might lead to neofunctionalization of the gene.
+
+![](<../fig-20-9.png>)
+
+<!-- #cell -->
+
+## Exercise 17
+What are the three principles of the theory of evolution by natural selection?
+
+::: {.callout-solution}
+Answer: The three principles are (1) individuals within any one population vary from one
+another, (2) offspring resemble their parents more than they resemble unrelated individuals,
+and (3) some forms are more successful at surviving and reproducing than other forms in a
+given environment
+:::
+
+<!-- #cell -->
+
+## Exercise 19
+Why was the neutral theory of molecular evolution a revolutionary idea?
+
+::: {.callout-solution}
+Answer: Before the neutral theory was developed, evolutionary biologists considered all change
+to be due to natural selection. In the absence of molecular data, mutations were thought of as
+beneficial or harmful, even if only slightly so, and thus subject to natural selection. It was
+difficult to conceive that modification of a highly specific enzyme, for example, could be
+neutral. With a more complete understanding of the genetic code and the molecular basis for
+mutation and protein function came the surprising realization that neutral or nearly neutral
+mutations could arise. Neutral theory established the even more revolutionary idea that
+evolution of neutral genes by genetic drift was not only possible but common, and that most
+amino acid differences between species had arisen not through natural selection of adaptive
+variation, but through genetic drift of neutral alleles.
+
+:::
+
+<!-- #cell -->
+
+## Exercise 20
+
+What would you predict to be the relative rate of synonymous and nonsynonymous substitutions in a globin pseudogene?
+
+::: {.callout-solution}
+Answer: Synonymous and nonsynonymous substitutions should occur at rates similar to each
+other in a globin pseudogene because a pseudogene is inactive and has no function to be
+preserved
+:::
+
+<!-- #cell -->
+
+## Exercise 22
+
+a. What are the four mechanisms that can lead to gene duplication?
+
+::: {.callout-solution}
+Answer: Gene duplication can result from whole genome duplication (i.e., polyploidy), errors
+in DNA replication during meiosis, transposition, and retrotransposition
+:::
+
+<!-- #cell -->
+
+## Exercise 25
+
+Mutations in over 100 genes are known to affect pigmentation in laboratory mice. Yet, mutations in only a few of those genes have been found to underlie differences in pigmentation in wild populations of mice. Provide one possible explanation for this finding.
+
+::: {.callout-solution}
+Answer: If mutations that affect pigmentation in laboratory mice also have pleiotropic effects
+on other traits, it is likely that mutations in these genes would cause phenotypic changes in
+wild mice that would be selected against in nature. Thus, it is likely that the genes that
+underlie differences in pigmentation in wild populations cause changes only in pigmentation
+and not in other traits when mutated
+:::
+
+<!-- #cell -->
+
+## Exercise 27
+According to the biological species concept, what is the key to determining whether two groups can be classified as species?
+
+::: {.callout-solution}
+Answer: The biological species concept states that two groups can be classified as a single
+species if they are actually or potentially interbreeding. If there is no reproductive isolation
+between the two groups, they can be considered to be the same species. Thus, the presence of
+reproductive isolation between two groups is the key for classifying them as different specie
+:::
+
+<!-- #cell -->
+
+## Exercise 32
+32. Glucose-6-phosphate dehydrogenase (G6PD) is a critical enzyme involved in the metabolism of glucose, especially in red blood cells. Deficiencies in the enzyme are the most common human enzyme defect and occur at a high frequency in certain populations of East African children.
+
+a. Offer one hypothesis for the high incidence of G6PD mutations in East African children.
+b. How would you test your hypothesis further?
+c. Scores of different G6PD mutations affecting enzyme function have been found in human populations. Offer one explanation for the abundance of different G6PD mutations.
+
+::: {.callout-solution}
+Answer:
+a. One hypothesis is that G6PD mutations affect the metabolism of glucose in red
+blood cells in such a way that they reduce infection by malarial parasites, which are
+common in East Africa and a significant source of childhood mortality. It is
+possible, for example, that malaria parasites cannot reproduce in a red blood cell
+deficient for glucose metabolism. It is also possible that G6PD deficiency
+modifies the cell in some way that prevents infection.
+
+b. This hypothesis could be tested by comparing the rate of infection by parasites
+between individuals with G6PD mutations and individuals without G6PD
+mutations. If the mutations confer resistance, infection rates should be lower.
+
+c. The abundance of many G6PD mutations could be explained in at least two
+different ways. One is that any of a wide variety of mutations is capable of
+conferring resistance to parasitic infection and that different mutations have
+arisen and spread in different populations (or lineages). In this case, the variety
+of different mutations would be due to the randomness of the initial mutation, but
+their spread would be due to a selective advantage. It would be predicted from this
+hypothesis that G6PD variation would be greatest in populations with higher rates
+of parasitic infection. Another explanation is that existing G6PD mutations have a
+weak effect on fitness or are neutral—G6PD metabolic function may not be
+particularly sensitive to amino acid changes. This seems unlikely given the
+importance of G6PD in glucose metabolism, but some G6PD mutations may have
+minimal effects on enzyme activity, or there may be other enzymes or biochemical
+pathways that can compensate for reduction of G6PD activity. In this case, the
+various mutants would have spread by drift, according to the neutral theory of
+evolution, and G6PD variation would be widespread, rather than limited to certain
+populations. Of course, both of these means could contribute to the existing variety
+of G6PD mutations.
+:::
+
+<!-- #cell -->
+
+## Exercise 34
+How would you determine whether a gene had duplicated by whole genome duplication, transposition, or retrotransposition?
+
+::: {.callout-solution}
+Answer: Whole-genome duplication would result in polyploidy for the entire genome, not
+only a single gene. Transposition would result in the duplication of the gene as well as
+additional host genetic material. This can be identified by the presence of these additional
+regions along with the gene itself. Retrotransposition would be detectable by lack of introns
+in the duplicated gene.
+:::
+
+<!-- #cell -->
+
+## Exercise 35
+The MC1R gene affects skin and hair color in humans. There are at least 13 polymorphisms of the gene in European and Asian populations, 10 of which are nonsynonymous. In Africans, there are at least 5 polymorphisms of the gene, none of which are nonsynonymous. What might be one explanation for the differences in MC1R variation between Africans and non-Africans?
+
+::: {.callout-solution}
+Answer: When amino acid changes have been driven by positive selection, there should be an
+excess of nonsynonymous changes. The MC1R gene (melanocortin 1 receptor) encodes a key
+protein controlling the amount of melanin in skin and hair. Asian and European populations
+appear to have experienced positive selection for more lightly pigmented skin relative to their
+African counterparts.
+:::

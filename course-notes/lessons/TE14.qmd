@@ -1,0 +1,275 @@
+---
+title: TE13
+subtitle: chapter 20
+jupyter: python3
+jupyterlite: true
+execute:
+  enabled: false
+---
+
+{{< include ../../course-utils/tidbits/_install_import.qmd >}}
+
+```{python}
+import pandas as pd
+import matplotlib.pyplot as plt
+from Bio import Phylo
+from Bio.Seq import Seq
+from Bio.SeqRecord import SeqRecord
+from Bio.Align import MultipleSeqAlignment
+from Bio.Phylo.TreeConstruction import (
+    DistanceCalculator,
+    DistanceTreeConstructor
+)
+from playground.files import load_dataset
+```
+
+
+## Exercise 9 
+
+Looking at Figure 20-12, which genes would be predicted to have undergone neofunctionalization or subfunctionalization in S. cerevisiae?
+
+![](<../fig-20-12.png>)
+
+<!-- #cell -->
+
+## Exercise 12
+Using Figure 20-21, explain how the mutation in the GATA sequence of the Duffy gene imparts resistance to P. vivax infection.
+
+![](<../fig-20-21.png>)
+
+<!-- #cell -->
+
+## Exercise 15
+
+Based on Figure 20-25, there is still one autosomal repressor segregating in the F1 hybrid males. Why are these males still infertile?
+
+![](<../fig-20-25.png>)
+
+<!-- #cell -->
+
+
+## Exercise 28
+
+Which type of reproductive isolating barriers generally evolve later than others?
+
+::: {.callout-solution}
+Answer: Hybrid sterility and hybrid inviability, both of which are examples of intrinsic
+postzygotic reproductive barriers, tend to evolve later than prezygotic isolating barriers or
+postmating, prezygotic isolating barriers to reproduction
+:::
+
+<!-- #cell -->
+
+## Exercise 29
+
+a. Summarize how the Dobzhansky–Muller model can explain the evolution of genetic incompatibilities between species
+
+::: {.callout-solution}
+Answer: The Dobzhansky–Muller model states that ancestral species can split into two
+separate species that are no longer able to reproduce due to either prezygotic barriers or
+geographical barriers to reproduction. This isolation between the two species allows each to
+accumulate mutations independently of one another. For example, mutations might occur in
+gene A in one species, and in gene B in the other species. If A and B are genes that interact,
+then these mutations may prevent these two genes from interacting with each other properly,
+therefore causing hybrid sterility or inviability
+:::
+
+<!-- #cell -->
+
+## Exercise 40
+It has been claimed that “evolution repeats itself.” What is the evidence for this claim from 
+
+a. the analysis of HbS alleles?
+b. the analysis of Oca2 mutations in cave fish?
+c. the analysis of stickleback Pitx1 loci?
+d. the analysis of Mc1r mutations in melanistic mammals and birds?
+
+::: {.callout-solution}
+Answer:
+
+a. The HbS mutation has arisen independently in five different haplotypes in
+different regions and then increased to high frequency.
+b. Three independent populations of blind cave fish have different mutations in
+the Oca2 gene.
+c. Multiple independent populations of spineless sticklebacks have distinct
+deletions of a regulatory element of the Pitx1 gene.
+d. Many species of melanistic birds and mammals have different mutations in
+the same region of the Mc1r gene
+:::
+
+<!-- #cell -->
+
+## Exercise 43
+Defend the statement that “Natural selection acts on whatever variation is available, and not necessarily by the best means imaginable.”
+
+::: {.callout-solution}
+Answer: Natural selection acts upon any variation within a population that is both genetically
+inherited and influences survival and reproductive success. Any trait that increases
+reproductive success will be selected for, even if it is otherwise deleterious to the organism.
+One example of this is sickle-cell anemia in African populations. Although HbS
+heterozygotes are more likely to successfully reproduce due to their resistance to malaria
+infections, there are highly deleterious effects of being homozygous for the HbS allele. Even
+those heterozygous for the HbS allele have symptoms of the disease, negatively impacting the
+circulatory system. A better alternative would be an allele that leads to resistance to malaria
+without the deleterious effects
+:::
+
+<!-- #cell -->
+
+## Exercise 45
+DNA-sequencing studies for a gene in two closely related species produce the following numbers of sites that vary:
+
+- Synonymous polymorphisms		50
+- Nonsynonymous polymorphisms		20
+- Synonymous species differences		18
+- Nonsynonymous species differences	2
+Does this result support neutral evolution of the gene? Does it support an adaptive replacement of amino acids? What explanation would you offer for the observations?
+
+::: {.callout-solution}
+Answer: For polymorphic sites within a species, let nonsynonymous = a and synonymous =
+b. For species differences, let nonsynonymous = c and synonymous = d. If divergence is
+due to neutral evolution, then
+
+a/b = c/d
+
+If divergence is due to selection, then
+
+a/b < c/d
+
+However, in this example, a/b = 20/50 > c/d = 2/18, which fits neither expectation.
+Because the ratio of nonsynonymous to synonymous polymorphisms (a/b) is relatively
+high, the gene being studied may encode a protein tolerant of substitution (like
+fibrinopeptides, discussed in the textbook). The relatively fewer species differences may
+suggest that speciation was a recent event, so few polymorphisms have been fixed in one
+species that are not variants in the other.
+:::
+
+<!-- #cell -->
+
+## Exercise 46
+
+Exercise 46 – Evolution of colour vision
+In humans, two genes encoding the opsin visual pigments that are sensitive to green and red wavelengths of light are found adjacent to one another on the X chromosome. They encode proteins that are approximately 96% identical. Most non-primate mammals possess only one gene encoding an opsin sensitive to red/green wavelengths.
+
+a. Offer one explanation for the presence of the two opsin genes on the human X chromosome.
+
+b. How would you test your explanation further and pinpoint when in evolutionary history the second gene arose?
+Investigating the evolutionary history of the opsin genes
+
+To investigate your hypothesis, you are provided with DNA sequences from opsin genes in five different mammalian species. The sequences represent exons 3, 4 and 5 of the genes.
+
+```{python}
+opsin = load_datasets('opsin_seq')
+display(opsin)
+```
+
+By comparing the DNA sequences, we can construct a phylogenetic tree showing the evolutionary relationships between the opsin genes.
+
+Each branch point represents an inferred common ancestor of the genes connected to it.
+
+```{python}
+#| teaching: exercise
+#| eval: false
+# Prepare the DNA sequences
+alignment = MultipleSeqAlignment([
+    SeqRecord(Seq(row.Sequence), id=row.Name)
+    for row in opsin.itertuples(index=False)
+])
+
+# Calculate the sequence differences
+distances = DistanceCalculator("identity").get_distance(alignment)
+
+# Construct the phylogenetic tree
+tree = DistanceTreeConstructor().nj(distances)
+
+# Use the mouse sequence as an outgroup
+mouse = tree.find_any(name="Mouse L/M")
+
+tree.root_with_outgroup(
+    mouse,
+    outgroup_branch_length=mouse.branch_length / 2
+)
+
+# Remove unnecessary labels from the internal branches
+for clade in tree.get_nonterminals():
+    clade.name = None
+
+tree.ladderize()
+
+# Visualize the phylogenetic tree
+fig, ax = plt.subplots(figsize=(11, 5))
+
+Phylo.draw(
+    tree,
+    axes=ax,
+    do_show=False,
+    show_confidence=False
+)
+
+ax.set_title("Evolutionary relationships between opsin genes")
+ax.set_xlabel("Sequence divergence (estimated differences per nucleotide site)")
+ax.set_ylabel("")
+ax.set_yticks([])
+ax.set_xlim(0, max(tree.depths().values()) * 1.35)
+
+ax.spines[["top", "right", "left"]].set_visible(False)
+
+plt.tight_layout()
+plt.show()
+```
+
+c. Examine the phylogenetic tree. Are the genes grouped according to species or opsin type? Does this support your hypothesis from question a? Explain your reasoning.
+
+d. Based on the phylogenetic tree, did the gene duplication most likely occur before or after:
+- The divergence of New World monkeys from the lineage leading to Old World monkeys and apes?
+- The divergence of Old World monkeys and apes?
+e. Explain how the duplication of the ancestral opsin gene could have contributed to the evolution of trichromatic colour vision. Which evolutionary mechanism described in Chapter 20 does this illustrate?
+
+::: {.callout-solution}
+a.One way the two genes could arise is a duplication of the opsin gene
+sometime after the divergence of primates from other mammals. Since
+both of these genes are functional, this would be an example of
+neofunctionalization. Another way would be transposition, through the
+movement of a transposable element. A third way would involve
+retrotransposition.
+b. A molecular analysis of the genes could differentiate between these
+three alternatives. The three mechanisms for existence of the two genes
+would have very different molecular characteristics. A direct
+duplication would produce an identical copy of the gene. Transposable
+elements have characteristic sequences that could be detected, by either
+DNA sequencing or analysis by polymerase chain reaction.
+Retrotransposition produces a duplicate that lacks introns. The timing of
+this event could be roughly estimated by looking for the two duplicate
+genes in other primates. The order of divergence of the primates is
+known, so the timing of the duplication could be inferred from its first
+appearance in other primates. A comparison of synonymous
+substitutions in the two genes would also provide information about the
+timing of the duplication—most would be the same, but the different
+ones would have occurred since the duplication. A greater number
+would indicate a more distant divergence.
+:::
+
+<!-- #cell -->
+
+## Exercise 47
+
+About 9 percent of Caucasian males are color-blind and cannot distinguish red-colored from green-colored objects.
+
+a. Offer one genetic model for color blindness.
+b. Explain why and how color blindness has reached a frequency of 9 percent in this population.
+
+::: {.callout-solution}
+a. Color blindness could result from a mutation in any of several steps
+involved in the perception of color. One would be a mutation in a gene
+controlling light-absorbing pigments in photoreceptors, so that both
+“red” cones and “green” cones respond to the same wavelength of
+light. Another could be a mutation in the way the information is
+processed by the nervous system, so that “red” and “green” are
+processed the same way and become indistinguishable.
+b. Color blindness may be evolutionarily neutral. In that case, its
+frequency of 9 percent would have been achieved by drift. However,
+it is also possible that inability to distinguish certain colors leads to
+greater ability to distinguish among others, or to greater visual acuity.
+Effectively neutralizing some cones, for example, may place a greater
+emphasis on rods, which are capable of greater acuity.
+:::

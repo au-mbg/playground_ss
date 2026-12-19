@@ -21,6 +21,9 @@ from .seq_cover import sequencing_coverage_widget
 from .monte_carlo import simulate_two_children_inheritance_mc, simulate_one_child_inheritance_mc, one_child_convergence, make_colors
 from .trait_stim import generate_mendelian_quantitative_comparison
 from .mtdna_inh import mitochondrial_bottleneck_widget
+from .nat_select import natural_selection_widget 
+from .genetic_drift import genetic_drift_widget
+from duplicate_gene import gene_duplication_widget
 
 
 def __getattr__(name):

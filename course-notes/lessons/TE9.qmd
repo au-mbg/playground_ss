@@ -1,0 +1,267 @@
+---
+title: TE9
+jupyter: python3
+jupyterlite: true
+execute:
+  enabled: false
+---
+
+{{< include ../../course-utils/tidbits/_install_import.qmd >}}
+
+```{python}
+from playground.utils import genetic_drift_widget
+from playground.utils import natural_selection_widget
+```
+
+
+## Solved problem 1
+
+About 70% of all Caucasians can taste the chemical phenylthiocarbamide, and the remainder cannot. The ability to taste this chemical is determined by the dominant allele T, and the inability to taste is determined by the recessive allele t. if the population is assumed to be in Hardy-Weinberg equilibrium, what are the genotype and allele frequencies in this population?
+
+## Solution to solved problem 1
+
+Because 70% are tasters (T/T and T/t), 30% must be non-tasters (t/t). This homozygous recessive frequency is equal to q^2; so to obtain q, we simply take the square root of 0.30:
+
+$$
+q = \sqrt{0.30} \approx 0.55
+$$
+
+Because p + q = 1, we can write p= 1-q = 1-0.55 = 0.45.
+Now we can calculate:
+The frequency of T/T: p^2 = 0.45^2 = 0.20,
+The frequency of T/t: 2pq = 2x0.45x0.55 = 0.50,
+The frequency of t/t: q^2 = 0.3
+
+<!-- #cell -->
+
+## Exercise 7
+
+What are the forces that can change the frequency of an allele in a population, and what
+effect does each have on variation in a population?
+
+::: {.callout-solution}
+Answer: 
+Selection and drift can cause an allele to either rise or fall in its frequency and
+possibly become fixed or lost from the population. Mutation and migration can bring new
+alleles into a population.
+:::
+
+<!-- #cell -->
+
+## Exercise 8
+
+What assumptions are made when using the Hardy–Weinberg formula to estimate
+genotypic frequencies from allele frequencies?
+
+::: {.callout-solution}
+Answer: Mating is random with respect to the gene in question. None of the genotypes has
+reduced viability. The population is not divided into subpopulations that are genetically
+isolated. Finally, Hardy–Weinberg equilibrium assumes the population is infinitely large.
+:::
+
+<!-- #cell -->
+
+## Exercise 9
+
+In a population of mice, there are two alleles of the A locus (A1 and A2). Tests showed that,
+in this population, there are 384 mice of genotype A1/A1, 210 of A1/A2, and 260 of A2/A2.
+What are the frequencies of the two alleles in the population?
+
+::: {.callout-solution}
+**Answer:** There are a total of $2 \times 384 + 2 \times 210 + 2 \times 260 = 1708$ alleles in the population. Of those, $2 \times 384 + 210 = 978$ are $A_1$ and $210 + 2 \times 260 = 730$ are $A_2$. The frequency of $A_1$ is $\frac{978}{1708} \approx 0.57$, and the frequency of $A_2$ is $\frac{730}{1708} \approx 0.43$.
+:::
+
+<!-- #cell -->
+
+## Exercise 10
+
+In a natural population of Drosophila melanogaster, the alcohol dehydrogenase gene has
+two alleles called F (fast) and S (slow) with frequencies of Adh-F at 0.75 and Adh-S at
+0.25. In a sample of 480 flies from this population, how many individuals of each
+genotypic class would you expect to observe under Hardy–Weinberg equilibrium?
+
+::: {.callout-solution}
+**Answer:** If we set the allele frequency of *Adh-F* at $p = 0.75$ and that of *Adh-S* at $q = 0.25$, we can calculate the expected genotypic frequencies as follows:
+
+- $F/F = p^2 = 0.75^2 = 0.5625$
+- $F/S = 2pq = 2 \times 0.75 \times 0.25 = 0.375$
+- $S/S = q^2 = 0.25^2 = 0.0625$
+
+Multiplying these genotypic frequencies by the population size, 480, yields 270 F/F flies,
+180 F/S flies, and 30 S/S flies.
+:::
+
+<!-- #cell -->
+
+## Exercise 11
+
+In a randomly mating laboratory population of Drosophila, 4 percent of the flies have black
+bodies (encoded by the autosomal recessive b), and 96 percent have brown bodies (the wild
+type, encoded by B). If this population is assumed to be in Hardy–Weinberg equilibrium,
+what are the allele frequencies of B and b and the genotypic frequencies of B/B and B/b?
+
+
+::: {.callout-solution}
+Answer: The frequency of b is q = √0.04 = 0.2, and the frequency of B is p = 1 − q = 0.8.
+The frequency of BB is p2 = 0.64, and the frequency of B/b is 2pq = 0.32.
+:::
+
+<!-- #cell -->
+
+## Exercise 13
+Cystic fibrosis (CF) is an autosomal recessive disorder that occurs relatively frequently
+among people of European descent. In an Amish community in Ohio, medical researchers
+reported the occurrence of cystic fibrosis (CF) as being 1/569 live births. Using the Hardy–
+Weinberg rule, estimate the frequency of carriers of the disease allele in this Amish
+population.
+
+::: {.callout-solution}
+Answer: CF is autosomal recessive, so the genotype frequency is q2 = 1/569. Carriers are
+heterozygotes, and their genotype frequency would be 2pq, so we must find p and q. q is
+equal to the square root of 1/569, or 0.042. p is equal to 1 − q, 0.958. Now we can
+calculate the genotype frequency of heterozygotes as 2pq = 2 × 0.958 × 0.042 = 0.080.
+:::
+
+<!-- #cell -->
+
+## Exercise 14
+The relative fitness values of three genotypes are wA/A = 1.0, wA/a = 1.0, and wa/a = 0.7.
+a. If the population starts at the allele frequency p = 0.5, what is the value of p in the next
+generation?
+
+The widget below calculates and illustrates the theoretical allele frequencies in a population. Try to change the fitness of the genotypes and see how it affects the allelefrequencies in the population.
+
+```{python}
+natural_selection_widget()
+```
+
+c. Keep the relative fitness of the homozygous genotypes constant at $W_=1.0$ and $W_=0.7$. Investigate how changing the relative fitness of the heterozygote ($W_=1.0$, $0.85$ and $0.7$) affects the change in allele frequencies over 100 generations. Explain your observations in relation to the dominance of the deleterious allele.
+
+d. Investigate how the initial allele frequency influences the efficiency of selection against a recessive deleterious allele. Explain your observations using the expected genotype frequencies.
+
+e. Why can deleterious recessive alleles persist in a population despite natural selection acting against them?
+
+
+::: {.callout-solution}
+Answer:
+a. This is the case of selection against a recessive allele. The two
+equations needed to calculate the frequency of the dominant allele in
+the next generation (p´) are
+
+$$
+p' = \frac{p(pW_{AA} + qW_{Aa})}{\overline{W}}
+$$
+
+where
+
+$$
+\overline{W} = p^2W_{AA} + 2pqW_{Aa} + q^2W_{aa}
+$$
+
+$$
+p' = \frac{0.5[0.5(1.0) + 0.5(1.0)]}{(0.25)(1.0) + (0.5)(1.0) + (0.25)(0.7)} \approx 0.54
+$$
+
+:::
+
+<!-- #cell -->
+
+## Exercise 19
+
+The widget below simulates changes in allele frequencies due to genetic drift in independent diploid populations. All genotypes have equal fitness, and there is no mutation or migration.
+
+
+```{python}
+genetic_drift_widget()
+
+```
+
+**a.** Simulate 20 independent populations of 10 individuals and 20 independent populations of 100 individuals, all with an initial allele frequency of $p=0.5$. Compare the changes in allele frequency over 100 generations. Explain the differences between the two population sizes.
+
+**b.** Repeat the simulation several times without changing any parameters. Do you obtain the same results each time? Explain why the allele frequency trajectories differ between populations despite identical starting conditions.
+
+**c.** Investigate how changing the initial allele frequency affects the likelihood of fixation or loss of allele $A$. Compare simulations with initial allele frequencies of $p=0.1$, $p=0.5$ and $p=0.9$.
+
+**d.** Consider a new neutral mutation arising as a single allele copy in a diploid population. Calculate its initial allele frequency in populations of 10 and 100 individuals. Based on your observations from the previous questions, explain in which population the mutation is more likely to eventually become fixed.
+
+
+
+
+::: {.callout-solution}
+Answer: The probability of a population drifting to the fixation of a neutral allele in a
+single generation is p = 1/(2*N), so that probability gets smaller as the population size (N)
+gets larger
+:::
+
+<!-- #cell -->
+
+## Exercise 20
+
+It seems clear that inbreeding causes a reduction in fitness. Can you explain why
+
+::: {.callout-solution}
+Answer: Populations often harbor many rare, deleterious recessive alleles. As these alleles
+are rare, they occur mostly in heterozygotes with a dominant beneficial allele. As such,
+their deleterious effects are masked. Inbreeding causes these deleterious alleles to occur
+more frequently in the homozygous state, exposing their negative effects on fitness.
+:::
+
+<!-- #cell -->
+
+## Exercise 28
+
+The hemoglobin β gene (Hb) has a common allele (A) of an SNP (rs334) that encodes the HbA form of (adult) hemoglobin and a rare allele (T) that encodes the sickling form of hemoglobin, HbS. Among 571 members of the Yoruba tribe of Nigeria, 440 were A/A, 129 were A/T, and 2 were T/T. Use the chi-square test to determine whether these observed genotypic frequencies fit Hardy–Weinberg expectation
+
+::: {.callout-solution}
+First, calculate the values of p (frequency of A) and q (frequency of T)
+
+$$
+p = \frac{440 \times 2 + 129}{2 \times 571} = \frac{1009}{1142} \approx 0.8835
+$$
+
+$$
+q = 1 - p \approx 0.1165
+$$
+
+Expected genotypic frequencies, if population is in Hardy–Weinberg equilibrium, would be
+p2 = 0.781; 2pq = 0.206 and q2 = 0.014. Multiply each of these frequencies by N (571) to
+obtain the expected number of individuals for each of the genotypes. Add these values to
+the χ2 table
+
+**Answer:**
+
+|          | A/A    | A/T    | T/T  | Total |
+|----------|-------:|-------:|-----:|------:|
+| Observed | 440    | 129    | 2    | 571   |
+| Expected | 445.95 | 117.63 | 7.42 | 571   |
+
+
+Calculate the $\chi^2$ statistic:
+
+$$
+\chi^2 = \frac{(440 - 445.95)^2}{445.95} 
++ \frac{(129 - 117.63)^2}{117.63} 
++ \frac{(2 - 7.42)^2}{7.42}
+$$
+
+$$
+\chi^2 \approx 0.079 + 1.10 + 3.96 = 5.139
+$$
+
+Degrees of freedom:
+
+$$
+df = 3 - 2 = 1
+$$
+
+
+The null hypothesis that this population is in Hardy–Weinberg equilibrium can be rejected
+because the χ2 of 5.139 is greater than the critical value of 3.81 for p = 0.05 at 1 df. A
+difference this great or greater between the expected and observed is most likely not due to
+random chance. The Yoruba tribe cannot be considered to be in Hardy–Weinberg
+equilibrium for the two alleles of the hemoglobin gene. There is an excess of heterozygotes
+and too few homozygotes.
+
+:::
+
+<!-- #cell -->

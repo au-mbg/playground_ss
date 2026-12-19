@@ -1,0 +1,347 @@
+---
+title: TE10
+jupyter: python3
+jupyterlite: true
+execute:
+  enabled: false
+---
+
+{{< include ../../course-utils/tidbits/_install_import.qmd >}}
+
+## Exercise SOLVED PROBLEM 1
+In a flock of 100 broiler chickens, the mean weight is 700 g and the
+standard deviation is 100 g. Assume the trait values follow normal
+distribution.
+
+a. How many of the chickens are expected to weigh more than 700g?
+b. How many of the chickens are expected to weigh more than 900g?
+c. If $H^2$ is 1.0, what is the genetic variance for this population?
+
+<!-- #cell -->
+
+# Solution to Solved Problem 1
+
+a. Since the normal distribution is symmetrical about the mean, 50
+percent of the population will have a trait value above the mean
+and the other 50 percent will have a trait value below the mean. In
+this case, 50 of the 100 chickens are expected to weigh more than 700 g.
+
+```{python}
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy.stats import norm
+
+mu = 700
+sigma = 100
+
+x = np.linspace(mu - 4*sigma, mu + 4*sigma, 1000)
+y = norm.pdf(x, mu, sigma)
+
+fig, ax = plt.subplots(figsize=(9, 4))
+
+ax.plot(x, y, color="blue", linewidth=2)
+
+ax.axvline(mu, color="black", linestyle="--")
+
+ax.text(600, 0.001, "50%", ha="center", fontsize=13)
+ax.text(800, 0.001, "50%", ha="center", fontsize=13)
+
+ax.set_title("Distribution of chicken body weights")
+ax.set_ylabel("Probability density")
+ax.set_xlabel("Body weight (g)")
+ax.legend
+plt.show()
+
+```
+
+b. The value of 900 g is 2 standard deviations greater than the mean.
+Under the normal distribution, 95.5 percent of the population will fall
+within 2 standard deviations of the mean and the remaining 4.5
+percent will lie more than 2 standard deviations from the mean. Of
+this 4.5 percent, one-half (2.25 percent) will be more than 2
+standard deviations greater than the mean. Thus, we expect about
+2.25 percent of the 100 chickens (roughly 2 chickens) to weigh more than 900 g.
+
+```{python}
+lower = mu - 2*sigma
+upper = mu + 2*sigma
+
+fig, ax = plt.subplots(figsize=(9, 4))
+
+ax.plot(x, y, color="blue", linewidth=2)
+
+# Central region
+ax.fill_between(
+    x, y,
+    where=((x >= lower) & (x <= upper)),
+    color="#4477AA",
+    alpha=0.3,
+    label="Between 500 and 900 g"
+)
+
+# Mark the mean and standard deviations
+ax.axvline(mu, color="black", linestyle="--")
+ax.axvline(lower, color="grey", linestyle="--")
+ax.axvline(upper, color="grey", linestyle="--")
+
+ax.text(700, 0.0015, "95.45%", ha="center", fontsize=13)
+
+ax.set_title("Distribution of chicken body weights")
+ax.set_ylabel("Probability density")
+ax.set_xlabel("Body weight (g)")
+ax.legend()
+plt.show()
+```
+
+c. When $H^2$ is 1.0, then all of the variance is genetic. We know that the
+standard deviation is 100, and the variance is the square of the
+standard deviation
+
+Variance = $σ^2$
+
+Thus, the genetic variance would be (100)2 = 10,000 $g^2$
+
+<!-- #cell -->
+
+## Solved Problem 3
+
+In an experimental population of Tribolium (flour beetles), body length
+shows a continuous distribution with a mean of 6 mm. A group of males
+and females with a mean body length of 9 mm are removed and inbred.
+The body lengths of their offspring average 7.2 mm. From these data,
+calculate the heritability in the narrow sense for body length in this
+population.
+
+<!-- #cell -->
+
+## Solution to Solved Problem 3
+
+The selection differential (S) is 9 – 6 = 3 mm, and the selection response
+(R) is 7.2 – 6 = 1.2 mm. Therefore, the heritability in the narrow sense 
+
+$$
+h^2 = \frac{R}{S} = \frac{1.2}{3.0} = 0.4 = 40\%
+$$
+
+<!-- #cell -->
+
+## Solved Problem 4
+
+One research team reports that the broad-sense heritability for height in
+humans is 0.5 based on a study of identical twins reared apart in Iceland.
+Another team reports that the narrow-sense heritability for human height
+is 0.8 based on a study of parent-offspring correlation in the United
+States. What seems unexpected about these results? How could the
+unexpected results be explained?
+
+<!-- #cell -->
+
+## SOLUTION
+Broad-sense heritability is the ratio of the total genetic variance (Vg) to the
+phenotypic variance (VX). The total genetic variance includes both the
+additive (Va) and the dominance (Vd) variance
+
+$$
+h^2 = \frac{V_g}{V_x} = \frac{V_a + V_d}{V_x}
+$$
+
+
+$$
+h^2 = \frac{V_a}{V_x}
+$$
+
+Thus, all other variables being equal H2 should be greater than or equal to
+$h^2$. It will be equal to h2 when $V_d$ is 0.0. it is unexpected that $h^2$ should be
+greater than $H^2$. However, the two research teams studied different
+populations – in Iceland and in the United States. Estimates of heritability
+apply only to the population and environment in which they were
+measured. Estimates made in one population can be different from those
+made in another population because the two populations may segregate
+for different alleles at numerous genes and the two populations
+experience different environments.
+
+<!-- #cell -->
+
+## Exercise 7
+Distinguish between continuous and discontinuous variation in a
+population, and give some examples of each.
+
+
+::: {.callout-solution}
+Answer:
+
+Many traits vary more or less continuously over a wide range. For example, traits such
+as height, weight, shape, blood pressure, and cholesterol level vary quantitatively rather
+than qualitatively. Continuous variation can often be represented by a bell-shaped
+curve, where the “average” phenotype is more common than the extremes.
+Discontinuous variation describes the easily classifiable, discrete phenotypes of simple
+Mendelian genetics: seed shape, auxotrophic mutants, sickle-cell anemia, flower color,
+etc. These traits often show a simple relationship between genotype and phenotype,
+although discontinuous traits such as affected versus not affected for a disease condition
+can also exhibit complex inheritance
+
+:::
+
+<!-- #cell -->
+
+## Exercise 12
+
+A bean breeder is working with a population in which the mean
+number of pods per plant is 50 and the variance is 10 $pods^2$. The
+broad-sense heritability is known to be 0.8. Given this information,
+can the breeder be assured that the population will respond to
+selection for an increase in the number of pods per plant in the next
+generation?
+
+::: {.callout-solution}
+
+Answer: The breeder cannot be assured that this population will respond to selective
+breeding even though the broad-sense heritability is high. Broad-sense heritability is the
+ratio of the genetic variance to the phenotypic variance. The genetic variance is the sum
+of the additive and dominance variances. Only additive variance is transmitted from
+parent to offspring. Dominance variance is not transmitted from parent to offspring. If
+all the genetic variance in the population is dominance variance, then selective breeding
+will not succeed.
+
+:::
+
+<!-- #cell -->
+
+## Exercise 14
+A chicken breeder is working with a population in which the mean
+number of eggs laid per hen in one month is 28 and the variance is 5
+eggs2. The narrow-sense heritability is known to be 0.8. Given this
+information, can the breeder expect that the population will respond
+to selection for an increase in the number of eggs per hen in the next
+generation?
+
+a. No, applying selection is always risky and a breeder never knows what to expect.
+b. No, a breeder needs to know the broad-sense heritability to know what to expect.
+c. Yes, since the narrow-sense heritability is close to 1 (0.8), then we would expect selective breeding could lead to increased egg production in the next generation.
+d. Yes, since the variance is greater than 0.
+e. Both c and d are correct
+
+::: {.callout-solution}
+Answer: c. Yes, since the narrow-sense heritability is close to 1 (0.8), then we would
+expect that selective breeding could lead to increased egg production in the next
+generation
+
+:::
+
+<!-- #cell -->
+
+
+## Exercise 17
+
+In a large herd of cattle, three different characters showing
+continuous distribution are measured, and the variances in the
+following table are calculated
+
+```{python}
+df = pd.DataFrame({
+    "Variance": ['Phenotypic', 'Enviromental', 'Additive genetic', 'Dominance genetic'],
+    "Shank": [320.2,248.2,46.5, 15.6],
+    "Neck": [730.4, 292.2, 73.0, 365.2],
+    "Fat content": [106.0, 53.0, 42.4, 10.6]
+})
+
+df = df.set_index("Variance")
+display(df)
+```
+
+
+a. Calculate the broad- and narrow-sense heritabilities for each character.
+b. In the population of animals studied, which character would respond best to selection? Why?
+c. A project is undertaken to decrease mean fat content in the herd. The mean fat content is currently 10.5 percent. Animals with a mean of 6.5 percent fat content are interbred as parents of the next generation. What mean fat content can be expected in the descendants of these animals?
+
+::: {.callout-solution}
+a. Broad-sense heritability measures that portion of the total variance that is due to genetic variance.
+The equation to use is
+
+$$
+H^2 = \frac{(dominance + additive genetic variance)}{phenotypic variance}
+$$
+
+Narrow heritability measures that portion of the total variance that is due to the
+additive genetic variation. The equation to use is
+h2 = additive variance/phenotypic variance
+
+$$
+h^2 = \frac{(additive variance)}{phenotypic variance}
+$$
+
+### Shank length
+
+$$
+H^2 = \frac{46.5 + 15.6}{310.2} = 0.200
+$$
+
+$$
+h^2 = \frac{46.5}{310.2} = 0.150
+$$
+
+### Neck length
+
+$$
+H^2 = \frac{73.0 + 365.2}{730.4} = 0.600
+$$
+
+$$
+h^2 = \frac{73.0}{730.4} = 0.100
+$$
+
+### Fat content
+
+$$
+H^2 = \frac{42.4 + 10.6}{106.0} = 0.500
+$$
+
+$$
+h^2 = \frac{42.4}{106.0} = 0.400
+$$
+
+b. The trait with the highest value of h2 will respond best to selection. h2
+is the proportion of the difference between the trait value of the
+selected parents and the trait value of the population as a whole that
+will be transmitted to the next generation. Therefore, fat content would
+respond best to selection.
+
+c. The formula needed is:
+selection response = $h^2$ × selection differential
+
+Therefore, selection response = (0.400)(10.5% − 6.5%) = 1.6% decrease in fat content, or 8.9% fat content
+
+:::
+
+
+## python answer
+
+```{python}
+#| teaching: solution
+shank_H2 = (df['Shank']['Additive genetic']+df['Shank']['Dominance genetic'])/df['Shank']['Phenotypic']
+
+shank_h2 = df['Shank']['Additive genetic']/df['Shank']['Phenotypic']
+print('Shank H^2', shank_H2)
+print('Shank h^2', shank_h2)
+```
+
+```{python}
+#| teaching: solution
+neck_H2 = (df['Neck']['Additive genetic']+df['Neck']['Dominance genetic'])/df['Neck']['Phenotypic']
+
+neck_h2 = df['Neck']['Additive genetic']/df['Neck']['Phenotypic']
+
+print('Neck H^2', neck_H2)
+print('Neck h^2', neck_h2)
+
+```
+```{python}
+#| teaching: solution
+fat_H2 = (df['Fat content']['Additive genetic']+df['Fat content']['Dominance genetic'])/df['Fat content']['Phenotypic']
+
+fat_h2 = df['Fat content']['Additive genetic']/df['Fat content']['Phenotypic']
+
+print('fat content H^2', fat_H2)
+print('fat content h^2', fat_h2)
+
+```
