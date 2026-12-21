@@ -16,7 +16,7 @@ datasets:
     description: "Genotype and phenotype data for trichome mutants"
 
 #TØ11
-  trichome_mutants.csv:
+  primate_sequences.csv:
     shortnames: ["primate_seq"]
     week: 11
     orignialname: "primate_sequences.csv"

@@ -348,6 +348,7 @@ could not have obtained her only X from him, and she must have inherited the mut
 chromosome from her mother. Therefore, nondisjunction occurred in her father. A sperm
 lacking a sex chromosome fertilized an egg with the X chromosome carrying the color
 blindness allele. The nondisjunctive event could have occurred during either meiotic division.
+
 d: If the color-blind patient had Klinefelter syndrome (XXY), then both X’s must carry the allele
 for color blindness. Therefore, nondisjunction had to occur in the mother. Remember that
 during meiosis I, given no crossover between the gene and the centromere, allelic alternatives

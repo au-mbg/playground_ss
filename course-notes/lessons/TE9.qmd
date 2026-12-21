@@ -18,7 +18,9 @@ from playground.utils import natural_selection_widget
 
 About 70% of all Caucasians can taste the chemical phenylthiocarbamide, and the remainder cannot. The ability to taste this chemical is determined by the dominant allele T, and the inability to taste is determined by the recessive allele t. if the population is assumed to be in Hardy-Weinberg equilibrium, what are the genotype and allele frequencies in this population?
 
-## Solution to solved problem 1
+<!-- #cell -->
+
+::: {.callout-tip collapse="true" title="Solution"}
 
 Because 70% are tasters (T/T and T/t), 30% must be non-tasters (t/t). This homozygous recessive frequency is equal to q^2; so to obtain q, we simply take the square root of 0.30:
 
@@ -31,6 +33,8 @@ Now we can calculate:
 The frequency of T/T: p^2 = 0.45^2 = 0.20,
 The frequency of T/t: 2pq = 2x0.45x0.55 = 0.50,
 The frequency of t/t: q^2 = 0.3
+
+:::
 
 <!-- #cell -->
 
@@ -126,7 +130,8 @@ calculate the genotype frequency of heterozygotes as 2pq = 2 × 0.958 × 0.042 =
 
 ## Exercise 14
 The relative fitness values of three genotypes are wA/A = 1.0, wA/a = 1.0, and wa/a = 0.7.
-a. If the population starts at the allele frequency p = 0.5, what is the value of p in the next
+
+**a.** If the population starts at the allele frequency p = 0.5, what is the value of p in the next
 generation?
 
 The widget below calculates and illustrates the theoretical allele frequencies in a population. Try to change the fitness of the genotypes and see how it affects the allelefrequencies in the population.
@@ -135,11 +140,11 @@ The widget below calculates and illustrates the theoretical allele frequencies i
 natural_selection_widget()
 ```
 
-c. Keep the relative fitness of the homozygous genotypes constant at $W_=1.0$ and $W_=0.7$. Investigate how changing the relative fitness of the heterozygote ($W_=1.0$, $0.85$ and $0.7$) affects the change in allele frequencies over 100 generations. Explain your observations in relation to the dominance of the deleterious allele.
+**b.** Keep the relative fitness of the homozygous genotypes constant at $W_=1.0$ and $W_=0.7$. Investigate how changing the relative fitness of the heterozygote ($W_=1.0$, $0.85$ and $0.7$) affects the change in allele frequencies over 100 generations. Explain your observations in relation to the dominance of the deleterious allele.
 
-d. Investigate how the initial allele frequency influences the efficiency of selection against a recessive deleterious allele. Explain your observations using the expected genotype frequencies.
+**c.** Investigate how the initial allele frequency influences the efficiency of selection against a recessive deleterious allele. Explain your observations using the expected genotype frequencies.
 
-e. Why can deleterious recessive alleles persist in a population despite natural selection acting against them?
+**d.** Why can deleterious recessive alleles persist in a population despite natural selection acting against them?
 
 
 ::: {.callout-solution}
@@ -161,6 +166,18 @@ $$
 $$
 p' = \frac{0.5[0.5(1.0) + 0.5(1.0)]}{(0.25)(1.0) + (0.5)(1.0) + (0.25)(0.7)} \approx 0.54
 $$
+
+b.  
+
+- $w_{Aa}=1.0$: The deleterious allele is recessive, and selection acts only against homozygous individuals.
+- $w_{Aa}=0.85$: Fitness is additive, and selection also acts against heterozygotes.
+- $w_{Aa}=0.7$: The deleterious allele is dominant, and all carriers have reduced fitness.
+
+Selection against the deleterious allele becomes more efficient at low allele frequencies as its dominance increases.
+
+c.Selection is more efficient when the recessive deleterious allele is common because more individuals are homozygous (\(q^2\)). At low allele frequencies, most copies are found in heterozygotes (\(2pq\)), where they are hidden from selection.
+
+d. Deleterious recessive alleles can persist because heterozygous individuals do not experience reduced fitness and can pass the allele on to their offspring. As the allele becomes rarer, selection becomes increasingly inefficient at removing it
 
 :::
 
@@ -185,10 +202,16 @@ genetic_drift_widget()
 **d.** Consider a new neutral mutation arising as a single allele copy in a diploid population. Calculate its initial allele frequency in populations of 10 and 100 individuals. Based on your observations from the previous questions, explain in which population the mutation is more likely to eventually become fixed.
 
 
-
-
 ::: {.callout-solution}
-Answer: The probability of a population drifting to the fixation of a neutral allele in a
+Answer: 
+
+a. Smaller populations experience stronger genetic drift, resulting in larger fluctuations in allele frequencies and more rapid fixation or loss of alleles. Larger populations experience weaker genetic drift, and allele frequencies tend to remain closer to their initial values over 100 generations.
+
+b. No, the results differ between simulations because genetic drift is a stochastic process. Random sampling of alleles in each generation causes allele frequency trajectories to differ despite identical starting conditions.
+
+c. For a neutral allele, the probability of eventual fixation equals its initial allele frequency, $p$, while the probability of eventual loss equals $1-p$.
+
+d. The probability of a population drifting to the fixation of a neutral allele in a
 single generation is p = 1/(2*N), so that probability gets smaller as the population size (N)
 gets larger
 :::

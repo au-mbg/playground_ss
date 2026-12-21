@@ -1,5 +1,5 @@
 ---
-title: TE17
+title: TE12
 jupyter: python3
 jupyterlite: true
 execute:
@@ -38,15 +38,15 @@ p(both normal) + p(both albino)
 John and Martha are contemplating having children, but John’s brother has galactosemia (an autosomal recessive disease) and Martha’s great-grandmother also had galactosemia. Martha has a sister who has three children, none of whom have galactosemia. What is the probability that John and Martha’s first child will have galactosemia?
 
 ### Unpacking the problem
-1. Can the problem be restated as a pedigree? If so, write one
+**1.** Can the problem be restated as a pedigree? If so, write one
 
    ::: {.callout-solution}
-   ![](<../Skærmbillede 2026-12-10 kl. 16.13.25.png>)
+   ![](<../Skærmbillede 2026-12-21 kl. 09.49.24.png>)
    :::
 
 <!-- #cell -->
 
-2. Can parts of the problem be restated by using Punnett squares?
+**2**. Can parts of the problem be restated by using Punnett squares?
 
    ::: {.callout-solution}
    Answer: In order to state this problem as a Punnett square, you must first know the genotypes of John and Martha. The genotypes can be determined only through considering the pedigree. Even with the pedigree, however, the required genotypes to have a galactosemic child can be stated only as G/– for both John and Martha.
@@ -69,7 +69,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 
 <!-- #cell -->
 
-3. Can parts of the problem be restated by using branch diagrams?
+**3.** Can parts of the problem be restated by using branch diagrams?
 
    ::: {.callout-solution}
    Answer: While the above information could be put into a branch diagram, it does not easily fit into one and overcomplicates the problem, just as a Punnett square would
@@ -77,7 +77,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 
 <!-- #cell -->
 
-4. In the pedigree, identify a mating that illustrates Mendel’s first law.
+**4.** In the pedigree, identify a mating that illustrates Mendel’s first law.
 
    ::: {.callout-solution}
    Answer: The marriage between John’s parents illustrates Mendel’s first law, a simple monohybrid cross showing equal segregation in both parents.
@@ -85,7 +85,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 
 <!-- #cell -->
 
-5. Define all the scientific terms in the problem, and look up any other terms about which you are uncertain.
+**5.** Define all the scientific terms in the problem, and look up any other terms about which you are uncertain.
 
    ::: {.callout-solution}
    Answer: The scientific words in this problem are galactosemia, autosomal, and recessive.
@@ -96,7 +96,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 <!-- #cell -->
 
 
-6. What assumptions need to be made in answering this problem?
+**6.** What assumptions need to be made in answering this problem?
 
    ::: {.callout-solution}
    Answer: The major assumption is that, if nothing is stated about a person’s phenotype, the person is of normal phenotype. Another assumption that may be of value, but is not actually needed, is that all people marrying into these two families are normal and do not carry the allele for galactosemia.
@@ -104,7 +104,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 
 <!-- #cell -->
 
-7. Which unmentioned family members must be considered? Why?
+**7.** Which unmentioned family members must be considered? Why?
 
    ::: {.callout-solution}
    Answer: The people not mentioned in the problem but who must be considered are John’s parents and Martha’s grandparent and parent descended from her affected great-grandmother.
@@ -112,7 +112,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 
 <!-- #cell -->
 
-8. What statistical rules might be relevant, and in what situations can they be applied? Do such situations exist in this problem?
+**8.** What statistical rules might be relevant, and in what situations can they be applied? Do such situations exist in this problem?
 
    ::: {.callout-solution}
    Answer: The major statistical rule needed to solve the problem is the product rule. It is used to calculate the cumulative probabilities described in part 2 of this unpacked solution (e.g., What is the probability that Martha’s parent inherited the galactosemia allele and 
@@ -121,7 +121,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 
 <!-- #cell -->
 
-9. What are two generalities about autosomal recessive diseases in human populations?
+**9.** What are two generalities about autosomal recessive diseases in human populations?
 
    ::: {.callout-solution}
    Answer: Autosomal recessive disorders are assumed to be rare and to occur equally frequently in males and females. They are mostly seen in progeny of crosses of unaffected parents.
@@ -129,7 +129,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 
 <!-- #cell -->
 
-10. What is the relevance of the rareness of the phenotype under study in pedigree analysis generally, and what can be inferred in this problem?
+**10.** What is the relevance of the rareness of the phenotype under study in pedigree analysis generally, and what can be inferred in this problem?
 
     ::: {.callout-solution}
     Answer: Rareness leads to the assumption that people who marry into a family that is being studied do not carry the allele, which was assumed in entry 6.
@@ -137,7 +137,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 
 <!-- #cell -->
 
-11. In this family, whose genotypes are certain and whose are uncertain?
+**11.** In this family, whose genotypes are certain and whose are uncertain?
 
     ::: {.callout-solution}
     Answer: The only certain genotypes in the pedigree are John’s parents, John’s brother, and Martha’s great-grandmother and grandmother. All other individuals have uncertain genotypes.
@@ -145,7 +145,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 
 <!-- #cell -->
 
-12. In what way is John’s side of the pedigree different from Martha’s side? How does this difference affect your calculations?
+**12.** In what way is John’s side of the pedigree different from Martha’s side? How does this difference affect your calculations?
 
     ::: {.callout-solution}
     Answer: John’s family can be treated simply as a monohybrid cross, with John having a 2/3 probability of being a carrier, while it is unknown whether either of Martha’s parents carry the allele. Therefore, Martha’s chance of being a carrier must be calculated as a series of probabilities.
@@ -153,7 +153,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 
 <!-- #cell -->
 
-13. Is there any irrelevant information in the problem as stated?
+**13.** Is there any irrelevant information in the problem as stated?
 
     ::: {.callout-solution}
     Answer: The information regarding Martha’s sister and her children turns out to be irrelevant to the problem.
@@ -161,7 +161,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 
 <!-- #cell -->
 
-14. In what way is solving this kind of problem similar to solving problems that you have already successfully solved? In what way is it different?
+**14.** In what way is solving this kind of problem similar to solving problems that you have already successfully solved? In what way is it different?
 
     ::: {.callout-solution}
     Answer: The problem contains a number of assumptions that have not been necessary in problem solving until now.
@@ -169,7 +169,7 @@ John and Martha are contemplating having children, but John’s brother has gala
 
 <!-- #cell -->
 
-15. Can you make up a short story based on the human dilemma in this problem? 
+**15.** Can you make up a short story based on the human dilemma in this problem? 
 
     ::: {.callout-solution}
     Answer: Many scenarios are possible in response to this question
@@ -189,7 +189,7 @@ Answer: p(child has galactosemia) = p(John is G/g) × p(Martha is G/g) × p(both
 ## Exercise 65
 The following pedigree was obtained for a rare kidney disease.
 
-![](<../Skærmbillede 2026-12-10 kl. 16.21.55.png>)
+![](<../Skærmbillede 2026-12-21 kl. 09.51.09.png>)
 
 a.	Deduce the inheritance of this condition, stating your reasons.
 b.	If persons 1 and 2 marry, what is the probability that their first child will have the kidney disease?
@@ -213,7 +213,8 @@ c.	If the first child does have cystic fibrosis, what is the probability that th
 ::: {.callout-solution}
 Answer:
 a.	Let C stand for the normal allele and c stand for the allele that causes cystic fibrosis.
-![](<../Skærmbillede 2026-12-10 kl. 16.23.50.png>)
+
+![](<../Skærmbillede 2026-12-21 kl. 09.53.29.png)
 
 b.	The man has a 100 percent probability of having the c allele. His wife, who is from the general population, has a 1/50 chance of having the c allele. If both have the allele, then 1/4 of their children will have cystic fibrosis. The probability that their first child will have cystic fibrosis is:
     p(man has c) × p(woman has c) × p(both pass c to the child) 
@@ -229,7 +230,7 @@ c.	If the first child does have cystic fibrosis, then the woman is a carrier of 
 ### Part 1
 The accompanying pedigree is for a rare but relatively mild hereditary disorder of the skin.
 
-![](<../Skærmbillede 2026-12-10 kl. 16.25.41.png>)
+![](<../Skærmbillede 2026-12-21 kl. 09.52.17.png>)
 
 a.	How is the disorder inherited? State reasons for your answer.
 b.	Give genotypes for as many individuals in the pedigree as possible. (Invent your own defined allele symbols.)
@@ -453,7 +454,7 @@ healthy? Hint: Consider your answer to problem 62C.
 ## Exercise 79
 The pedigree below concerns a certain rare disease that is incapacitating but not fatal.
 
-![](<../Skærmbillede 2026-12-10 kl. 16.26.59.png>)
+![](<../Skærmbillede 2026-12-21 kl. 09.54.33.png>)
 
 a.	Determine the most likely mode of inheritance of this disease.
 b.	Write the genotype of each family member according to your proposed mode of inheritance.
@@ -492,7 +493,7 @@ b.	What is the probability that their first two children will be tasters of eith
 Answer:
 a.	By considering the pedigree (below), you will discover that the cross in question is T/t × T/t. Therefore, the probability of being a taster is 3/4, and the probability of being a nontaster is 1/4.
 
- ![](<../Skærmbillede 2026-12-10 kl. 16.29.24.png>)
+ ![](<../Skærmbillede 2026-12-21 kl. 09.55.32.png>)
 
 Also, the probability of having a boy equals the probability of having a girl equals 1/2.
     1.	p(nontaster girl) = p(nontaster) × p(girl) = 1/4 × 1/2 = 1/8
@@ -508,7 +509,7 @@ b.	p(taster for first two children) = p(taster for first child) × p(taster for 
 
 Four human pedigrees are shown in the accompanying illustration. The black symbols represent an abnormal phenotype inherited in a simple Mendelian manner
 
-![](<../Skærmbillede 2026-12-10 kl. 16.30.32.png>)
+![](<../Skærmbillede 2026-12-21 kl. 09.56.24.png>)
 
 a.	For each pedigree, state whether the abnormal condition is dominant or recessive. Try to state the logic behind your answer.
 
@@ -554,7 +555,7 @@ The pedigree below shows the recurrence of a rare neurological disease (large bl
 #### Exercise 68-1
 Provide an explanation for this pedigree in regard to the cytoplasmic segregation of defective mitochondria.
 
-![](<../Skærmbillede 2026-12-10 kl. 16.34.32.png>)
+![](<../Skærmbillede 2026-12-21 kl. 09.58.52.png>)
 
 ::: {.callout-solution}
 Answer: 
@@ -569,6 +570,9 @@ The cells of the ovarian tissue of the original mother must have contained a mix
 ## Part 2 - Disease model
 
 ## Exploring variation from mother to oocytes.
+
+![](<../Skærmbillede 2026-12-21 kl. 09.37.34.png>)
+
 The transmission of heteroplasmic mitochondrial DNA (mtDNA) from mother
 to offspring is complicated by the genetic bottleneck during
 development. This bottleneck occurs owing to a profound dilution of
@@ -766,6 +770,8 @@ a. Which of the diseases A–F has a concordance rate that suggests:
     6) the chromosomal disorder trisomy 21 (47,XX,+21 or 47,XY,+21).
 
 Each disease A–F matches only one of the disease categories 1)-6)
+
+<!-- #cell -->
 
 The presence of endometrial tissue in locations within the abdominal cavity other than the inside of the uterus is called endometriosis, and it often causes severe pain and reduced fertility. It occurs in approximately 2% of women. The risk of developing the condition is estimated to be about seven times higher if a first-degree relative is affected. However, many affected women are the only ones in their family with the condition. A study of monozygotic twin pairs showed that 75% of these pairs were concordant for the condition.
 
