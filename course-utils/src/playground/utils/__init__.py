@@ -23,7 +23,7 @@ from .trait_stim import generate_mendelian_quantitative_comparison
 from .mtdna_inh import mitochondrial_bottleneck_widget
 from .nat_select import natural_selection_widget 
 from .genetic_drift import genetic_drift_widget
-from duplicate_gene import gene_duplication_widget
+from .duplicate_gene import gene_duplication_widget
 
 
 def __getattr__(name):
