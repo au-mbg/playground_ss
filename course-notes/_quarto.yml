@@ -22,7 +22,13 @@ website:
           - lessons/TE6.qmd
           - lessons/TE7.qmd
           - lessons/TE8.qmd
-          - lessons/TE17.qmd
+          - lessons/TE9.qmd
+          - lessons/TE10.qmd
+          - lessons/TE11.qmd
+          - lessons/TE12.qmd
+          - lessons/TE13.qmd
+          - lessons/TE14.qmd 
+      
 
 brand: _brand.yml
 
