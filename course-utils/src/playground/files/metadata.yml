@@ -18,7 +18,7 @@ datasets:
 #TØ11
   trichome_mutants.csv:
     shortnames: ["primate_seq"]
-    week: 2
+    week: 11
     orignialname: "primate_sequences.csv"
     exercise: TE11.qmd
     description: "DNA sequence data for human, chimpanzee and gorilla"
@@ -29,8 +29,8 @@ datasets:
 #TØ13
   opsin_sequences:
     shortnames: ["opsin_seq"]
-    week: 2
-    orignialname: "opsin_sequences.csv
+    week: 13
+    orignialname: "opsin_sequences.csv"
     exercise: TE13.qmd
     description: "Opsin sequence for fylogenetic three"
 
