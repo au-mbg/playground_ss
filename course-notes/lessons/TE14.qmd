@@ -30,12 +30,23 @@ Looking at Figure 20-12, which genes would be predicted to have undergone neofun
 
 ![](<../fig-20-12.png>)
 
+::: {.callout-solution}
+Answer: Genes 3 and 13 are the only genes present in two copies, so it is likely that both
+copies are maintained because these genes underwent neofunctionalization or
+subfunctionalization
+:::
+
 <!-- #cell -->
 
 ## Exercise 12
 Using Figure 20-21, explain how the mutation in the GATA sequence of the Duffy gene imparts resistance to P. vivax infection.
 
 ![](<../fig-20-21.png>)
+
+::: {.callout-solution}
+Answer: The mutation prevents expression of the Duffy gene and therefore the presence of the
+protein on red blood cells. Thus, P. vivax cannot bind and infect red blood cells
+:::
 
 <!-- #cell -->
 
@@ -44,6 +55,13 @@ Using Figure 20-21, explain how the mutation in the GATA sequence of the Duffy g
 Based on Figure 20-25, there is still one autosomal repressor segregating in the F1 hybrid males. Why are these males still infertile?
 
 ![](<../fig-20-25.png>)
+
+::: {.callout-solution}
+Answer: Hybrid males in the F1 generation still have the Overdrive selfish genetic element
+but lack the suppressor on the Y chromosome and on one autosome. This reduction in the
+dosage of the suppressors results in Overdrive being expressed, causing these males to be
+sterile
+:::
 
 <!-- #cell -->
 
@@ -158,7 +176,7 @@ Investigating the evolutionary history of the opsin genes
 To investigate your hypothesis, you are provided with DNA sequences from opsin genes in five different mammalian species. The sequences represent exons 3, 4 and 5 of the genes.
 
 ```{python}
-opsin = load_datasets('opsin_seq')
+opsin = load_dataset('opsin_seq')
 display(opsin)
 ```
 
@@ -167,7 +185,6 @@ By comparing the DNA sequences, we can construct a phylogenetic tree showing the
 Each branch point represents an inferred common ancestor of the genes connected to it.
 
 ```{python}
-#| teaching: exercise
 #| eval: false
 # Prepare the DNA sequences
 alignment = MultipleSeqAlignment([
@@ -219,20 +236,17 @@ plt.show()
 
 **c.** Examine the phylogenetic tree. Are the genes grouped according to species or opsin type? Does this support your hypothesis from question a? Explain your reasoning.
 
-**d.** Based on the phylogenetic tree, did the gene duplication most likely occur before or after:
-    
-    - The divergence of New World monkeys from the lineage leading to Old World monkeys and apes?
-    - The divergence of Old World monkeys and apes?
+**d.** Based on the phylogenetic tree, when did the gene duplication most likely occur?
 **e.** Explain how the duplication of the ancestral opsin gene could have contributed to the evolution of trichromatic colour vision. Which evolutionary mechanism described in Chapter 20 does this illustrate?
 
 ::: {.callout-solution}
-a.One way the two genes could arise is a duplication of the opsin gene
+**a.**One way the two genes could arise is a duplication of the opsin gene
 sometime after the divergence of primates from other mammals. Since
 both of these genes are functional, this would be an example of
 neofunctionalization. Another way would be transposition, through the
 movement of a transposable element. A third way would involve
 retrotransposition.
-b. A molecular analysis of the genes could differentiate between these
+**b.** A molecular analysis of the genes could differentiate between these
 three alternatives. The three mechanisms for existence of the two genes
 would have very different molecular characteristics. A direct
 duplication would produce an identical copy of the gene. Transposable
@@ -247,6 +261,13 @@ substitutions in the two genes would also provide information about the
 timing of the duplication—most would be the same, but the different
 ones would have occurred since the duplication. A greater number
 would indicate a more distant divergence.
+
+**c.** The genes are grouped according to opsin type rather than species. The L-opsin genes form one group, while the M-opsin genes form another. This supports the hypothesis that the ancestral opsin gene was duplicated in a common ancestor of humans, gibbons and macaques, rather than independently in each species.
+
+**d.** **d.** The marmoset (a New World monkey) branches off before the separation of the L- and M-opsin lineages. Both lineages contain macaques (Old World monkeys), gibbons and humans (apes). Therefore, the gene duplication most likely occurred in the common ancestor of Old World monkeys and apes, after their evolutionary separation from New World monkeys.
+
+**e.** Following gene duplication, mutations in the gene copies resulted in opsin proteins sensitive to different wavelengths of light. Together with the existing short-wavelength-sensitive opsin, this enabled trichromatic colour vision. This illustrates neofunctionalization, where a duplicated gene acquires a new function while the original function is retained. 
+
 :::
 
 <!-- #cell -->
@@ -272,4 +293,5 @@ it is also possible that inability to distinguish certain colors leads to
 greater ability to distinguish among others, or to greater visual acuity.
 Effectively neutralizing some cones, for example, may place a greater
 emphasis on rods, which are capable of greater acuity.
+
 :::

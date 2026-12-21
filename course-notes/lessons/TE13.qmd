@@ -15,12 +15,25 @@ The frequency of allele A in a population is 0.5. Based on Figure 20-2, what is 
 
 Figure 20-2: The effects of various forces of evolution on genetic and phenotypic variation in populations. Bugs with a yellow phenotype have genotype AA or Aa, and bugs with a green phenotype have genotype aa. In a population comprised of green bugs with genotype aa, the A allele and yellow phenotype can appear either due to mutation or migration from a yellow population. In a population with both genetic and phenotypic variation, a change in the allele and phenotype frequencies can occur due to genetic drift (e.g., after a bottleneck event) or due to natural selection (e.g., more yellow bugs are eaten by birds).
 
+::: {.callout-solution}
+Answer: The frequency of the A allele is 0.375 after the bottleneck. Natural selection
+against yellow bugs will result in a decrease in the A allele frequency. Natural selection
+against green bugs will increase the frequency of the A allele
+:::
+
 <!-- #cell -->
 
 ## Exercise 2
 In Table 20-2, what is the selective advantage of the AS genotype relative to the SS genotype? What is the selective advantage of the AA genotype relative to the SS genotype?
 
 ![](<../Skærmbillede 2026-12-19 kl. 11.19.36.png>)
+
+::: {.callout-solution}
+Answer: Selective advantage is calculated as follows:
+ASw/SSw = 1.00/0.14 = 7.14
+AAw/SSw = 0.88/0.14 = 6.29
+
+:::
 
 <!-- #cell -->
 
@@ -29,12 +42,28 @@ Examining Table 20-3, how would the interpretation of the McDonald–Kreitman te
 
 ![](<../Skærmbillede 2026-12-19 kl. 11.41.14.png>)
 
+::: {.callout-solution}
+Answer: As is, with the number of nonsynonymous species differences at 7, the ratio of
+fixed nonsynonymous species differences is greater than the ratio of polymorphisms, indicating
+that selection played a role in the differences observed. If the number of nonsynonymous
+species differences was 1 instead of 7, the ratio of nonsynonymous to synonymous species
+differences would be similar to the ratio of nonsynonymous to synonymous polymorphisms.
+This would indicate that selection did not play a role in the differences observed and that the
+nonsynonymous changes were merely a result of random genetic drift.
+:::
+
 <!-- #cell -->
 
 ## Exercise 7
 In Figure 20-9c, mutations in the coding region of the gene are responsible for neofunctionalization. Propose a mechanism by which changes to a cis-regulatory element might lead to neofunctionalization of the gene.
 
 ![](<../fig-20-9.png>)
+
+::: {.callout-solution}
+Answer: A mutation in the regulatory element of a gene may result in a change in when or
+where the gene is expressed, enabling the gene to acquire a new function by being expressed
+at a different time or place in an organism.
+:::
 
 <!-- #cell -->
 
