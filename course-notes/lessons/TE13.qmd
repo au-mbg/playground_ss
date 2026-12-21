@@ -127,6 +127,7 @@ c. Scores of different G6PD mutations affecting enzyme function have been found 
 
 ::: {.callout-solution}
 Answer:
+
 a. One hypothesis is that G6PD mutations affect the metabolism of glucose in red
 blood cells in such a way that they reduce infection by malarial parasites, which are
 common in East Africa and a significant source of childhood mortality. It is

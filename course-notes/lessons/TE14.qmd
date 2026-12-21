@@ -123,11 +123,12 @@ DNA-sequencing studies for a gene in two closely related species produce the fol
 - Nonsynonymous polymorphisms		20
 - Synonymous species differences		18
 - Nonsynonymous species differences	2
+
 Does this result support neutral evolution of the gene? Does it support an adaptive replacement of amino acids? What explanation would you offer for the observations?
 
 ::: {.callout-solution}
-Answer: For polymorphic sites within a species, let nonsynonymous = a and synonymous =
-b. For species differences, let nonsynonymous = c and synonymous = d. If divergence is
+Answer: For polymorphic sites within a species, let nonsynonymous = a and synonymous = b.
+For species differences, let nonsynonymous = c and synonymous = d. If divergence is
 due to neutral evolution, then
 
 a/b = c/d
@@ -147,13 +148,11 @@ species that are not variants in the other.
 <!-- #cell -->
 
 ## Exercise 46
-
-Exercise 46 – Evolution of colour vision
 In humans, two genes encoding the opsin visual pigments that are sensitive to green and red wavelengths of light are found adjacent to one another on the X chromosome. They encode proteins that are approximately 96% identical. Most non-primate mammals possess only one gene encoding an opsin sensitive to red/green wavelengths.
 
-a. Offer one explanation for the presence of the two opsin genes on the human X chromosome.
+**a.** Offer one explanation for the presence of the two opsin genes on the human X chromosome.
 
-b. How would you test your explanation further and pinpoint when in evolutionary history the second gene arose?
+**b.** How would you test your explanation further and pinpoint when in evolutionary history the second gene arose?
 Investigating the evolutionary history of the opsin genes
 
 To investigate your hypothesis, you are provided with DNA sequences from opsin genes in five different mammalian species. The sequences represent exons 3, 4 and 5 of the genes.
@@ -218,12 +217,13 @@ plt.tight_layout()
 plt.show()
 ```
 
-c. Examine the phylogenetic tree. Are the genes grouped according to species or opsin type? Does this support your hypothesis from question a? Explain your reasoning.
+**c.** Examine the phylogenetic tree. Are the genes grouped according to species or opsin type? Does this support your hypothesis from question a? Explain your reasoning.
 
-d. Based on the phylogenetic tree, did the gene duplication most likely occur before or after:
-- The divergence of New World monkeys from the lineage leading to Old World monkeys and apes?
-- The divergence of Old World monkeys and apes?
-e. Explain how the duplication of the ancestral opsin gene could have contributed to the evolution of trichromatic colour vision. Which evolutionary mechanism described in Chapter 20 does this illustrate?
+**d.** Based on the phylogenetic tree, did the gene duplication most likely occur before or after:
+    
+    - The divergence of New World monkeys from the lineage leading to Old World monkeys and apes?
+    - The divergence of Old World monkeys and apes?
+**e.** Explain how the duplication of the ancestral opsin gene could have contributed to the evolution of trichromatic colour vision. Which evolutionary mechanism described in Chapter 20 does this illustrate?
 
 ::: {.callout-solution}
 a.One way the two genes could arise is a duplication of the opsin gene

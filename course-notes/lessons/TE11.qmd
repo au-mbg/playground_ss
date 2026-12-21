@@ -121,12 +121,17 @@ and see if the mutant phenotype is similar to the phenotype in humans.
 
 ## Exercise 31
 
-The dataset primate_sequences contains three simulated homologous DNA sequences representing the same gene in humans, chimpanzees and gorillas.
+A research group investigating genetic differences between great apes has identified a mutation in a human gene. To determine when this mutation arose and investigate its potential consequences for the encoded protein, the researchers compare homologous DNA sequences from humans, chimpanzees and gorillas.
+
+The dataset primate_sequences contains three simulated DNA sequences representing the same gene in these three species.
+
+Run the codecells below and look at the data
 
 ```{python}
 # this loads and displays the data for you
-primate_seq = load_dataset('primate_seq')
-display(primate_seq)
+df = load_dataset('primate_seq')
+seq = df.set_index("Species")["DNA_sequence"]
+display(seq)
 ```
 
 ```{python}
@@ -137,13 +142,13 @@ gorilla_dna =df['Gorilla']['DNA_sequence']
 
 ```
 
-a. Complete the scaffold code below to determine the length of each DNA sequence. What do you observe?
+**a.** Complete the scaffold code below to determine the length of each DNA sequence. What do you observe?
 
 ```{python}
 #| teaching: exercise
 #| eval: false
 # Fill out this code the obtain the lengths of each sequence
-human_dna_len = len(human_dna)
+human_dna_len = len(seq['Human'])
 chimp_dna_len = 
 gorilla_dna_len =
 ```
@@ -151,15 +156,15 @@ gorilla_dna_len =
 ```{python}
 #| teaching: solution
 # Answer
-human_dna_len = len(human_dna)
-chimp_dna_len = len(chimp_dna)
-gorilla_dna_len =len(gorilla_dna)
+human_dna_len = len(seq['Human'])
+chimp_dna_len = len(seq['Chimpanzee'])
+gorilla_dna_len =len(seq['Gorilla'])
 print('Human DNA lenght:', human_dna_len)
 print('Chimpanzee DNA lenght:', chimp_dna_len)
 print('Gorilla DNA lenght:', gorilla_dna_len)
 ```
 
-b. How would you determine whether the deletion was correct or an error in the sequencing?
+**b.** How would you determine whether the deletion was correct or an error in the sequencing?
 
 Run the code below to perform a simple alignment of the sequences.
 
@@ -177,7 +182,7 @@ aligner.extend_gap_score = -1
 ```
 ```{python}
 # Align the gorilla and human DNA sequences. In the output, 'target' represents the gorilla sequence, while 'query' represents the human sequence.
-alignment_gorilla_human = aligner.align(gorilla_dna, human_dna)[0]
+alignment_gorilla_human = aligner.align(seq['Gorilla'], seq['Human'])[0]
 
 print(alignment_gorilla_human)
 ```
@@ -185,15 +190,15 @@ print(alignment_gorilla_human)
 ```{python}
 # Align the gorilla and chimpanzee DNA sequences. In the output, 'target' represents the gorilla sequence, while 'query' represents the chimpanzee sequence
 
-alignment_gorilla_chimp = aligner.align(gorilla_dna, chimp_dna)[0]
+alignment_gorilla_chimp = aligner.align(seq['Gorilla'], seq['Chimpanzee'])[0]
 
 print(alignment_gorilla_chimp)
 ```
 
 
-c.Examine the two sequence alignments. Can you identify the two-base-pair deletion? Does the deletion occur in the same region in both the human and chimpanzee sequences?
+**c.**Examine the two sequence alignments. Can you identify the two-base-pair deletion? Does the deletion occur in the same region in both the human and chimpanzee sequences?
 
-d. Based on your knowledge of the genetic code, predict how the two-base-pair deletion is likely to affect the resulting amino acid sequence.
+**d.** Based on your knowledge of the genetic code, predict how the two-base-pair deletion is likely to affect the resulting amino acid sequence.
 
 We can now investigate your prediction by translating the three DNA sequences into their corresponding amino acid sequences using Biopython.
 
@@ -202,18 +207,18 @@ Run the code cell below to obtain the predicted protein sequence for each specie
 ```{python}
 # align gorilla and chimpanzee genome. 'target' in the output figure is the gorilla.
 # Seq().translates can translate the dna sequences into protein sequences
-protein_gorilla = Seq(gorilla_dna).translate(to_stop=True)
-protein_human = Seq(human_dna).translate(to_stop=True)
-protein_chimp = Seq(chimp_dna).translate(to_stop=True)
+protein_gorilla = Seq(seq['Gorilla']).translate(to_stop=True)
+protein_human = Seq(seq['Human']).translate(to_stop=True)
+protein_chimp = Seq(seq['Chimpanzee']).translate(to_stop=True)
 
 print("Gorilla:", protein_gorilla)
 print("Human:", protein_human)
 print("Chimpanzee:", protein_chimp)
 ```
 
-e. Compare the three predicted protein sequences. What are the consequences of the two-base-pair deletion for the amino acid sequence and protein length? Do the results support your prediction in question d?
+**e.** Compare the three predicted protein sequences. What are the consequences of the two-base-pair deletion for the amino acid sequence and protein length? Do the results support your prediction in question d?
 
-f. You have now identified the same two-base-pair deletion in the human and chimpanzee homologs of the gene, whereas the reading frame of the gorilla homolog remains intact. Given the phylogeny of great apes in the figure below, what can you conclude about when in ape evolution the mutation occurred?
+**f.** You have now identified the same two-base-pair deletion in the human and chimpanzee homologs of the gene, whereas the reading frame of the gorilla homolog remains intact. Given the phylogeny of great apes in the figure below, what can you conclude about when in ape evolution the mutation occurred?
 
 ![](<../Skærmbillede 2026-12-17 kl. 14.06.47.png>)
 

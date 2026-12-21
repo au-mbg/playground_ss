@@ -24,10 +24,8 @@ datasets:
     description: "DNA sequence data for human, chimpanzee and gorilla"
 
 
-
-
 #TØ13
-  opsin_sequences:
+  opsin_sequences.csv:
     shortnames: ["opsin_seq"]
     week: 13
     orignialname: "opsin_sequences.csv"
