@@ -166,7 +166,11 @@ species that are not variants in the other.
 <!-- #cell -->
 
 ## Exercise 46
+
 In humans, two genes encoding the opsin visual pigments that are sensitive to green and red wavelengths of light are found adjacent to one another on the X chromosome. They encode proteins that are approximately 96% identical. Most non-primate mammals possess only one gene encoding an opsin sensitive to red/green wavelengths.
+
+- **L-opsin (long-wavelength-sensitive opsin):** Most sensitive to longer wavelengths of visible light, commonly associated with red light.
+- **M-opsin (medium-wavelength-sensitive opsin):** Most sensitive to medium wavelengths of visible light, commonly associated with green light.
 
 **a.** Offer one explanation for the presence of the two opsin genes on the human X chromosome.
 
