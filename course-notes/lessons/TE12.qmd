@@ -40,140 +40,140 @@ John and Martha are contemplating having children, but John’s brother has gala
 ### Unpacking the problem
 **1.** Can the problem be restated as a pedigree? If so, write one
 
-   ::: {.callout-solution}
-   ![](<../Skærmbillede 2026-12-21 kl. 09.49.24.png>)
-   :::
+::: {.callout-solution}
+![](<../Skærmbillede 2026-12-21 kl. 09.49.24.png>)
+:::
 
 <!-- #cell -->
 
 **2**. Can parts of the problem be restated by using Punnett squares?
 
-   ::: {.callout-solution}
-   Answer: In order to state this problem as a Punnett square, you must first know the genotypes of John and Martha. The genotypes can be determined only through considering the pedigree. Even with the pedigree, however, the required genotypes to have a galactosemic child can be stated only as G/– for both John and Martha.
-   ¢The probability that John is heterozygous is 2/3. John’s parents were both G/g. A Punnett square for their mating would be:
-   
-   ![](<../Skærmbillede 2026-12-10 kl. 16.14.41.png>)
+::: {.callout-solution}
+Answer: In order to state this problem as a Punnett square, you must first know the genotypes of John and Martha. The genotypes can be determined only through considering the pedigree. Even with the pedigree, however, the required genotypes to have a galactosemic child can be stated only as G/– for both John and Martha.
+¢The probability that John is heterozygous is 2/3. John’s parents were both G/g. A Punnett square for their mating would be:
 
-   The cross is:
-   P	G/g ´ G/g
-   F1	g/g	        John’s brother
-       G/–	        John (either G/G or G/g)
+![](<../Skærmbillede 2026-12-10 kl. 16.14.41.png>)
 
-   The expected ratio of the F1 is 1 G/G:2 G/g:1 g/g. Because John does not have galactosemia (an assumption based on the information given in the problem), he can be either G/G or G/g, which occurs at a ratio of 1:2. Therefore, his probability of carrying the g allele is 2/3.
+The cross is:
+P	G/g ´ G/g
+F1	g/g	        John’s brother
+    G/–	        John (either G/G or G/g)
 
-   The probability that Martha is carrying the g allele is based on the following chain of logic. Her great-grandmother had galactosemia, which means that she had to pass the allele to Martha’s grandparent. Because the problem states nothing with regard to the grandparent’s phenotype, it must be assumed that the grandparent was normal, or G/g. The probability that the grandparent passed it to Martha’s parent (as a heterozygote) is 1/2. Next, the probability that Martha’s parent passed the allele to Martha is also 1/2, assuming that the parent actually has it. Therefore, the probability that Martha’s parent has the allele and passed it to Martha is 1/2 × 1/2, or 1/4.
+The expected ratio of the F1 is 1 G/G:2 G/g:1 g/g. Because John does not have galactosemia (an assumption based on the information given in the problem), he can be either G/G or G/g, which occurs at a ratio of 1:2. Therefore, his probability of carrying the g allele is 2/3.
 
-   In summary: Both John and Martha must be heterozygous to have an affected child, and the one quarter of their children would be affected. Overall, the probability is 2/3 (John), × 1/4 (Martha) × 1/4 (affected child) = 2/3 × 1/4 × 1/4 = 2/48 = 1/24 
-   This information does not fit easily into a Punnett square.
-   :::
+The probability that Martha is carrying the g allele is based on the following chain of logic. Her great-grandmother had galactosemia, which means that she had to pass the allele to Martha’s grandparent. Because the problem states nothing with regard to the grandparent’s phenotype, it must be assumed that the grandparent was normal, or G/g. The probability that the grandparent passed it to Martha’s parent (as a heterozygote) is 1/2. Next, the probability that Martha’s parent passed the allele to Martha is also 1/2, assuming that the parent actually has it. Therefore, the probability that Martha’s parent has the allele and passed it to Martha is 1/2 × 1/2, or 1/4.
+
+In summary: Both John and Martha must be heterozygous to have an affected child, and the one quarter of their children would be affected. Overall, the probability is 2/3 (John), × 1/4 (Martha) × 1/4 (affected child) = 2/3 × 1/4 × 1/4 = 2/48 = 1/24 
+This information does not fit easily into a Punnett square.
+:::
 
 <!-- #cell -->
 
 **3.** Can parts of the problem be restated by using branch diagrams?
 
-   ::: {.callout-solution}
-   Answer: While the above information could be put into a branch diagram, it does not easily fit into one and overcomplicates the problem, just as a Punnett square would
-   :::
+::: {.callout-solution}
+Answer: While the above information could be put into a branch diagram, it does not easily fit into one and overcomplicates the problem, just as a Punnett square would
+:::
 
 <!-- #cell -->
 
 **4.** In the pedigree, identify a mating that illustrates Mendel’s first law.
 
-   ::: {.callout-solution}
-   Answer: The marriage between John’s parents illustrates Mendel’s first law, a simple monohybrid cross showing equal segregation in both parents.
-   :::
+::: {.callout-solution}
+Answer: The marriage between John’s parents illustrates Mendel’s first law, a simple monohybrid cross showing equal segregation in both parents.
+:::
 
 <!-- #cell -->
 
 **5.** Define all the scientific terms in the problem, and look up any other terms about which you are uncertain.
 
-   ::: {.callout-solution}
-   Answer: The scientific words in this problem are galactosemia, autosomal, and recessive.
-   Galactosemia is a metabolic disorder characterized by the absence of the enzyme galactose-1-phosphate uridyltransferase, which results in an accumulation of galactose. In the vast majority of cases, galactosemia results in an enlarged liver, jaundice, vomiting, anorexia, lethargy, and very early death if galactose is not omitted from the diet (initially, the child obtains galactose from milk). Autosomal refers to genes that are on the autosomes.
-   Recessive means that it is not expressed in the presence of a specific alternative allele, called dominant. In order for an allele to be expressed, it must be homozygous.
-   :::
+::: {.callout-solution}
+Answer: The scientific words in this problem are galactosemia, autosomal, and recessive.
+Galactosemia is a metabolic disorder characterized by the absence of the enzyme galactose-1-phosphate uridyltransferase, which results in an accumulation of galactose. In the vast majority of cases, galactosemia results in an enlarged liver, jaundice, vomiting, anorexia, lethargy, and very early death if galactose is not omitted from the diet (initially, the child obtains galactose from milk). Autosomal refers to genes that are on the autosomes.
+Recessive means that it is not expressed in the presence of a specific alternative allele, called dominant. In order for an allele to be expressed, it must be homozygous.
+:::
 
 <!-- #cell -->
 
 
 **6.** What assumptions need to be made in answering this problem?
 
-   ::: {.callout-solution}
-   Answer: The major assumption is that, if nothing is stated about a person’s phenotype, the person is of normal phenotype. Another assumption that may be of value, but is not actually needed, is that all people marrying into these two families are normal and do not carry the allele for galactosemia.
-   :::
+::: {.callout-solution}
+Answer: The major assumption is that, if nothing is stated about a person’s phenotype, the person is of normal phenotype. Another assumption that may be of value, but is not actually needed, is that all people marrying into these two families are normal and do not carry the allele for galactosemia.
+:::
 
 <!-- #cell -->
 
 **7.** Which unmentioned family members must be considered? Why?
 
-   ::: {.callout-solution}
-   Answer: The people not mentioned in the problem but who must be considered are John’s parents and Martha’s grandparent and parent descended from her affected great-grandmother.
-   :::
+::: {.callout-solution}
+Answer: The people not mentioned in the problem but who must be considered are John’s parents and Martha’s grandparent and parent descended from her affected great-grandmother.
+:::
 
 <!-- #cell -->
 
 **8.** What statistical rules might be relevant, and in what situations can they be applied? Do such situations exist in this problem?
 
-   ::: {.callout-solution}
-   Answer: The major statistical rule needed to solve the problem is the product rule. It is used to calculate the cumulative probabilities described in part 2 of this unpacked solution (e.g., What is the probability that Martha’s parent inherited the galactosemia allele and 
-   that the parent passed that allele on to Martha and that Martha will pass that allele on to her child?).
-   :::
+::: {.callout-solution}
+Answer: The major statistical rule needed to solve the problem is the product rule. It is used to calculate the cumulative probabilities described in part 2 of this unpacked solution (e.g., What is the probability that Martha’s parent inherited the galactosemia allele and 
+that the parent passed that allele on to Martha and that Martha will pass that allele on to her child?).
+:::
 
 <!-- #cell -->
 
 **9.** What are two generalities about autosomal recessive diseases in human populations?
 
-   ::: {.callout-solution}
-   Answer: Autosomal recessive disorders are assumed to be rare and to occur equally frequently in males and females. They are mostly seen in progeny of crosses of unaffected parents.
-   :::
+::: {.callout-solution}
+Answer: Autosomal recessive disorders are assumed to be rare and to occur equally frequently in males and females. They are mostly seen in progeny of crosses of unaffected parents.
+:::
 
 <!-- #cell -->
 
 **10.** What is the relevance of the rareness of the phenotype under study in pedigree analysis generally, and what can be inferred in this problem?
 
-    ::: {.callout-solution}
-    Answer: Rareness leads to the assumption that people who marry into a family that is being studied do not carry the allele, which was assumed in entry 6.
-    :::
+::: {.callout-solution}
+Answer: Rareness leads to the assumption that people who marry into a family that is being studied do not carry the allele, which was assumed in entry 6.
+:::
 
 <!-- #cell -->
 
 **11.** In this family, whose genotypes are certain and whose are uncertain?
 
-    ::: {.callout-solution}
-    Answer: The only certain genotypes in the pedigree are John’s parents, John’s brother, and Martha’s great-grandmother and grandmother. All other individuals have uncertain genotypes.
-    :::
+::: {.callout-solution}
+Answer: The only certain genotypes in the pedigree are John’s parents, John’s brother, and Martha’s great-grandmother and grandmother. All other individuals have uncertain genotypes.
+:::
 
 <!-- #cell -->
 
 **12.** In what way is John’s side of the pedigree different from Martha’s side? How does this difference affect your calculations?
 
-    ::: {.callout-solution}
-    Answer: John’s family can be treated simply as a monohybrid cross, with John having a 2/3 probability of being a carrier, while it is unknown whether either of Martha’s parents carry the allele. Therefore, Martha’s chance of being a carrier must be calculated as a series of probabilities.
-    :::
+::: {.callout-solution}
+Answer: John’s family can be treated simply as a monohybrid cross, with John having a 2/3 probability of being a carrier, while it is unknown whether either of Martha’s parents carry the allele. Therefore, Martha’s chance of being a carrier must be calculated as a series of probabilities.
+:::
 
 <!-- #cell -->
 
 **13.** Is there any irrelevant information in the problem as stated?
 
-    ::: {.callout-solution}
-    Answer: The information regarding Martha’s sister and her children turns out to be irrelevant to the problem.
-    :::
+::: {.callout-solution}
+Answer: The information regarding Martha’s sister and her children turns out to be irrelevant to the problem.
+:::
 
 <!-- #cell -->
 
 **14.** In what way is solving this kind of problem similar to solving problems that you have already successfully solved? In what way is it different?
 
-    ::: {.callout-solution}
-    Answer: The problem contains a number of assumptions that have not been necessary in problem solving until now.
-    :::
+::: {.callout-solution}
+Answer: The problem contains a number of assumptions that have not been necessary in problem solving until now.
+:::
 
 <!-- #cell -->
 
 **15.** Can you make up a short story based on the human dilemma in this problem? 
 
-    ::: {.callout-solution}
-    Answer: Many scenarios are possible in response to this question
-    :::
+::: {.callout-solution}
+Answer: Many scenarios are possible in response to this question
+:::
 <!-- #cell -->
 
 Now try to solve the problem. If you are unable to do so, try to identify the obstacle and write a sentence or two describing your difficulty. Then go back to the expansion questions and see if any of them relate to your difficulty.
@@ -214,7 +214,7 @@ c.	If the first child does have cystic fibrosis, what is the probability that th
 Answer:
 a.	Let C stand for the normal allele and c stand for the allele that causes cystic fibrosis.
 
-![](<../Skærmbillede 2026-12-21 kl. 09.53.29.png)
+![](<../Skærmbillede 2026-12-21 kl. 09.53.29.png>)
 
 b.	The man has a 100 percent probability of having the c allele. His wife, who is from the general population, has a 1/50 chance of having the c allele. If both have the allele, then 1/4 of their children will have cystic fibrosis. The probability that their first child will have cystic fibrosis is:
     p(man has c) × p(woman has c) × p(both pass c to the child) 
