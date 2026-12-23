@@ -28,6 +28,8 @@ website:
           - lessons/TE12.qmd
           - lessons/TE13.qmd
           - lessons/TE14.qmd 
+      - href: https://au-mbg.github.io/mlpc-2027-genetics/
+        text: Practice quizze
       
 
 brand: _brand.yml
